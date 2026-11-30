@@ -28,10 +28,17 @@ norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("’", "'"
 
 # Extra images that are not inside the documents (Blog Images folder)
 COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126_Center.png",
-          "post-acquisition-analytics-integration": f"{ARCHIVE}/Blog Images/post-acquisition-analytics-integration.png"}
+          "post-acquisition-analytics-integration": f"{ARCHIVE}/Blog Images/post-acquisition-analytics-integration.png",
+          "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/analytics-source-approval-ownership.jpg"}
 
 # Posts published after the status sheet was made: {slug: date}. Their document may still carry a NOT YET PUBLISHED flag.
-PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24"}
+PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-11-30"}
+# Meta description supplied with the post when the document has none
+META = {"analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, who owns KPI definitions and how to resolve conflicting answers with a clear approval process."}
+# Where the closing call to action points (default: the demo page)
+CTA_HREF = {"analytics-source-approval-ownership": "../../"}
+# Citation markers like [1] with no reference list in the document: removed
+STRIP_CITES = {"analytics-source-approval-ownership"}
 
 # Content missing from a document but present in the reviewed PDF (ZenOptics_Enterprise_AI_Analytics_Blog_Series_REVIEWED.pdf)
 INSERT_AFTER = {"post-acquisition-analytics-integration": [("A KPI bridge explains how local measures relate", """<div class="table-wrap"><table>
@@ -46,7 +53,9 @@ INSERT_AFTER = {"post-acquisition-analytics-integration": [("A KPI bridge explai
 </tbody>
 </table></div>""")]}
 # Links shown in the reviewed PDF but not in the document: (exact phrase, href), first match in a paragraph
-LINKS = {"post-acquisition-analytics-integration": [
+LINKS = {"analytics-source-approval-ownership": [
+    ("Atlas", "../../atlas/"), ("Nexus", "../../nexus/"), ("Maestro", "../../maestro/"), ("Request a ZenOptics demo", "../../schedule-a-demo/")],
+    "post-acquisition-analytics-integration": [
     ("analytics modernization guide", "../enterprise-analytics-modernization-playbook/"), ("ZenOptics Atlas", "../../atlas/"),
     ("ZenOptics Nexus", "../../nexus/"), ("ZenOptics Maestro", "../../maestro/"), ("Contact ZenOptics", "../../schedule-a-demo/")]}
 INLINE = {"kpi-rollout-plan-business-teams": (f"{ARCHIVE}/Blog Images/Blog_021126_In-between.png", "Decide how historical comparisons will work",
@@ -214,7 +223,7 @@ def convert(slug, path):
         if len(re.findall(r"\b(?:Slug|URL|Meta description|Primary keyword|Secondary keywords|Status|Hub|Internal links):", t)) >= 2: continue
         if b is last_para and len(t) < 320 and (CTA_START.match(t) or not t.endswith(".")):
             plain = re.sub(r":?\s*https?://\S+", "", t).strip().rstrip(".")
-            out.append(f'<p class="post-cta"><a href="../../schedule-a-demo/">{esc(plain)}</a></p>')
+            out.append(f'<p class="post-cta"><a href="{CTA_HREF.get(slug, "../../schedule-a-demo/")}">{esc(plain)}</a></p>')
             continue
         if in_faq:
             m = re.match(r"^<strong>(.+?\?)</strong>\s*(.*)$", h)
@@ -233,6 +242,7 @@ def convert(slug, path):
         h = re.sub(r"(?:\s*[:\-–]\s*)?https?://calendly\.com/\S+", "", h)
         out.append(f"<p>{h}</p>")
     close_list(); close_refs()
+    if slug in STRIP_CITES: out = [re.sub(r"\s?\[\d+\]", "", x) for x in out]
     for prefix, extra in INSERT_AFTER.get(slug, []):
         k = next(i for i, x in enumerate(out) if re.sub(r"<[^>]+>", "", x).lstrip().startswith(prefix)); out.insert(k + 1, extra)
     for phrase, href in LINKS.get(slug, []):
@@ -291,7 +301,7 @@ for slug, path in sorted(chosen.items()):
     st = status[slug]; c = convert(slug, path)
     title = c["doc_title"] if norm(c["doc_title"]).startswith(norm(st["title"])) else st["title"]
     first_p = next((re.sub(r"<[^>]+>", "", html.unescape(x[3:-4])) for x in c["html"] if x.startswith("<p>")), "")
-    desc = fit_desc(c["meta"]) if c["meta"] else None
+    desc = META.get(slug) or (fit_desc(c["meta"]) if c["meta"] else None)
     if not desc or len(desc) < 100: desc = fit_desc(first_p)
     out = f"assets/images/blog/{slug}"; os.makedirs(out, exist_ok=True)
     src = COVERS.get(slug) or docx_image(path)
