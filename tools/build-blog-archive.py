@@ -30,6 +30,47 @@ norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("’", "'"
 COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126_Center.png",
           "post-acquisition-analytics-integration": f"{ARCHIVE}/Blog Images/post-acquisition-analytics-integration.png",
           "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/analytics-source-approval-ownership.jpg"}
+# Banners from the "Old Blog banners" folder (matched by date in the file name; see its _INDEX doc).
+# The text-free artwork is used (the title is already in the page hero), like the other covers.
+OLD = "Old Blog banners"
+COVERS.update({s: f"{OLD}/{f}" for s, f in {
+    "analytics-ai-value-gap": "April/Blog_230426_Artboard 2 copy 6.png",
+    "analytics-ai-time-to-value": "April/280426_Blog_2png.png",
+    "autonomous-analytics-ai-governance": "April/Blog 300426_Artboard 2 copy 9.png",
+    "analytics-modernization-ai-era": "May/Blog-04.png",
+    "analytics-sprawl-cost": "May/130526_In-between images.png",
+    "enterprise-analytics-modernization-playbook": "May/ZO_180526.png",
+    "agentic-analytics-enterprise": "May/220526_blog.png",
+    "ai-agent-governance-analytics": "June/Blog 1_In-between_010626.png",
+    "analytics-context-layer-enterprise": "June/Blog-05.png",
+    "analytics-context-layer-vs-semantic-layer": "June/Blog 5png-07.png",
+    "analytics-context-engineering": "June/Blog 6-10.png",
+    "data-governance-vs-analytics-governance": "June/Blog_150626-12.png",
+    "analytics-knowledge-graph-enterprise-ai": "June/Blog_190626-15.png",
+    "enterprise-ai-hallucination-analytics-governance": "June/Blog_220626_Website.png",
+    "rag-enterprise-analytics-governance": "June/Blog_260626-20.png",
+    "ai-ready-analytics-estate": "June/Blog_290626-22.png",
+    "analytics-readiness-checklist": "July/Blog_030726_Artboard 1 copy.png",
+    "ai-readiness-assessments-analytics-layer": "July/060726_Blog_Artboard 1 copy 3.png",
+    "ai-agents-analytics-estates": "July/BLog_1007_Artboard 1 copy 6.png",
+    "ungoverned-analytics-estate-cost": "July/Blog_130726_Artboard 1 copy 8.png",
+    "analytics-estate-maturity": "July/Blog_1707_Artboard 1 copy 11.png",
+    "duplicate-reports-elimination": "Aug/Blog_1408_Artboard 1 copy 5.png",
+    "report-discovery-not-enough": "Aug/Blog_1708_Artboard 1 copy 7.png",
+    "certified-metrics-ai-grounding": "Aug/Blog_2408_Artboard 1 copy 11.png",
+    "ai-hallucinations-analytics-governance": "Aug/Blog_2708(1).png",
+    "ai-needs-better-context": "Sep/ZO_0309_inner.png",
+    "insight-to-governed-execution": "Sep/ZO_2809_Center.png",
+    "authoritative-analytics-ai-agents": "Oct/ZO_0210_Blog_Center.png",
+    "semantic-layer-downstream-reports": "Oct/ZO_0510_Blog_center.png",
+    "agent-analytics-provenance-record": "Oct/ZO_blog_0910_Center.png",
+    "ai-ready-analytics": "Oct/ZO_1210_Blog_center.png",
+    "semantic-layer-ai-business-context": "Oct/ZO_1610_Blog_center.png",
+    "decision-speed-analytics-trust": "Oct/ZO_2310_Blog_center.png",
+    "enterprise-analytics-business-workflows": "Oct/ZO_2610_Blog_center.png",
+    "ai-assisted-quarterly-business-review": "Oct/ZO_2810_Blog_center.png",
+    "margin-exception-review-workflow": "Oct/ZO_3010_Blog_center.png",
+}.items()})
 
 # Posts published after the status sheet was made: {slug: date}. Their document may still carry a NOT YET PUBLISHED flag.
 PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-11-30"}

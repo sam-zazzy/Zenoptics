@@ -46,7 +46,7 @@ Until a file is added, the page shows a grey placeholder in its place.
   `python3 tools/build-blog-archive.py && python3 tools/build-pages.py && python3 tools/seo.py && npm run build`
   (needs `pip install python-docx openpyxl`, and `playwright-core` + Google Chrome for the covers). Edit the document and run it again; do not edit those post pages by hand.
   - Documents flagged NOT PUBLISHED, CANCELLED, UNCONFIRMED or ZAZZY DRAFT are skipped; the PUBLISHED TEXT version wins where two exist.
-  - 18 posts use the real banner (from inside the document, or `Blog Images/`). 40 have a generated title cover until the real banner is found (list: `Blog Content Archive/GENERATED_COVERS.txt`). To swap one: add the file to `COVERS` in the script and rerun.
+  - 54 posts use the real banner (from inside the document, `Blog Images/`, or the local `Old Blog banners/` folder, matched by the date in the file name; the text-free artwork is used). 4 have a generated title cover until the real banner is found (list: `Blog Content Archive/GENERATED_COVERS.txt`). To swap one: add the file to `COVERS` in the script and rerun. `Old Blog banners/` is git-ignored like the archive.
   - Demo links (Calendly, /request-demo/) point to `/schedule-a-demo/`. Links to posts that were never published are removed (the script prints them).
   - FAQ sections also go out as FAQPage structured data.
   - New post after the status sheet: add its slug and date to `PUBLISH` in the script (plus `COVERS`, and `INSERT_AFTER` / `LINKS` when the reviewed PDF has a table or links the document lacks).
