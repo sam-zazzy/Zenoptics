@@ -73,11 +73,13 @@ COVERS.update({s: f"{OLD}/{f}" for s, f in {
 }.items()})
 
 # Posts published after the status sheet was made: {slug: date}. Their document may still carry a NOT YET PUBLISHED flag.
-PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-11-30"}
+PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-12-02"}
 # Meta description supplied with the post when the document has none
-META = {"analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, who owns KPI definitions and how to resolve conflicting answers with a clear approval process."}
+META = {"analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
+# Meta title supplied with the post (default: "<post title> | ZenOptics")
+TITLE_TAG = {"analytics-source-approval-ownership": "Who Approves AI Analytics Sources? | ZenOptics"}
 # Where the closing call to action points (default: the demo page)
-CTA_HREF = {"analytics-source-approval-ownership": "../../"}
+CTA_HREF = {}
 # Citation markers like [1] with no reference list in the document: removed
 STRIP_CITES = {"analytics-source-approval-ownership"}
 
@@ -95,7 +97,7 @@ INSERT_AFTER = {"post-acquisition-analytics-integration": [("A KPI bridge explai
 </table></div>""")]}
 # Links shown in the reviewed PDF but not in the document: (exact phrase, href), first match in a paragraph
 LINKS = {"analytics-source-approval-ownership": [
-    ("Atlas", "../../atlas/"), ("Nexus", "../../nexus/"), ("Maestro", "../../maestro/"), ("Request a ZenOptics demo", "../../schedule-a-demo/")],
+    ("Atlas", "../../atlas/"), ("Nexus", "../../nexus/"), ("Maestro", "../../maestro/"), ("Request a demo", "../../schedule-a-demo/"), ("Explore ZenOptics", "../../")],
     "post-acquisition-analytics-integration": [
     ("analytics modernization guide", "../enterprise-analytics-modernization-playbook/"), ("ZenOptics Atlas", "../../atlas/"),
     ("ZenOptics Nexus", "../../nexus/"), ("ZenOptics Maestro", "../../maestro/"), ("Contact ZenOptics", "../../schedule-a-demo/")]}
@@ -130,7 +132,7 @@ published = set(chosen) | existing
 REPO_DIRS = {d for d in os.listdir(".") if os.path.isfile(os.path.join(d, "index.html"))}
 
 # ---------------- docx helpers ----------------
-LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details",
+LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details",
           "source and internal link references", "linkedin post copy", "seo and aeo publishing metadata"}
 META_LINE = re.compile(r"^(role|primary[ _]keywords?|audience|seo[ _]title|meta[ _]description|proposed[ _]slug|distinct[ _]angle|website[ _]copy|"
                        r"related[ _]searches|secondary[ _]keywords?|url[ _]slug|slug|url|title|subtitle|hub|internal[ _]links?|status|cluster)\s*[:|]", re.I)
@@ -240,7 +242,7 @@ def convert(slug, path):
         t = b.text.strip(); st = b.style.name
         if not t: continue
         if st == "Subtitle": subtitle = t; continue
-        if META_LINE.match(t) or t.startswith(("Published [DATE", "Agency instruction")) or re.fullmatch(r"\[[^\]]*\]", t):
+        if META_LINE.match(t) or t.startswith(("Published [DATE", "Agency instruction")) or t == "By ZenOptics" or re.fullmatch(r"\[[^\]]*\]", t):
             skip_kw = t.endswith(":"); continue
         if skip_kw and not st.startswith("Heading") and len(t) < 80 and not t.endswith("."): continue
         skip_kw = False
@@ -287,7 +289,12 @@ def convert(slug, path):
     for prefix, extra in INSERT_AFTER.get(slug, []):
         k = next(i for i, x in enumerate(out) if re.sub(r"<[^>]+>", "", x).lstrip().startswith(prefix)); out.insert(k + 1, extra)
     for phrase, href in LINKS.get(slug, []):
-        k = next(i for i, x in enumerate(out) if x.startswith("<p>") and phrase in x and "<a " not in x)
+        linked = re.compile(r'<a href="[^"]*">' + re.escape(esc(phrase)) + '</a>')
+        k = next((i for i, x in enumerate(out) if linked.search(x)), None)
+        if k is not None:  # already a link in the document: point it at the intended page
+            out[k] = linked.sub(lambda m: f'<a href="{href}">{esc(phrase)}</a>', out[k], 1); continue
+        k = next((i for i, x in enumerate(out) if x.startswith("<p>") and phrase in x and "<a " not in x), None)
+        if k is None: continue  # phrase absent or already linked in the document
         out[k] = out[k].replace(esc(phrase), f'<a href="{href}">{esc(phrase)}</a>', 1)
     return {"doc_title": doc_title, "subtitle": subtitle, "meta": meta_desc, "html": out, "faq": faq, "words": words}
 
@@ -403,7 +410,7 @@ def headings_with_ids(b):
 
 for slug, p in posts.items():
     url = f"{SITE}/blog/{slug}/"; body, toc = headings_with_ids(p["body"])
-    title = f"{p['title']} | ZenOptics"; cover_abs = f"{SITE}/assets/images/blog/{slug}/cover.webp"; w, h = p["cover"]
+    title = TITLE_TAG.get(slug) or f"{p['title']} | ZenOptics"; cover_abs = f"{SITE}/assets/images/blog/{slug}/cover.webp"; w, h = p["cover"]
     ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
            "description": p["description"], "image": cover_abs, "mainEntityOfPage": url,
            "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}]

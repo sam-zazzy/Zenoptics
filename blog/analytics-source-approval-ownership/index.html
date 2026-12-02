@@ -3,23 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Who Approves the Analytics Sources Your AI Agents Use | ZenOptics</title>
-  <meta name="description" content="Define who approves analytics sources for AI agents, who owns KPI definitions and how to resolve conflicting answers with a clear approval process.">
+  <title>Who Approves AI Analytics Sources? | ZenOptics</title>
+  <meta name="description" content="Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics.">
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://zenoptics.com/blog/analytics-source-approval-ownership/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ZenOptics">
-  <meta property="og:title" content="Who Approves the Analytics Sources Your AI Agents Use | ZenOptics">
-  <meta property="og:description" content="Define who approves analytics sources for AI agents, who owns KPI definitions and how to resolve conflicting answers with a clear approval process.">
+  <meta property="og:title" content="Who Approves AI Analytics Sources? | ZenOptics">
+  <meta property="og:description" content="Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics.">
   <meta property="og:url" content="https://zenoptics.com/blog/analytics-source-approval-ownership/">
   <meta property="og:image" content="https://zenoptics.com/assets/images/blog/analytics-source-approval-ownership/cover.webp">
-  <meta property="article:published_time" content="2026-11-30">
+  <meta property="article:published_time" content="2026-12-02">
   <link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../../style.css">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Who Approves the Analytics Sources Your AI Agents Use", "datePublished": "2026-11-30", "description": "Define who approves analytics sources for AI agents, who owns KPI definitions and how to resolve conflicting answers with a clear approval process.", "image": "https://zenoptics.com/assets/images/blog/analytics-source-approval-ownership/cover.webp", "mainEntityOfPage": "https://zenoptics.com/blog/analytics-source-approval-ownership/", "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Who Approves the Analytics Sources Your AI Agents Use?", "datePublished": "2026-12-02", "description": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics.", "image": "https://zenoptics.com/assets/images/blog/analytics-source-approval-ownership/cover.webp", "mainEntityOfPage": "https://zenoptics.com/blog/analytics-source-approval-ownership/", "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do we need a new governance committee?", "acceptedAnswer": {"@type": "Answer", "text": "Usually, existing business owners, data stewards, analytics leaders and AI teams can carry these responsibilities. Start by assigning decision rights and an escalation route. Create a new body only if an existing structure cannot resolve cross-functional decisions."}}, {"@type": "Question", "name": "Who owns the KPI definition: the business or data governance?", "acceptedAnswer": {"@type": "Answer", "text": "The accountable business owner approves the meaning and permitted uses. Data governance coordinates standards, stewardship and documentation. Analytics teams implement the approved logic and maintain the relevant assets."}}, {"@type": "Question", "name": "Should the assistant answer when two sources conflict?", "acceptedAnswer": {"@type": "Answer", "text": "For exploratory analysis, it can explain the difference and identify each source. When the question is ambiguous, it should seek clarification. Where an unresolved conflict could affect a consequential approval or action, require review before proceeding."}}, {"@type": "Question", "name": "Does source approval replace access control?", "acceptedAnswer": {"@type": "Answer", "text": "No. Approval establishes suitability for a business purpose. Permissions establish who or what may access the source. A deployment needs both, along with checks that the assistant follows the intended source-selection rules."}}]}</script>
 </head>
 <body class="bg-white font-sans text-navy antialiased">
 
@@ -64,11 +65,11 @@
       <img src="../../assets/images/imgi_52_circle.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -right-28 -bottom-24 size-80">
       <div class="container-x relative py-12 sm:py-16">
         <nav aria-label="Breadcrumb"><a href="../" class="text-sm font-medium text-white/85 underline-offset-4 hover:underline">Blog</a></nav>
-        <h1 class="mt-4 max-w-4xl text-3xl leading-tight font-semibold [text-shadow:0_5px_19px_#1f7bc0] sm:text-[42px]">Who Approves the Analytics Sources Your AI Agents Use</h1>
-        <p class="mt-4 max-w-3xl text-lg text-white/90">A practical guide for CIOs and analytics leaders</p>
+        <h1 class="mt-4 max-w-4xl text-3xl leading-tight font-semibold [text-shadow:0_5px_19px_#1f7bc0] sm:text-[42px]">Who Approves the Analytics Sources Your AI Agents Use?</h1>
+        <p class="mt-4 max-w-3xl text-lg text-white/90">A CIO’s guide to assigning ownership, resolving conflicting KPIs and giving AI trusted business context</p>
         <p class="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-white/85">
-          <span>Published <time datetime="2026-11-30">November 30, 2026</time></span>
-          <span>6 min read</span>
+          <span>Published <time datetime="2026-12-02">December 2, 2026</time></span>
+          <span>7 min read</span>
         </p>
       </div>
     </section>
@@ -84,96 +85,119 @@
         <details class="rounded-2xl bg-soft p-5 lg:hidden">
           <summary class="font-semibold">On this page</summary>
           <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm">
-              <li><a href="#approve-a-source-for-a-specific-business-question" class="hover:underline">Approve a source for a specific business question</a></li>
-              <li><a href="#assign-four-responsibilities-with-a-clear-decision-owner" class="hover:underline">Assign four responsibilities with a clear decision owner</a></li>
-              <li><a href="#follow-one-revenue-disagreement-through-to-a-resolution" class="hover:underline">Follow one revenue disagreement through to a resolution</a></li>
-              <li><a href="#keep-a-source-approval-record-that-teams-can-use" class="hover:underline">Keep a source approval record that teams can use</a></li>
-              <li><a href="#use-certification-as-evidence-and-document-its-scope" class="hover:underline">Use certification as evidence and document its scope</a></li>
-              <li><a href="#how-zenoptics-supports-the-approval-process" class="hover:underline">How ZenOptics supports the approval process</a></li>
-              <li><a href="#start-with-one-metric-and-prove-the-process-works" class="hover:underline">Start with one metric and prove the process works</a></li>
+              <li><a href="#access-does-not-establish-authority" class="hover:underline">Access Does Not Establish Authority</a></li>
+              <li><a href="#three-decisions-need-explicit-accountability" class="hover:underline">Three Decisions Need Explicit Accountability</a></li>
+              <li><a href="#four-roles-make-the-model-work" class="hover:underline">Four Roles Make the Model Work</a></li>
+              <li><a href="#an-example-two-revenue-figures-two-business-meanings" class="hover:underline">An Example: Two Revenue Figures, Two Business Meanings</a></li>
+              <li><a href="#certification-needs-business-context" class="hover:underline">Certification Needs Business Context</a></li>
+              <li><a href="#what-to-record-before-an-agent-uses-a-metric" class="hover:underline">What to Record Before an Agent Uses a Metric</a></li>
+              <li><a href="#how-zenoptics-connects-governance-context-and-decisions" class="hover:underline">How ZenOptics Connects Governance, Context and Decisions</a></li>
+              <li><a href="#start-with-one-disputed-kpi" class="hover:underline">Start With One Disputed KPI</a></li>
+              <li><a href="#frequently-asked-questions" class="hover:underline">Frequently Asked Questions</a></li>
+              <li><a href="#further-reading" class="hover:underline">Further Reading</a></li>
           </ol>
         </details>
         <div class="sticky top-28 hidden rounded-2xl bg-soft p-6 lg:block">
           <p class="font-semibold">On this page</p>
           <ol class="mt-4 list-decimal space-y-3 pl-5 text-sm leading-snug">
-              <li><a href="#approve-a-source-for-a-specific-business-question" class="hover:underline">Approve a source for a specific business question</a></li>
-              <li><a href="#assign-four-responsibilities-with-a-clear-decision-owner" class="hover:underline">Assign four responsibilities with a clear decision owner</a></li>
-              <li><a href="#follow-one-revenue-disagreement-through-to-a-resolution" class="hover:underline">Follow one revenue disagreement through to a resolution</a></li>
-              <li><a href="#keep-a-source-approval-record-that-teams-can-use" class="hover:underline">Keep a source approval record that teams can use</a></li>
-              <li><a href="#use-certification-as-evidence-and-document-its-scope" class="hover:underline">Use certification as evidence and document its scope</a></li>
-              <li><a href="#how-zenoptics-supports-the-approval-process" class="hover:underline">How ZenOptics supports the approval process</a></li>
-              <li><a href="#start-with-one-metric-and-prove-the-process-works" class="hover:underline">Start with one metric and prove the process works</a></li>
+              <li><a href="#access-does-not-establish-authority" class="hover:underline">Access Does Not Establish Authority</a></li>
+              <li><a href="#three-decisions-need-explicit-accountability" class="hover:underline">Three Decisions Need Explicit Accountability</a></li>
+              <li><a href="#four-roles-make-the-model-work" class="hover:underline">Four Roles Make the Model Work</a></li>
+              <li><a href="#an-example-two-revenue-figures-two-business-meanings" class="hover:underline">An Example: Two Revenue Figures, Two Business Meanings</a></li>
+              <li><a href="#certification-needs-business-context" class="hover:underline">Certification Needs Business Context</a></li>
+              <li><a href="#what-to-record-before-an-agent-uses-a-metric" class="hover:underline">What to Record Before an Agent Uses a Metric</a></li>
+              <li><a href="#how-zenoptics-connects-governance-context-and-decisions" class="hover:underline">How ZenOptics Connects Governance, Context and Decisions</a></li>
+              <li><a href="#start-with-one-disputed-kpi" class="hover:underline">Start With One Disputed KPI</a></li>
+              <li><a href="#frequently-asked-questions" class="hover:underline">Frequently Asked Questions</a></li>
+              <li><a href="#further-reading" class="hover:underline">Further Reading</a></li>
           </ol>
         </div>
       </aside>
       <article class="prose-zo max-w-[46rem]">
-<p>A regional director asks an AI assistant, “How much revenue did we close in Q3?” The assistant returns $48.2 million. Finance says the answer is $44.6 million. Both numbers came from reports people use every week.</p>
-<p>The assistant may have copied its source correctly and still answered the wrong business question. One report measures confirmed orders; the other measures recognized revenue. Giving the assistant access to both does not tell it which one applies to quarter close.</p>
-<p>The answer to the ownership question is straightforward: the accountable business owner approves the metric definition and which sources are suitable for each use. Analytics governance maintains that decision, and the AI application team implements and tests it. When sources disagree, the business owner resolves the dispute through a defined escalation route.</p>
-<p>At ZenOptics, we see analytics source approval as the connection between governed reports and reliable AI use. This article explains how to establish that connection, using one revenue example throughout.</p>
-<h2 id="approve-a-source-for-a-specific-business-question">Approve a source for a specific business question</h2>
-<p>Here, an analytics source means a report, dashboard or governed metric that an AI application references or uses to obtain an answer. The approval must identify the source and explain when it is appropriate to use it.</p>
-<p>“Approved revenue report” is incomplete. “Approved for reporting recognized revenue for the group fiscal quarter” gives the application team a usable rule. The record should also specify the business scope, reporting period, currency, relevant exclusions and required freshness.</p>
-<p>Access permission and business approval answer different questions. A user may be allowed to open a sales report even though it is unsuitable for financial close. Both controls are necessary: the application must respect access permissions and select a source approved for the question being answered.</p>
-<h2 id="assign-four-responsibilities-with-a-clear-decision-owner">Assign four responsibilities with a clear decision owner</h2>
-<p>The following is a recommended operating model. Organizations can use their existing teams; the essential requirement is that each responsibility has a named person and an agreed handoff.</p>
+<p>A regional director asks an AI assistant how Q3 revenue closed. The answer arrives in seconds. Finance challenges the number.</p>
+<p>The assistant has retrieved a real figure from an active dashboard. Finance is using a different report. One measures confirmed orders; the other measures recognized revenue. Both calculations may be accurate, but only one answers the question about the financial close.</p>
+<p>The disagreement exposes a gap that connecting AI to more data will not close: who has approved the analytics source for this business purpose, who owns the definition, and who can resolve a conflict?</p>
+<p>At ZenOptics, we believe trusted AI starts with governed analytics. Reports, dashboards and KPIs need visible ownership, clear definitions and an understood scope of use. That foundation helps AI interpret a business question and gives people a way to check the answer before acting on it.</p>
+<h2 id="access-does-not-establish-authority">Access Does Not Establish Authority</h2>
+<p>Permission to read a dashboard answers an access question. It does not establish whether that dashboard is appropriate for quarter close, demand planning or an executive performance review.</p>
+<p>An AI assistant can accurately summarize an unsuitable source. A more capable model still needs the business context that distinguishes recognized revenue from bookings, a calendar quarter from a fiscal period, or a global KPI from a regional variant.</p>
+<p>For CIOs, this creates a practical requirement: source approval must specify the questions an asset is approved to support. A trusted dashboard for commercial forecasting may be unsuitable for financial reporting without either dashboard being defective.</p>
+<p>When that distinction is missing, a disagreement between valid sources can become a dispute about AI reliability. Teams spend time reconciling answers instead of using them, and the CIO becomes the default escalation point.</p>
+<h2 id="three-decisions-need-explicit-accountability">Three Decisions Need Explicit Accountability</h2>
+<p><strong>Approve the source for a stated purpose.</strong> Record which report or KPI is authoritative for a defined use, including the business scope and reporting basis. “Approved for group financial close” provides direction that “approved” alone does not.</p>
+<p><strong>Own the metric definition.</strong> Assign a business owner who can approve what the metric means, including calculation logic, exclusions, reporting period and organizational scope. Data stewards and analytics teams maintain the record; the accountable business owner approves the meaning.</p>
+<p><strong>Resolve disagreements.</strong> Name the person who decides which definition and source apply when an answer is challenged. Record the rationale, effective date and escalation route so the same dispute does not restart with a different team.</p>
+<p>These decisions need to be implemented in the AI application. An approval written in a policy document will not influence source selection unless the relevant metadata, retrieval configuration and controls are connected to it.</p>
+<h2 id="four-roles-make-the-model-work">Four Roles Make the Model Work</h2>
+<p>The organization can usually assign these responsibilities to existing teams. The exact reporting lines will vary; the following is a practical operating model rather than a mandatory structure.</p>
 <div class="table-wrap"><table>
-<thead><tr><th>Responsibility</th><th>Accountable role</th><th>What the role must do</th></tr></thead>
+<thead><tr><th>Role</th><th>Accountability</th><th>Typical owner</th></tr></thead>
 <tbody>
-<tr><td>Approve meaning and permitted uses</td><td>Business metric owner</td><td>Approve the definition and source for each use; resolve disputes or escalate them.</td></tr>
-<tr><td>Maintain the approval record</td><td>Analytics governance lead or steward</td><td>Record the owner, source, scope, version and review date; coordinate changes.</td></tr>
-<tr><td>Maintain the analytics asset</td><td>BI or report owner</td><td>Validate calculations, filters and refresh status; flag changes affecting approval.</td></tr>
-<tr><td>Implement approval in the AI application</td><td>AI application owner</td><td>Configure source selection and access controls; test answers, ambiguity and exceptions.</td></tr>
+<tr><td>Business metric owner</td><td>Approves the definition and permitted business uses; resolves definition disputes.</td><td>Financial controller, sales operations leader or other domain executive.</td></tr>
+<tr><td>Analytics governance owner</td><td>Maintains source approvals, ownership, certification and review records across the analytics estate.</td><td>BI governance lead, data stewardship team or designated architecture function.</td></tr>
+<tr><td>AI application owner</td><td>Configures and tests how the agent uses approved sources and handles ambiguity or exceptions.</td><td>AI product owner and engineering team.</td></tr>
+<tr><td>Executive sponsor</td><td>Ensures decision rights are accepted across teams and resolves escalations beyond the metric owner’s authority.</td><td>CIO, CDO or relevant business executive.</td></tr>
 </tbody>
 </table></div>
-<p>For recognized revenue, the business owner might be the group financial controller, with the CFO as the escalation authority. A sales leader can own the separate bookings metric. Data governance supports the definitions and their maintenance; it does not automatically acquire authority to decide accounting policy.</p>
-<p>The CIO ensures these responsibilities are assigned and the teams can implement the decision. Enterprise architecture can advise on integration and system boundaries without becoming the default owner of every business metric. Documented roles and communication routes also align with the NIST AI RMF Playbook’s governance guidance.</p>
-<h2 id="follow-one-revenue-disagreement-through-to-a-resolution">Follow one revenue disagreement through to a resolution</h2>
-<p>Consider an illustrative manufacturer using an AI assistant over its analytics estate. The amounts and report names below are fictional, not ZenOptics customer results. Both reports cover the same business scope, currency and quarter, so the example isolates the difference in metric meaning.</p>
-<p>The commercial report, Revenue Performance, shows $48.2 million in confirmed order bookings. The finance report, Q3 Recognized Revenue, shows $44.6 million under the group’s revenue recognition policy. Confirmed orders and recognized revenue measure different events, so the totals need not match. The commercial report’s title makes that distinction easy to miss.</p>
-<h3 id="first-establish-what-each-number-represents">First establish what each number represents</h3>
-<p>The BI owners identify the reports and confirm the calculation, period, filters and refresh status behind each amount. The governance steward checks the recorded definitions and approvals. If the difference cannot be explained, the team investigates calculation or data issues before treating it as a definition dispute.</p>
-<h3 id="then-approve-the-source-for-the-intended-question">Then approve the source for the intended question</h3>
-<p>In this example, the controller confirms that questions about closed-period revenue must use recognized revenue from the finance report. The sales leader confirms that the commercial report remains appropriate for questions about confirmed bookings. It is relabeled to make its purpose clear.</p>
-<p>The steward records both uses and their owners. The AI application owner updates the source-selection configuration and tests that a close question uses the finance report, while a bookings question uses the commercial report. A new report must go through review before it becomes eligible for these uses.</p>
-<h3 id="make-the-answer-explain-its-basis">Make the answer explain its basis</h3>
-<p>For an authorized user, the expected answer is: “Q3 recognized revenue was $44.6 million, based on Q3 Recognized Revenue for the group fiscal quarter. Confirmed bookings were $48.2 million and are a separate measure.” The answer should include the relevant source reference and reporting dates.</p>
-<p>For an ambiguous question such as “How were sales in Q3?”, the assistant should ask whether the user means bookings or recognized revenue, unless an approved default applies. If authoritative sources genuinely conflict, it should flag the unresolved issue and route it for review. Any dependent action requiring a resolved figure should wait for the designated approval.</p>
-<h2 id="keep-a-source-approval-record-that-teams-can-use">Keep a source approval record that teams can use</h2>
-<p>Maintain a record for each metric and intended use, linked to its source assets. Related uses can share a record if their differences remain explicit. For the close question above, a completed record could look like this.</p>
+<p>A single person may hold more than one role. What matters is that business approval, governance maintenance, technical implementation and escalation are all assigned. The CIO sponsors the model without becoming the owner of every business metric.</p>
+<h2 id="an-example-two-revenue-figures-two-business-meanings">An Example: Two Revenue Figures, Two Business Meanings</h2>
+<p>The following scenario is illustrative. The figures and organization are hypothetical, not ZenOptics customer results.</p>
+<p>A manufacturer’s assistant returns Q3 revenue of $48.2 million from a commercial dashboard. Finance reports $44.6 million from the group close report. The team investigates five things before changing the assistant.</p>
+<p><strong>1. Identify the exact sources.</strong> Record the report, underlying metric, version or refresh time where available, and the source referenced in the answer. A dashboard title alone may not distinguish current and superseded versions.</p>
+<p><strong>2. Compare the definitions.</strong> The commercial dashboard measures confirmed order bookings. The finance report measures recognized revenue under the group’s policy. The labels appear similar, but the business events are different.</p>
+<p><strong>3. Compare scope and time.</strong> Check reporting entities, currency, exclusions and period boundaries. In this example, the commercial view uses a calendar quarter while finance uses a fiscal quarter ending on the last Sunday of September. The difference needs to be documented alongside the metric definition.</p>
+<p><strong>4. Check approval for the question.</strong> The commercial dashboard is certified for sales planning. That status does not establish authority for the financial close. The finance report is the designated close source, but its approval is not visible in the assistant’s context.</p>
+<p><strong>5. Confirm decision rights.</strong> The group financial controller approves recognized revenue as the definition for close questions. Sales operations remains accountable for bookings used in commercial planning. The governance owner records both definitions and their purposes.</p>
+<p>The AI application owner then configures and tests the assistant against that decision. Close questions should reference the designated finance source. Bookings questions should use the approved commercial source. If “revenue” is ambiguous, the assistant should ask which measure is intended or clearly state the definition and period it uses.</p>
+<p>For a financial close approval or another consequential action, an unresolved conflict should trigger human review before the workflow continues. Merely displaying both figures is insufficient when the next step commits the business to a decision.</p>
+<h2 id="certification-needs-business-context">Certification Needs Business Context</h2>
+<p>Certification is a useful trust signal. Its value depends on the criteria, authority and scope behind it.</p>
+<p><a href="https://learn.microsoft.com/en-us/power-bi/collaborate-share/service-endorsement-overview" target="_blank" rel="noopener">Microsoft’s Power BI documentation</a> distinguishes promotion from certification. Certification is restricted to administrator-designated reviewers and identifies content that meets the organization’s quality standards. <a href="https://help.tableau.com/current/server/en-us/datasource_certified.htm" target="_blank" rel="noopener">Tableau’s guidance</a> likewise describes certification against organizational standards and encourages clear certification guidelines.</p>
+<p>The question for a CIO is whether those standards also explain the business uses an asset supports, the metric owner and how conflicting sources are handled across platforms. Platform certification can support this model. Its presence alone does not answer every purpose-specific approval question.</p>
+<p>An enterprise analytics record makes these distinctions easier to find when the relevant reports live in different BI tools.</p>
+<h2 id="what-to-record-before-an-agent-uses-a-metric">What to Record Before an Agent Uses a Metric</h2>
+<p>Maintain a record for each governed metric definition and its approved uses, linked to the relevant analytics assets. Keep local variants separate when their scope or logic differs.</p>
 <div class="table-wrap"><table>
-<thead><tr><th>Field</th><th>Example entry</th></tr></thead>
+<thead><tr><th>Field</th><th>Illustrative entry</th></tr></thead>
 <tbody>
-<tr><td>Metric and intended use</td><td>Recognized revenue for group quarter close</td></tr>
-<tr><td>Business owner and approver</td><td>Group financial controller</td></tr>
-<tr><td>Definition and scope</td><td>Recognized revenue under the approved group policy; group reporting entities; USD</td></tr>
-<tr><td>Approved source</td><td>Q3 Recognized Revenue; record its catalog identifier and approved version</td></tr>
-<tr><td>Reporting basis</td><td>Group fiscal Q3; record exact start and end dates and close status</td></tr>
-<tr><td>Freshness requirement</td><td>Final close version; subsequent restatements require review</td></tr>
-<tr><td>Other permitted use</td><td>Confirmed bookings use Revenue Performance under a separate sales approval</td></tr>
-<tr><td>Unresolved conflict</td><td>Controller reviews; escalate to CFO within the agreed deadline</td></tr>
-<tr><td>Review triggers</td><td>Before the next close and whenever policy, scope, source logic or ownership changes</td></tr>
+<tr><td>Metric and purpose</td><td>Recognized revenue for group financial close.</td></tr>
+<tr><td>Accountable business owner</td><td>Group financial controller.</td></tr>
+<tr><td>Definition and scope</td><td>Current group revenue recognition policy; approved entities, currency and exclusions.</td></tr>
+<tr><td>Approved source</td><td>Group close report, with asset identifier and applicable version.</td></tr>
+<tr><td>Period and freshness</td><td>Group fiscal calendar; final close status and refresh timestamp.</td></tr>
+<tr><td>Related metric</td><td>Confirmed bookings for sales planning, owned by sales operations.</td></tr>
+<tr><td>Agent use and exceptions</td><td>Use the approved close source; clarify ambiguous questions; route unresolved close conflicts for review.</td></tr>
+<tr><td>Dispute and escalation</td><td>Controller decides; unresolved cross-domain issues escalate to the CFO under the agreed timetable.</td></tr>
+<tr><td>Review and decision history</td><td>Review on policy, source or ownership changes; record approver, rationale and effective date.</td></tr>
 </tbody>
 </table></div>
-<p>A named owner must be an active person with authority to decide. Link the approval to the source version and retain its effective date so reviewers can reconstruct which rules applied to an earlier answer. Make supporting records available according to the reader’s permissions.</p>
-<h2 id="use-certification-as-evidence-and-document-its-scope">Use certification as evidence and document its scope</h2>
-<p>Certification is valuable when it reflects a clear review process. Microsoft describes certified Fabric and Power BI items as content reviewed by organization-authorized reviewers against organizational quality standards. It distinguishes certification from promotion, which users with write permissions can apply.</p>
-<p>The practical question is what your certification covers. If your process already records approved business uses, reuse it. If it does not, add that scope. A report approved for bookings should not become the source for recognized revenue simply because both questions contain the word “revenue”. Across BI tools, teams also need a consistent way to find and interpret the approvals.</p>
-<h2 id="how-zenoptics-supports-the-approval-process">How ZenOptics supports the approval process</h2>
-<p>ZenOptics connects the analytics record, business context for AI and the workflows that use analytics. These capabilities support the responsibilities described above; the organization still appoints the people who approve definitions and uses.</p>
-<h3 id="atlas-makes-the-analytics-record-visible">Atlas makes the analytics record visible</h3>
-<p><a href="../../atlas/">Atlas</a> catalogs reports, dashboards and KPIs across connected BI tools and supports ownership, definitions, certification and available lineage and usage information. Its governance capabilities include approval and change workflows. In the revenue example, Atlas helps teams find the competing assets and review their owners and definitions before approving their uses. Available metadata depends on the connected sources.</p>
-<h3 id="nexus-gives-ai-the-business-context-behind-the-question">Nexus gives AI the business context behind the question</h3>
-<p><a href="../../nexus/">Nexus</a> builds on governed metadata from Atlas. Through semantic curation and a knowledge graph, teams organize definitions, aliases and relationships between reports, KPIs and business domains. For the example, that context helps an AI application distinguish recognized revenue from confirmed bookings and identify relevant reports. The application team must integrate the context and test that source selection follows the approved rules.</p>
-<h3 id="maestro-brings-reviews-into-the-business-workflow">Maestro brings reviews into the business workflow</h3>
-<p><a href="../../maestro/">Maestro</a> supports workflows with assigned owners, linked analytics, review points and records of evidence and decisions. In a close workflow, the team can configure where an AI-generated summary requires finance review before the process continues. Reviewers can examine the linked analytics and record their decision within the workflow.</p>
-<p>Access to underlying data still depends on the AI application, source-system permissions and integration setup. Cataloging or certifying a report does not itself grant a user access to it.</p>
-<h2 id="start-with-one-metric-and-prove-the-process-works">Start with one metric and prove the process works</h2>
-<p>Choose a metric that already causes disagreement, such as revenue, margin or inventory availability. Name the business approver, identify the reports in use and document which source applies to each business question. Assign the BI, governance and application owners who will maintain that decision.</p>
-<p>Before expanding the pilot, test a clear question, an ambiguous question, an unapproved source, an outdated report and a user without access. Verify both the selected source and the explanation shown to the user. Record failures and resolve them before allowing the answer to support an approval or action.</p>
-<p>The outcome to look for is concrete: the team can show why a source was selected, who approved that use and where an unresolved disagreement goes. That gives the next assistant deployment a process it can reuse.</p>
-<p><a href="../../schedule-a-demo/">Request a ZenOptics demo</a> to walk through one disputed KPI and see how Atlas, Nexus and Maestro can support its analytics record, business context and review workflow.</p>
-<p class="post-cta"><a href="../../">Explore ZenOptics</a></p>
+<p>Use the record to guide implementation and review. A newly connected dashboard should not automatically become an approved source for every agent question simply because it is accessible.</p>
+<h2 id="how-zenoptics-connects-governance-context-and-decisions">How ZenOptics Connects Governance, Context and Decisions</h2>
+<p>The ZenOptics Decision Intelligence Platform brings together three layers: knowing which analytics to trust, understanding their business meaning, and governing the workflows that use them.</p>
+<p><strong>Atlas: establish the analytics record.</strong> <a href="../../atlas/">Atlas</a> catalogs reports, dashboards and KPIs across connected BI tools, bringing together ownership, certification, definitions and available lineage and usage information. Its governance capabilities support the review and approval of analytics assets. In the revenue example, this provides a place to identify the relevant reports, check their owners and maintain approved KPI definitions. Available metadata and capabilities vary by connector.</p>
+<p><strong>Nexus: give AI the business context.</strong> <a href="../../nexus/">Nexus</a> builds on governed analytics metadata with curated definitions, aliases and business relationships. Its Semantic Curation Studio and Knowledge Graph help organize the context AI applications need to interpret business questions and identify relevant analytics. In the example, that context distinguishes bookings from recognized revenue and connects each to its intended use. Business stewards remain responsible for approving those distinctions.</p>
+<p><strong>Maestro: govern the workflow that follows.</strong> <a href="../../maestro/">Maestro</a> connects analytics to workflows with defined responsibilities, reviews, approvals and decision records. In a close workflow, teams can link relevant analytics, assign a reviewer and capture the decision made at the configured approval step. This helps preserve the evidence and accountability behind the action.</p>
+<p>Together, these layers support a practical path from governed analytics to business context and traceable decisions. Source access, agent retrieval behavior and permissions must still be configured and tested in the relevant applications and integrations. An approval record becomes effective when those controls apply it.</p>
+<h2 id="start-with-one-disputed-kpi">Start With One Disputed KPI</h2>
+<p>Choose a metric that already creates reconciliation work, such as revenue, margin, inventory availability or customer churn. Identify the competing reports and document their definitions, business purposes and owners.</p>
+<p>Then approve the sources for a small set of questions, configure the assistant to use those decisions, and test both clear and ambiguous requests. Include an outdated report, a conflicting definition and a question outside the approved scope. Check that the assistant cites the expected source or routes the exception appropriately.</p>
+<p>Measure whether the pilot reduces time spent reconciling answers, improves ownership coverage and makes decisions easier to reconstruct. Use those results to extend the model to additional metrics and workflows.</p>
+<p>The next disputed answer should have a route to resolution before it reaches the CIO. That route starts with a named owner, an approved purpose and business context the AI application can use.</p>
+<p>Explore ZenOptics to see how Atlas, Nexus and Maestro connect trusted analytics, business context and governed decision workflows. <a href="../../schedule-a-demo/">Request a demo</a>.</p>
+<h2 id="frequently-asked-questions">Frequently Asked Questions</h2>
+<h3 id="do-we-need-a-new-governance-committee">Do we need a new governance committee?</h3>
+<p>Usually, existing business owners, data stewards, analytics leaders and AI teams can carry these responsibilities. Start by assigning decision rights and an escalation route. Create a new body only if an existing structure cannot resolve cross-functional decisions.</p>
+<h3 id="who-owns-the-kpi-definition-the-business-or-data-governance">Who owns the KPI definition: the business or data governance?</h3>
+<p>The accountable business owner approves the meaning and permitted uses. Data governance coordinates standards, stewardship and documentation. Analytics teams implement the approved logic and maintain the relevant assets.</p>
+<h3 id="should-the-assistant-answer-when-two-sources-conflict">Should the assistant answer when two sources conflict?</h3>
+<p>For exploratory analysis, it can explain the difference and identify each source. When the question is ambiguous, it should seek clarification. Where an unresolved conflict could affect a consequential approval or action, require review before proceeding.</p>
+<h3 id="does-source-approval-replace-access-control">Does source approval replace access control?</h3>
+<p>No. Approval establishes suitability for a business purpose. Permissions establish who or what may access the source. A deployment needs both, along with checks that the assistant follows the intended source-selection rules.</p>
+<h2 id="further-reading">Further Reading</h2>
+<p>Microsoft and Tableau certification guidance is linked in the article. The following resources provide additional background on AI accountability and provenance; they do not prescribe this article’s operating model or certify ZenOptics capabilities.</p>
+<p><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI Risk Management Framework</a>: a voluntary framework for managing AI risks.</p>
+<p><a href="https://www.w3.org/TR/prov-overview/" target="_blank" rel="noopener">W3C PROV Overview</a>: concepts for describing the entities, activities and people involved in producing information.</p>
+<p><a href="https://www.gao.gov/products/gao-21-519sp" target="_blank" rel="noopener">GAO AI Accountability Framework</a>: practices organized around governance, data, performance and monitoring.</p>
       </article>
     </div>
 
