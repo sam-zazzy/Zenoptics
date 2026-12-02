@@ -29,7 +29,12 @@ norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("’", "'"
 # Extra images that are not inside the documents (Blog Images folder)
 COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126_Center.png",
           "post-acquisition-analytics-integration": f"{ARCHIVE}/Blog Images/post-acquisition-analytics-integration.png",
-          "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/analytics-source-approval-ownership.jpg"}
+          "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/who-approves-analytics-sources-ai-agents.png"}
+# Descriptive cover file name (default "cover" -> cover.webp and cover-800.webp). These covers keep the size of the
+# supplied image (already reduced to 50%) instead of the 1600px cap, and the hero cover gets the alt text below.
+COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents"}
+COVER_ALT = {"analytics-source-approval-ownership": "Who approves the analytics sources your AI agents use: confirmed bookings and recognized revenue reconciled through ZenOptics Atlas governed analytics sources"}
+def cv(slug): return COVER_NAME.get(slug, "cover")
 # Banners from the "Old Blog banners" folder (matched by date in the file name; see its _INDEX doc).
 # The text-free artwork is used (the title is already in the page hero), like the other covers.
 OLD = "Old Blog banners"
@@ -354,7 +359,7 @@ for slug, path in sorted(chosen.items()):
     out = f"assets/images/blog/{slug}"; os.makedirs(out, exist_ok=True)
     src = COVERS.get(slug) or docx_image(path)
     if src:
-        size = save_webp(src, f"{out}/cover.webp", 1600); save_webp(src, f"{out}/cover-800.webp", 800)
+        size = save_webp(src, f"{out}/{cv(slug)}.webp", 1600 if slug not in COVER_NAME else 10000); save_webp(src, f"{out}/{cv(slug)}-800.webp", 800)
     else:
         need_cover.append((slug, title)); size = (1600, 900)
     body = "\n".join(c["html"])
@@ -385,7 +390,7 @@ CARD_LI = "relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0
 def card(p, from_post):
     pre = "../../" if from_post else "../"; link = f"../{p['slug']}/" if from_post else f"{p['slug']}/"
     return f"""          <li class="{CARD_LI}">
-            <img src="{pre}assets/images/blog/{p['slug']}/cover-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <img src="{pre}assets/images/blog/{p['slug']}/{cv(p['slug'])}-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
             <div class="flex flex-1 flex-col p-6">
               <time datetime="{p['date']}" class="text-sm text-navy/70">{nice_date(p['date'])}</time>
               <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="{link}" class="after:absolute after:inset-0 focus-visible:outline-none">{esc(p['title'])}</a></h3>
@@ -410,7 +415,7 @@ def headings_with_ids(b):
 
 for slug, p in posts.items():
     url = f"{SITE}/blog/{slug}/"; body, toc = headings_with_ids(p["body"])
-    title = TITLE_TAG.get(slug) or f"{p['title']} | ZenOptics"; cover_abs = f"{SITE}/assets/images/blog/{slug}/cover.webp"; w, h = p["cover"]
+    title = TITLE_TAG.get(slug) or f"{p['title']} | ZenOptics"; cover_abs = f"{SITE}/assets/images/blog/{slug}/{cv(slug)}.webp"; w, h = p["cover"]
     ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
            "description": p["description"], "image": cover_abs, "mainEntityOfPage": url,
            "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}]
@@ -479,7 +484,7 @@ for slug, p in posts.items():
 
     <!-- ============ COVER IMAGE ============ -->
     <div class="container-x pt-10">
-      <img src="../../assets/images/blog/{slug}/cover.webp" alt="" width="{w}" height="{h}" fetchpriority="high" decoding="async" class="mx-auto h-auto w-full max-w-4xl rounded-2xl">
+      <img src="../../assets/images/blog/{slug}/{cv(slug)}.webp" alt="{esc(COVER_ALT.get(slug, ''))}" width="{w}" height="{h}" fetchpriority="high" decoding="async" class="mx-auto h-auto w-full max-w-4xl rounded-2xl">
     </div>
 
     <!-- ============ ARTICLE ============ -->
@@ -518,7 +523,7 @@ top = ordered[0]
 latest = f"""    <!-- ============ LATEST POST ============ -->
     <section class="container-x pt-12 lg:pt-16" aria-label="Latest post">
       <article class="{CARD_LI.replace('flex flex-col', 'grid')} lg:grid-cols-[1.25fr_1fr]">
-        <img src="../assets/images/blog/{top['slug']}/cover.webp" alt="" width="1200" height="675" fetchpriority="high" decoding="async" class="aspect-video size-full object-cover lg:aspect-auto">
+        <img src="../assets/images/blog/{top['slug']}/{cv(top['slug'])}.webp" alt="" width="1200" height="675" fetchpriority="high" decoding="async" class="aspect-video size-full object-cover lg:aspect-auto">
         <div class="flex flex-col justify-center p-7 sm:p-10">
           <time datetime="{top['date']}" class="text-sm text-navy/70">{nice_date(top['date'])}</time>
           <h2 class="mt-3 text-2xl leading-tight font-semibold sm:text-3xl"><a href="{top['slug']}/" class="after:absolute after:inset-0 focus-visible:outline-none">{esc(top['title'])}</a></h2>

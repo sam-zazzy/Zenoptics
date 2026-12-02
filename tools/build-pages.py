@@ -247,16 +247,17 @@ import glob as _glob, json as _json, datetime as _dt
 def _post(f):
     s = open(f, encoding="utf-8").read()
     slug = f.split("/")[1]
-    if not os.path.exists(f"assets/images/blog/{slug}/cover-800.webp"): return None
+    img = sorted(_glob.glob(f"assets/images/blog/{slug}/*-800.webp"))  # cover-800.webp, or a descriptive name
+    if not img: return None
     ld = _json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S).group(1))
-    return dict(slug=slug, title=ld["headline"], date=ld["datePublished"], desc=ld.get("description", ""))
+    return dict(img=img[0], slug=slug, title=ld["headline"], date=ld["datePublished"], desc=ld.get("description", ""))
 import os
 posts = sorted(filter(None, (_post(f) for f in _glob.glob("blog/*/index.html"))), key=lambda p: p["date"], reverse=True)
 
 def blog_card(p):
     d = _dt.date.fromisoformat(p["date"]).strftime("%B %-d, %Y")
     return f"""          <li class="{CARD}">
-            <img src="../assets/images/blog/{p['slug']}/cover-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <img src="../{p['img']}" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
             <div class="flex flex-1 flex-col p-6">
               <span class="text-xs font-semibold tracking-wider text-brand-blue uppercase">Blog</span>
               <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../blog/{p['slug']}/" class="after:absolute after:inset-0 focus-visible:outline-none">{html.escape(p['title'])}</a></h3>
