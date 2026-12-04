@@ -29,11 +29,14 @@ norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("’", "'"
 # Extra images that are not inside the documents (Blog Images folder)
 COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126_Center.png",
           "post-acquisition-analytics-integration": f"{ARCHIVE}/Blog Images/post-acquisition-analytics-integration.png",
-          "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/who-approves-analytics-sources-ai-agents.png"}
+          "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/who-approves-analytics-sources-ai-agents.png",
+          "ai-assistant-source-suitability-review": f"{ARCHIVE}/Blog Images/are-ai-assistant-reports-fit-for-use.jpg"}
 # Descriptive cover file name (default "cover" -> cover.webp and cover-800.webp). These covers keep the size of the
 # supplied image (already reduced to 50%) instead of the 1600px cap, and the hero cover gets the alt text below.
-COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents"}
-COVER_ALT = {"analytics-source-approval-ownership": "Who approves the analytics sources your AI agents use: confirmed bookings and recognized revenue reconciled through ZenOptics Atlas governed analytics sources"}
+COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents",
+              "ai-assistant-source-suitability-review": "are-ai-assistant-reports-fit-for-use"}
+COVER_ALT = {"ai-assistant-source-suitability-review": "Are your AI assistant's reports still fit for use: an approved cost report whose calculation changed, checked in ZenOptics Atlas for source scope, definition changes, source ownership and business purpose",
+             "analytics-source-approval-ownership": "Who approves the analytics sources your AI agents use: confirmed bookings and recognized revenue reconciled through ZenOptics Atlas governed analytics sources"}
 def cv(slug): return COVER_NAME.get(slug, "cover")
 # Banners from the "Old Blog banners" folder (matched by date in the file name; see its _INDEX doc).
 # The text-free artwork is used (the title is already in the page hero), like the other covers.
@@ -78,9 +81,11 @@ COVERS.update({s: f"{OLD}/{f}" for s, f in {
 }.items()})
 
 # Posts published after the status sheet was made: {slug: date}. Their document may still carry a NOT YET PUBLISHED flag.
-PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-12-02"}
+PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-12-02",
+           "ai-assistant-source-suitability-review": "2026-12-04"}
 # Meta description supplied with the post when the document has none
-META = {"analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
+META = {"ai-assistant-source-suitability-review": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.",
+        "analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
 # Meta title supplied with the post (default: "<post title> | ZenOptics")
 TITLE_TAG = {"analytics-source-approval-ownership": "Who Approves AI Analytics Sources? | ZenOptics"}
 # Where the closing call to action points (default: the demo page)
@@ -137,7 +142,7 @@ published = set(chosen) | existing
 REPO_DIRS = {d for d in os.listdir(".") if os.path.isfile(os.path.join(d, "index.html"))}
 
 # ---------------- docx helpers ----------------
-LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details",
+LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details", "social media post copy and hashtags",
           "source and internal link references", "linkedin post copy", "seo and aeo publishing metadata"}
 META_LINE = re.compile(r"^(role|primary[ _]keywords?|audience|seo[ _]title|meta[ _]description|proposed[ _]slug|distinct[ _]angle|website[ _]copy|"
                        r"related[ _]searches|secondary[ _]keywords?|url[ _]slug|slug|url|title|subtitle|hub|internal[ _]links?|status|cluster)\s*[:|]", re.I)

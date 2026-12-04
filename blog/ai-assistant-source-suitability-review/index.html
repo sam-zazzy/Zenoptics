@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Are Your AI Assistant’s Reports Still Fit for Use? | ZenOptics</title>
+  <meta name="description" content="Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant&#x27;s analytics sources fit for use.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://zenoptics.com/blog/ai-assistant-source-suitability-review/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZenOptics">
+  <meta property="og:title" content="Are Your AI Assistant’s Reports Still Fit for Use? | ZenOptics">
+  <meta property="og:description" content="Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant&#x27;s analytics sources fit for use.">
+  <meta property="og:url" content="https://zenoptics.com/blog/ai-assistant-source-suitability-review/">
+  <meta property="og:image" content="https://zenoptics.com/assets/images/blog/ai-assistant-source-suitability-review/are-ai-assistant-reports-fit-for-use.webp">
+  <meta property="article:published_time" content="2026-12-04">
+  <link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Are Your AI Assistant’s Reports Still Fit for Use?", "datePublished": "2026-12-04", "description": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.", "image": "https://zenoptics.com/assets/images/blog/ai-assistant-source-suitability-review/are-ai-assistant-reports-fit-for-use.webp", "mainEntityOfPage": "https://zenoptics.com/blog/ai-assistant-source-suitability-review/", "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is approved source drift the same as model drift?", "acceptedAnswer": {"@type": "Answer", "text": "No. This review concerns changes in analytics sources, access, definitions, ownership, and permitted use. It can identify governance problems even when the underlying AI model has not changed."}}, {"@type": "Question", "name": "Does source certification mean an agent can use the source for any question?", "acceptedAnswer": {"@type": "Answer", "text": "Certification must be interpreted against the organization’s criteria and the asset’s intended use. Tableau’s certification documentation explicitly recommends defining what certification means and allows certification notes to communicate intended use. Agent-specific approval should additionally address the question, operating identity, and restrictions involved."}}, {"@type": "Question", "name": "Will restricting the agent to approved sources prevent drift?", "acceptedAnswer": {"@type": "Answer", "text": "An enforced restriction reduces the risk of retrieving unapproved sources. Teams still need to review changes within approved assets, ownership gaps, and questions that exceed the approved purpose."}}, {"@type": "Question", "name": "Does ordinary monitoring detect these problems?", "acceptedAnswer": {"@type": "Answer", "text": "Availability and latency monitoring will not establish source suitability. Monitoring can detect source drift when it explicitly evaluates retrieval scope, definition changes, approval status, ownership, or use-case boundaries."}}, {"@type": "Question", "name": "What should happen if an unsuitable source was used?", "acceptedAnswer": {"@type": "Answer", "text": "Identify the affected source version and time period, then examine the available interaction evidence. Determine which answers and decisions may have been affected, involve the responsible business owner, and correct or withdraw outputs where necessary. Document any limits in the evidence so the impact assessment does not imply more certainty than the records support."}}]}</script>
+</head>
+<body class="bg-white font-sans text-navy antialiased">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-navy focus:shadow-lg">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="container-x flex flex-wrap items-center justify-between gap-x-3 sm:gap-x-6">
+      <a href="../../" class="flex h-[72px] items-center" aria-label="ZenOptics home"><img src="../../assets/images/logo.svg" alt="ZenOptics" class="h-7 w-auto sm:h-8"></a>
+      <!-- Main menu. On phones it opens from the burger button (script.js). -->
+      <nav aria-label="Main" id="main-menu" class="order-last hidden w-full border-t border-slate-100 md:order-none md:block md:w-auto md:border-0">
+        <ul class="flex flex-col gap-1 py-3 text-base font-medium md:flex-row md:items-center md:gap-8 md:py-0 md:text-sm">
+          <li><a href="../../atlas/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Atlas</a></li>
+          <li><a href="../../nexus/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Nexus</a></li>
+          <li><a href="../../maestro/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Maestro</a></li>
+          <li><a href="../" class="border-b-2 border-brand-orange inline-block py-2 md:py-1">Blog</a></li>
+          <li class="pt-2 md:hidden"><button type="button" data-demo-open class="btn w-full justify-center bg-brand-orange py-3 text-navy-deep">Get Demo</button></li>
+        </ul>
+      </nav>
+      <button type="button" data-demo-open class="btn bg-brand-orange text-navy-deep max-md:hidden">Get Demo</button>
+      <!-- Burger button: phones and small tablets only -->
+      <button type="button" data-menu-toggle aria-controls="main-menu" aria-expanded="false" aria-label="Open menu" class="-mr-2 flex size-11 items-center justify-center rounded-lg text-navy hover:bg-slate-100 md:hidden">
+        <svg data-menu-icon="open" class="size-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg data-menu-icon="close" class="hidden size-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ ANNOUNCEMENT (hidden for now: remove the "hidden" class to show it again) ============ -->
+  <div class="hidden bg-brand-blue px-4 py-3 text-center text-sm text-white">
+    ZenOptics was recognized as a Sample Vendor in Gartner® Hype Cycle™ for Data and Analytics Governance, 2026
+    <span class="mx-1 opacity-70">|</span>
+    <a href="#" class="font-medium text-brand-orange underline underline-offset-2">Learn more</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ POST HEADER ============ -->
+    <!-- Built from the Blog Content Archive (Word document) by tools/build-blog-archive.py -->
+    <section class="relative overflow-hidden bg-navy text-white">
+      <img src="../../assets/images/imgi_52_circle.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -top-24 -left-24 size-64">
+      <img src="../../assets/images/imgi_52_circle.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -right-28 -bottom-24 size-80">
+      <div class="container-x relative py-12 sm:py-16">
+        <nav aria-label="Breadcrumb"><a href="../" class="text-sm font-medium text-white/85 underline-offset-4 hover:underline">Blog</a></nav>
+        <h1 class="mt-4 max-w-4xl text-3xl leading-tight font-semibold [text-shadow:0_5px_19px_#1f7bc0] sm:text-[42px]">Are Your AI Assistant’s Reports Still Fit for Use?</h1>
+        <p class="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-white/85">
+          <span>Published <time datetime="2026-12-04">December 4, 2026</time></span>
+          <span>8 min read</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ COVER IMAGE ============ -->
+    <div class="container-x pt-10">
+      <img src="../../assets/images/blog/ai-assistant-source-suitability-review/are-ai-assistant-reports-fit-for-use.webp" alt="Are your AI assistant&#x27;s reports still fit for use: an approved cost report whose calculation changed, checked in ZenOptics Atlas for source scope, definition changes, source ownership and business purpose" width="1600" height="835" fetchpriority="high" decoding="async" class="mx-auto h-auto w-full max-w-4xl rounded-2xl">
+    </div>
+
+    <!-- ============ ARTICLE ============ -->
+    <div class="container-x grid grid-cols-1 gap-10 py-12 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-16 lg:py-16">
+      <aside class="lg:order-last" aria-label="On this page">
+        <details class="rounded-2xl bg-soft p-5 lg:hidden">
+          <summary class="font-semibold">On this page</summary>
+          <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm">
+              <li><a href="#how-approved-sources-can-become-unsuitable" class="hover:underline">How approved sources can become unsuitable</a></li>
+              <li><a href="#record-the-approval-baseline-first" class="hover:underline">Record the approval baseline first</a></li>
+              <li><a href="#four-checks-for-sources-definitions-ownership-and-business-purpose" class="hover:underline">Four checks for sources, definitions, ownership and business purpose</a></li>
+              <li><a href="#a-worked-example-an-assistant-with-eleven-approved-sources" class="hover:underline">A worked example: an assistant with eleven approved sources</a></li>
+              <li><a href="#turn-each-finding-into-a-corrective-action" class="hover:underline">Turn each finding into a corrective action</a></li>
+              <li><a href="#assign-responsibility-across-governance-business-and-engineering" class="hover:underline">Assign responsibility across governance, business, and engineering</a></li>
+              <li><a href="#set-a-review-cadence-and-respond-to-changes" class="hover:underline">Set a review cadence and respond to changes</a></li>
+              <li><a href="#how-zenoptics-supports-analytics-source-visibility-and-context" class="hover:underline">How ZenOptics supports analytics source visibility and context</a></li>
+              <li><a href="#start-with-one-assistant-and-one-business-decision" class="hover:underline">Start with one assistant and one business decision</a></li>
+              <li><a href="#frequently-asked-questions" class="hover:underline">Frequently asked questions</a></li>
+          </ol>
+        </details>
+        <div class="sticky top-28 hidden rounded-2xl bg-soft p-6 lg:block">
+          <p class="font-semibold">On this page</p>
+          <ol class="mt-4 list-decimal space-y-3 pl-5 text-sm leading-snug">
+              <li><a href="#how-approved-sources-can-become-unsuitable" class="hover:underline">How approved sources can become unsuitable</a></li>
+              <li><a href="#record-the-approval-baseline-first" class="hover:underline">Record the approval baseline first</a></li>
+              <li><a href="#four-checks-for-sources-definitions-ownership-and-business-purpose" class="hover:underline">Four checks for sources, definitions, ownership and business purpose</a></li>
+              <li><a href="#a-worked-example-an-assistant-with-eleven-approved-sources" class="hover:underline">A worked example: an assistant with eleven approved sources</a></li>
+              <li><a href="#turn-each-finding-into-a-corrective-action" class="hover:underline">Turn each finding into a corrective action</a></li>
+              <li><a href="#assign-responsibility-across-governance-business-and-engineering" class="hover:underline">Assign responsibility across governance, business, and engineering</a></li>
+              <li><a href="#set-a-review-cadence-and-respond-to-changes" class="hover:underline">Set a review cadence and respond to changes</a></li>
+              <li><a href="#how-zenoptics-supports-analytics-source-visibility-and-context" class="hover:underline">How ZenOptics supports analytics source visibility and context</a></li>
+              <li><a href="#start-with-one-assistant-and-one-business-decision" class="hover:underline">Start with one assistant and one business decision</a></li>
+              <li><a href="#frequently-asked-questions" class="hover:underline">Frequently asked questions</a></li>
+          </ol>
+        </div>
+      </aside>
+      <article class="prose-zo max-w-[46rem]">
+<p>An AI assistant can keep answering questions even after the reports behind its answers have changed.</p>
+<p>A finance team may approve a cost report for margin analysis in March. In September, the report’s calculation changes to exclude intercompany charges. The assistant still recognizes the report, can still access it, and may continue using it. Yet the definition that supported the original approval has changed.</p>
+<p>The answer may look reasonable. The report may still be certified. Neither establishes that the source remains suitable for the question.</p>
+<p>A source suitability review compares an AI assistant’s current analytics sources and usage with the conditions under which those sources were approved. Teams use it to examine source scope, definitions, ownership, and business purpose, and determine whether changes require action.</p>
+<h2 id="how-approved-sources-can-become-unsuitable">How approved sources can become unsuitable</h2>
+<p>An approved report can become unsuitable when its definition, ownership, availability, or actual use changes. This article uses “approved source drift” to describe movement away from the conditions recorded at approval.</p>
+<p>That baseline should identify more than report names. It should state which agent may use each source, for which business questions, under which definitions and restrictions, and with whose approval.</p>
+<p>Four common changes can weaken that agreement:</p>
+<ul>
+<li><strong>Access expands.</strong> A connector, workspace permission, or retrieval configuration makes additional assets available to the agent.</li>
+<li><strong>Meaning changes.</strong> An approved report retains its identity while a calculation, filter, reporting period, or upstream dependency changes.</li>
+<li><strong>Accountability becomes unclear.</strong> The person responsible for a source leaves or changes roles without transferring ownership.</li>
+<li><strong>Business use expands.</strong> An assistant approved for consolidated sales reporting starts answering questions about regional profitability.</li>
+</ul>
+<p>These changes do not automatically make an answer wrong. They create conditions that require review.</p>
+<p>For example, a new report in a workspace matters only if the agent’s identity and retrieval configuration allow it to discover or query that report. Likewise, an ownership change does not prove a calculation is inaccurate, but it can leave nobody accountable for maintaining its approval.</p>
+<h2 id="record-the-approval-baseline-first">Record the approval baseline first</h2>
+<p>A list of approved report names is insufficient for a meaningful comparison. Names can change, duplicate reports can share similar names, and the underlying semantic model can change while the report remains untouched.</p>
+<p>For each approved source, record:</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Baseline field</th><th>What it establishes</th></tr></thead>
+<tbody>
+<tr><td>Source identifier and platform</td><td>The specific report, dataset, semantic model, or other asset covered by approval</td></tr>
+<tr><td>Agent and access identity</td><td>The application and user or service identity through which access occurs</td></tr>
+<tr><td>Approved business purpose</td><td>The questions, decisions, and business domains the source supports</td></tr>
+<tr><td>Definition and restrictions</td><td>Relevant calculations, filters, dimensions, freshness requirements, and exclusions</td></tr>
+<tr><td>Version evidence</td><td>A dated definition snapshot, deployment version, or change record</td></tr>
+<tr><td>Accountable owner and approver</td><td>Who maintains the source and who authorizes its use</td></tr>
+<tr><td>Approval and review dates</td><td>When approval occurred and when it must be reconsidered</td></tr>
+</tbody>
+</table></div>
+<p>Where a report depends on a separate semantic model, include that dependency. Recording the report alone can miss changes to the measures it displays.</p>
+<p>If historical definitions were never retained, establish a baseline now. Document the gap rather than treating the current version as evidence of what was approved previously.</p>
+<h2 id="four-checks-for-sources-definitions-ownership-and-business-purpose">Four checks for sources, definitions, ownership and business purpose</h2>
+<h3 id="1-can-the-agent-retrieve-anything-outside-its-approved-sources">1. Can the agent retrieve anything outside its approved sources?</h3>
+<p>Compare the approved source list with the assets available through the agent’s actual retrieval and query paths.</p>
+<p>Inspect the operating identity, connector configuration, workspace permissions, retrieval filters, and other access controls that determine what the agent can use. Where agents act on behalf of individual users, account for differences in those users’ permissions.</p>
+<p>Distinguish three categories:</p>
+<ul>
+<li><strong>Accessible:</strong> The operating identity has permission to access the asset.</li>
+<li><strong>Retrievable:</strong> The agent’s configured tools or retrieval process can select or query it.</li>
+<li><strong>Used:</strong> Execution evidence shows that the asset contributed to a particular interaction.</li>
+</ul>
+<p>A source can be accessible without being retrievable, and retrievable without ever being used. Each category requires a different response.</p>
+<p>If an unapproved source is retrievable, investigate the exposure and adjust the relevant controls. If it was used, also assess the answers it supported.</p>
+<p><a href="https://learn.microsoft.com/en-us/fabric/admin/operation-list" target="_blank" rel="noopener">Microsoft documents Fabric and Power BI audit operations</a> that can contribute evidence about activity and changes. Those records must be matched to the integration being reviewed; their existence does not establish a complete record of every agent interaction.</p>
+<h3 id="2-have-approved-sources-changed-in-ways-that-affect-their-meaning">2. Have approved sources changed in ways that affect their meaning?</h3>
+<p>Compare the current source and its relevant dependencies with the approval baseline.</p>
+<p>Review changes to:</p>
+<ul>
+<li>KPI calculations and aggregation rules.</li>
+<li>Included entities, regions, products, or transactions.</li>
+<li>Date logic, fiscal calendars, and comparison periods.</li>
+<li>Currency conversion and allocation methods.</li>
+<li>Refresh schedules and data completeness.</li>
+<li>Upstream datasets and semantic models.</li>
+</ul>
+<p>A modified timestamp is a useful screening signal. It does not explain whether the change matters.</p>
+<p>Changing a chart color may require no further action. Changing whether margin includes intercompany charges may require renewed approval for specific uses.</p>
+<p>The business owner should determine whether the updated definition remains suitable for the approved question. Where the implications are unclear, hold the affected use for review or route it to a person who can validate the answer.</p>
+<h3 id="3-does-every-source-still-have-an-accountable-owner">3. Does every source still have an accountable owner?</h3>
+<p>Check that the recorded owner remains responsible for the asset and can authorize or coordinate corrective action.</p>
+<p>A directory lookup can establish that someone still works at the company. It cannot establish that they still own the metric.</p>
+<p>Confirm that the owner:</p>
+<ul>
+<li>Accepts responsibility for the source and its definition.</li>
+<li>Understands the approved AI use.</li>
+<li>Can resolve questions or identify the appropriate approver.</li>
+<li>Has a documented replacement or escalation route.</li>
+</ul>
+<p>For critical sources, assign an accountable business role as well as a named contact. That makes ownership easier to transfer when people move.</p>
+<p>A missing owner should produce a reassignment task with a deadline. For a source supporting a consequential decision, unresolved ownership may also justify restricting its use until accountability is restored.</p>
+<h3 id="4-do-actual-questions-still-match-the-approved-purpose">4. Do actual questions still match the approved purpose?</h3>
+<p>Review the assistant’s current use cases and a sample of real interactions.</p>
+<p>A report approved for consolidated revenue reporting may not support customer profitability analysis. It may lack cost allocations, use the wrong reporting grain, or exclude information needed for the new question.</p>
+<p>For each sampled interaction, ask:</p>
+<ul>
+<li>Was the question within the approved business scope?</li>
+<li>Were the selected sources approved for that purpose?</li>
+<li>Were the definition, dimensions, filters, and period appropriate?</li>
+<li>Did the assistant recognize missing evidence or answer beyond what the sources supported?</li>
+</ul>
+<p>Use interaction records and tool execution evidence where available. A source citation displayed in an answer should not automatically be treated as a complete execution record.</p>
+<p>Sampling can reveal problems, but it cannot establish that every interaction was compliant. Review all available interactions associated with a confirmed issue when assessing its impact.</p>
+<h2 id="a-worked-example-an-assistant-with-eleven-approved-sources">A worked example: an assistant with eleven approved sources</h2>
+<p>Consider a hypothetical logistics business. Its assistant was approved to answer consolidated monthly margin questions using eleven analytics sources.</p>
+<p>A subsequent review identifies four issues.</p>
+<p><strong>Three additional sources are retrievable.</strong> Two became available through expanded connector scope. A third is a restored report that the original approval excluded. This establishes an exposure requiring review. It does not establish that the assistant used those reports.</p>
+<p><strong>One approved cost definition has changed.</strong> Intercompany charges were removed from a measure. The change may be appropriate for the report’s current finance audience, but its suitability for the assistant’s margin questions requires confirmation.</p>
+<p><strong>Two ownership records are outdated.</strong> Both named owners have left. Replacement owners must accept responsibility and confirm the sources’ current approval status.</p>
+<p><strong>The assistant is answering regional profitability questions.</strong> Its approval covers consolidated monthly margin. The regional use requires separate validation of allocation rules and reporting detail.</p>
+<p>These findings require different actions. Expanding the approved list would not resolve the changed calculation, missing owners, or unsupported business use.</p>
+<h2 id="turn-each-finding-into-a-corrective-action">Turn each finding into a corrective action</h2>
+<p>Maintain one record per finding so that separate issues can be assigned, tracked, and closed independently.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Finding</th><th>Immediate response</th><th>Accountable role</th><th>Evidence needed to close</th></tr></thead>
+<tbody>
+<tr><td>Unapproved source is retrievable</td><td>Restrict retrieval or obtain explicit approval; investigate usage</td><td>Agent integration owner</td><td>Verified retrieval controls and documented disposition</td></tr>
+<tr><td>Approved calculation has changed</td><td>Review suitability and assess potentially affected answers</td><td>Business metric owner</td><td>Approved definition, impact assessment, and updated baseline</td></tr>
+<tr><td>Source owner is missing</td><td>Assign a replacement and review continued use</td><td>Analytics governance lead</td><td>Accepted ownership and current approval status</td></tr>
+<tr><td>Questions exceed approved scope</td><td>Limit the unsupported use or route it for review</td><td>AI use-case owner</td><td>Validated sources, evaluation results, and scope approval</td></tr>
+</tbody>
+</table></div>
+<p>Every finding should also have a severity, due date, and closure decision.</p>
+<p>Prioritize according to the decision affected, evidence of actual use, and the scale of potential impact. An unapproved test report that was never selected requires a different response from a changed profitability measure used in management reporting.</p>
+<p>Do not close a finding merely because somebody edited the register. Verify that the relevant configuration, definition, ownership, or approved use has been corrected.</p>
+<h2 id="assign-responsibility-across-governance-business-and-engineering">Assign responsibility across governance, business, and engineering</h2>
+<p>The review needs contributions from several teams.</p>
+<p>Analytics governance can coordinate the approved source register and review process. Platform and integration teams provide evidence about effective access and retrieval. Business owners judge whether definitions remain fit for purpose. The AI application owner supplies interaction evidence and implements changes to agent behavior.</p>
+<p>For consequential uses, the person approving an exception should have authority to accept its business implications. Additional independent review may be appropriate according to the organization’s governance structure.</p>
+<p>This approach is consistent with <a href="https://airc.nist.gov/airmf-resources/airmf/5-sec-core/" target="_blank" rel="noopener">NIST’s AI Risk Management Framework</a>, which addresses ongoing monitoring, periodic review, and defined accountability. The framework is voluntary; it does not prescribe the four-check method or a monthly review schedule described here.</p>
+<h2 id="set-a-review-cadence-and-respond-to-changes">Set a review cadence and respond to changes</h2>
+<p>A monthly review can be a practical starting point for a bounded assistant whose sources change infrequently. Set the frequency according to business impact, change volume, and the controls already operating.</p>
+<p>Trigger an additional review when:</p>
+<ul>
+<li>An assistant gains a new business purpose.</li>
+<li>A connector, access identity, or retrieval configuration changes.</li>
+<li>Relevant workspace permissions expand.</li>
+<li>A critical measure or dependency changes.</li>
+<li>A source loses certification or ownership.</li>
+<li>A migration, restore, or consolidation changes source availability.</li>
+</ul>
+<p>For critical definitions and access changes, checks should form part of the release or change process. Waiting for the next scheduled review can leave a known gap unresolved.</p>
+<h2 id="how-zenoptics-supports-analytics-source-visibility-and-context">How ZenOptics supports analytics source visibility and context</h2>
+<p>Teams reviewing source suitability need a dependable record of the analytics estate and the business meaning behind its assets. The four checks above describe a team-led review process; they are not a claim that Atlas automatically performs every check or detects every source change.</p>
+<p><a href="../../atlas/">ZenOptics Atlas</a> brings reports, dashboards, and KPIs from connected BI tools into a governed catalog. It supports ownership, certification, definitions, and available lineage and usage information. These capabilities help teams identify the approved asset and organize the evidence needed for source reviews. Coverage depends on the connected platforms and available metadata.</p>
+<p><a href="../../nexus/">ZenOptics Nexus</a> builds on governed metadata with business terms, KPI definitions, and relationships that AI applications can use to interpret questions and identify relevant analytics. That context supports reviewing whether a source fits a particular business purpose.</p>
+<p>Business owners remain responsible for deciding whether a changed report is suitable for a particular use. Effective permissions, retrieval restrictions, historical version evidence, and interaction logging must be established through the specific deployment and source systems. Certification is a trust signal; it does not itself enforce which sources an assistant can access or select. A catalog entry alone cannot prove what an agent could retrieve or what it used in a past answer.</p>
+<h2 id="start-with-one-assistant-and-one-business-decision">Start with one assistant and one business decision</h2>
+<p>Choose a production assistant with a clearly defined purpose. Confirm its approved sources, operating identity, relevant definitions, and accountable owners.</p>
+<p>Run all four checks. Record what you can verify, where evidence is missing, and who will resolve each finding. Then verify the corrective actions and retain the updated baseline for the next review.</p>
+<p>The useful outcome is a current, defensible connection between a business question, the sources permitted to answer it, and the people responsible for keeping those sources suitable.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="is-approved-source-drift-the-same-as-model-drift">Is approved source drift the same as model drift?</h3>
+<p>No. This review concerns changes in analytics sources, access, definitions, ownership, and permitted use. It can identify governance problems even when the underlying AI model has not changed.</p>
+<h3 id="does-source-certification-mean-an-agent-can-use-the-source-for-any-question">Does source certification mean an agent can use the source for any question?</h3>
+<p>Certification must be interpreted against the organization’s criteria and the asset’s intended use. <a href="https://help.tableau.com/current/online/en-gb/datasource_certified.htm" target="_blank" rel="noopener">Tableau’s certification documentation</a> explicitly recommends defining what certification means and allows certification notes to communicate intended use. Agent-specific approval should additionally address the question, operating identity, and restrictions involved.</p>
+<h3 id="will-restricting-the-agent-to-approved-sources-prevent-drift">Will restricting the agent to approved sources prevent drift?</h3>
+<p>An enforced restriction reduces the risk of retrieving unapproved sources. Teams still need to review changes within approved assets, ownership gaps, and questions that exceed the approved purpose.</p>
+<h3 id="does-ordinary-monitoring-detect-these-problems">Does ordinary monitoring detect these problems?</h3>
+<p>Availability and latency monitoring will not establish source suitability. Monitoring can detect source drift when it explicitly evaluates retrieval scope, definition changes, approval status, ownership, or use-case boundaries.</p>
+<h3 id="what-should-happen-if-an-unsuitable-source-was-used">What should happen if an unsuitable source was used?</h3>
+<p>Identify the affected source version and time period, then examine the available interaction evidence. Determine which answers and decisions may have been affected, involve the responsible business owner, and correct or withdraw outputs where necessary. Document any limits in the evidence so the impact assessment does not imply more certainty than the records support.</p>
+      </article>
+    </div>
+
+    <!-- ============ ONE PLATFORM, THREE LAYERS (same card lines as the product pages) ============ -->
+    <section class="bg-soft">
+      <div class="container-x py-16 lg:py-20">
+        <h2 class="text-2xl font-semibold sm:text-3xl">One platform, three layers</h2>
+        <ol class="mt-10 grid gap-4 lg:grid-cols-3">
+          <li class="rounded-2xl bg-atlas-light p-7">
+            <span class="flex size-8 items-center justify-center rounded-full bg-white text-sm font-semibold" aria-hidden="true">1</span>
+            <h3 class="mt-4 text-xl font-semibold">Atlas | Know</h3>
+            <p class="mt-2 text-navy/90">Catalog, certify, and govern reports, dashboards, and KPIs.</p>
+            <p class="mt-4"><a href="../../atlas/" class="font-medium underline underline-offset-2">Explore Atlas</a></p>
+          </li>
+          <li class="rounded-2xl bg-nexus-light p-7">
+            <span class="flex size-8 items-center justify-center rounded-full bg-white text-sm font-semibold" aria-hidden="true">2</span>
+            <h3 class="mt-4 text-xl font-semibold">Nexus | Understand</h3>
+            <p class="mt-2 text-navy/90">Give AI the definitions and relationships it needs to interpret analytics.</p>
+            <p class="mt-4"><a href="../../nexus/" class="font-medium underline underline-offset-2">Explore Nexus</a></p>
+          </li>
+          <li class="rounded-2xl bg-maestro-light p-7">
+            <span class="flex size-8 items-center justify-center rounded-full bg-white text-sm font-semibold" aria-hidden="true">3</span>
+            <h3 class="mt-4 text-xl font-semibold">Maestro | Act</h3>
+            <p class="mt-2 text-navy/90">Run governed workflows and capture how decisions were made.</p>
+            <p class="mt-4"><a href="../../maestro/" class="font-medium underline underline-offset-2">Explore Maestro</a></p>
+          </li>
+        </ol>
+        <div class="mt-10 flex flex-wrap gap-3">
+          <button type="button" data-demo-open class="btn bg-brand-orange text-navy-deep">Get Demo</button>
+          <button type="button" data-contact-open class="btn border border-navy text-navy hover:bg-navy hover:text-white">Contact Us</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MORE FROM THE BLOG ============ -->
+    <section class="container-x py-16 lg:py-20">
+      <div class="flex flex-wrap items-baseline justify-between gap-3">
+        <h2 class="text-2xl font-semibold sm:text-3xl">More from the blog</h2>
+        <a href="../" class="font-medium underline decoration-brand-orange decoration-2 underline-offset-4 hover:decoration-navy">View all posts</a>
+      </div>
+      <ul class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_8px_30px_rgba(30,48,95,0.08)] ring-1 ring-slate-200 transition hover:shadow-[0_12px_36px_rgba(30,48,95,0.16)] has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-navy">
+            <img src="../../assets/images/blog/analytics-source-approval-ownership/who-approves-analytics-sources-ai-agents-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <div class="flex flex-1 flex-col p-6">
+              <time datetime="2026-12-02" class="text-sm text-navy/70">December 2, 2026</time>
+              <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../analytics-source-approval-ownership/" class="after:absolute after:inset-0 focus-visible:outline-none">Who Approves the Analytics Sources Your AI Agents Use?</a></h3>
+              <p class="mt-3 line-clamp-3 text-navy/80">Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics.</p>
+            </div>
+          </li>
+          <li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_8px_30px_rgba(30,48,95,0.08)] ring-1 ring-slate-200 transition hover:shadow-[0_12px_36px_rgba(30,48,95,0.16)] has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-navy">
+            <img src="../../assets/images/blog/post-acquisition-analytics-integration/cover-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <div class="flex flex-1 flex-col p-6">
+              <time datetime="2026-11-24" class="text-sm text-navy/70">November 24, 2026</time>
+              <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../post-acquisition-analytics-integration/" class="after:absolute after:inset-0 focus-visible:outline-none">Two Companies, One Management View: A CIO’s Analytics Plan After an Acquisition</a></h3>
+              <p class="mt-3 line-clamp-3 text-navy/80">Connect two companies through one management view. A CIO guide to analytics integration, KPI bridges and reporting continuity after acquisition.</p>
+            </div>
+          </li>
+          <li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_8px_30px_rgba(30,48,95,0.08)] ring-1 ring-slate-200 transition hover:shadow-[0_12px_36px_rgba(30,48,95,0.16)] has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-navy">
+            <img src="../../assets/images/blog/bi-software-renewal-planning/cover-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <div class="flex flex-1 flex-col p-6">
+              <time datetime="2026-11-09" class="text-sm text-navy/70">November 9, 2026</time>
+              <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../bi-software-renewal-planning/" class="after:absolute after:inset-0 focus-visible:outline-none">Turn Your Next BI Renewal into a Strategic Advantage: A CIO’s 60-Day Playbook</a></h3>
+              <p class="mt-3 line-clamp-3 text-navy/80">Make your next BI renewal a strategic decision. A CIO playbook covering business needs, usage evidence, commercial options and continuity.</p>
+            </div>
+          </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-navy-deep text-white">
+    <div class="container-x flex flex-col items-center justify-between gap-10 py-12 text-center md:flex-row md:text-left">
+      <!-- Left: white logo -->
+      <div>
+        <a href="../../" class="inline-block" aria-label="ZenOptics home"><img src="../../assets/images/imgi_42_footer-logo.svg" alt="ZenOptics" class="h-8 w-auto"></a>
+        <p class="mt-2 text-sm text-white/70">The Decision Intelligence Platform</p>
+      </div>
+
+      <!-- Right: newsletter -->
+      <div class="w-full max-w-sm">
+        <h4 class="text-center text-sm font-medium text-white/70">Stay up to date</h4>
+        <div class="mt-4 min-h-24" id="hubspot-newsletter">
+          <p class="py-4 text-center text-xs text-white/50" data-hs-loading>Loading…</p>
+        </div>
+      </div>
+    </div>
+    <!-- Footer links: the same set on every page.
+         A link with the "hidden" class has no page yet. Remove "hidden" when its page goes live. -->
+    <nav aria-label="Footer" class="container-x border-t border-white/10 py-6">
+      <ul class="flex flex-wrap justify-center gap-x-7 gap-y-3 text-sm text-white/80 md:justify-start">
+        <li><a href="../../" class="hover:text-white">Home</a></li>
+        <li class="hidden"><a href="#" class="hover:text-white">Products</a></li>
+        <li><a href="../../atlas/" class="hover:text-white">Atlas</a></li>
+        <li><a href="../../nexus/" class="hover:text-white">Nexus</a></li>
+        <li><a href="../../maestro/" class="hover:text-white">Maestro</a></li>
+        <li><a href="../" class="hover:text-white">Blog</a></li>
+        <li class="hidden"><a href="../../about/" class="hover:text-white">About Us</a></li>
+        <li><button type="button" data-contact-open class="hover:text-white">Contact Us</button></li>
+        <li><button type="button" data-demo-open class="hover:text-white">Get a Demo</button></li>
+        <li><a href="../../privacy-policy/" class="hover:text-white">Privacy Policy</a></li>
+      </ul>
+    </nav>
+    <div class="container-x flex flex-col items-center justify-between gap-4 border-t border-white/10 py-6 text-xs text-white/70 sm:flex-row">
+      <p>&copy; <span id="year"></span> Zenoptics Inc. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://twitter.com/ZENOPTICS" target="_blank" rel="noopener noreferrer" aria-label="ZenOptics on X" class="hover:text-white"><svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://www.linkedin.com/company/zenoptics/" target="_blank" rel="noopener noreferrer" aria-label="ZenOptics on LinkedIn" class="hover:text-white"><svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.youtube.com/@zenoptics" target="_blank" rel="noopener noreferrer" aria-label="ZenOptics on YouTube" class="hover:text-white"><svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CONTACT US MODAL (HubSpot form, loaded on first open by script.js) ============ -->
+  <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-deep/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+    <div class="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl sm:p-8">
+      <button type="button" data-modal-close class="absolute right-4 top-4 flex size-9 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100" aria-label="Close">
+        <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="contact-title" class="pr-10 text-2xl font-semibold">Contact Us</h2>
+      <p class="mt-1 text-sm text-slate-600">Tell us a little about you and we’ll get back to you shortly.</p>
+      <div class="hs-modal-form mt-6" id="hubspot-contact-form">
+        <p class="py-10 text-center text-sm text-slate-500" data-hs-loading>Loading form…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ GET DEMO MODAL ============ -->
+  <div id="demo-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-deep/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="demo-title">
+    <div class="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl sm:p-8">
+      <button type="button" data-demo-close data-modal-close class="absolute right-4 top-4 flex size-9 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100" aria-label="Close">
+        <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="demo-title" class="pr-10 text-2xl font-semibold">Get a Demo</h2>
+      <p class="mt-1 text-sm text-slate-600">See how ZenOptics unifies your BI and analytics assets.</p>
+
+      <div class="mt-6" id="hubspot-demo-form">
+        <p class="py-10 text-center text-sm text-slate-500" data-hs-loading>Loading form…</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../script.js"></script>
+  <!-- Start of HubSpot Embed Code -->
+  <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/2836830.js"></script>
+  <!-- End of HubSpot Embed Code -->
+</body>
+</html>
