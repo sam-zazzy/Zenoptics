@@ -30,12 +30,15 @@ norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower().replace("’", "'"
 COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126_Center.png",
           "post-acquisition-analytics-integration": f"{ARCHIVE}/Blog Images/post-acquisition-analytics-integration.png",
           "analytics-source-approval-ownership": f"{ARCHIVE}/Blog Images/who-approves-analytics-sources-ai-agents.png",
-          "ai-assistant-source-suitability-review": f"{ARCHIVE}/Blog Images/are-ai-assistant-reports-fit-for-use.jpg"}
+          "ai-assistant-source-suitability-review": f"{ARCHIVE}/Blog Images/are-ai-assistant-reports-fit-for-use.jpg",
+          "ai-context-platforms-enterprise-analytics": f"{ARCHIVE}/Blog Images/ai-context-platform-for-analytics.png"}
 # Descriptive cover file name (default "cover" -> cover.webp and cover-800.webp). These covers keep the size of the
 # supplied image (already reduced to 50%) instead of the 1600px cap, and the hero cover gets the alt text below.
 COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents",
-              "ai-assistant-source-suitability-review": "are-ai-assistant-reports-fit-for-use"}
-COVER_ALT = {"ai-assistant-source-suitability-review": "Are your AI assistant's reports still fit for use: an approved cost report whose calculation changed, checked in ZenOptics Atlas for source scope, definition changes, source ownership and business purpose",
+              "ai-assistant-source-suitability-review": "are-ai-assistant-reports-fit-for-use",
+              "ai-context-platforms-enterprise-analytics": "ai-context-platform-for-analytics"}
+COVER_ALT = {"ai-context-platforms-enterprise-analytics": "AI context platform for analytics: ZenOptics Atlas, Nexus and Maestro turn an existing BI estate into semantics, operational state and provenance for trusted AI-driven decisions",
+             "ai-assistant-source-suitability-review": "Are your AI assistant's reports still fit for use: an approved cost report whose calculation changed, checked in ZenOptics Atlas for source scope, definition changes, source ownership and business purpose",
              "analytics-source-approval-ownership": "Who approves the analytics sources your AI agents use: confirmed bookings and recognized revenue reconciled through ZenOptics Atlas governed analytics sources"}
 def cv(slug): return COVER_NAME.get(slug, "cover")
 # Banners from the "Old Blog banners" folder (matched by date in the file name; see its _INDEX doc).
@@ -82,12 +85,15 @@ COVERS.update({s: f"{OLD}/{f}" for s, f in {
 
 # Posts published after the status sheet was made: {slug: date}. Their document may still carry a NOT YET PUBLISHED flag.
 PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-source-approval-ownership": "2026-12-02",
-           "ai-assistant-source-suitability-review": "2026-12-04"}
+           "ai-assistant-source-suitability-review": "2026-12-04",
+           "ai-context-platforms-enterprise-analytics": "2026-12-07"}
 # Meta description supplied with the post when the document has none
-META = {"ai-assistant-source-suitability-review": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.",
+META = {"ai-context-platforms-enterprise-analytics": "Turn your existing BI estate into governed AI context. Explore Gartner’s 2027 technology trend and a roadmap for trusted AI-driven decisions.",
+        "ai-assistant-source-suitability-review": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.",
         "analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
 # Meta title supplied with the post (default: "<post title> | ZenOptics")
-TITLE_TAG = {"analytics-source-approval-ownership": "Who Approves AI Analytics Sources? | ZenOptics"}
+TITLE_TAG = {"ai-context-platforms-enterprise-analytics": "AI Context Platforms for Analytics: A 2027 CIO Guide",
+             "analytics-source-approval-ownership": "Who Approves AI Analytics Sources? | ZenOptics"}
 # Where the closing call to action points (default: the demo page)
 CTA_HREF = {}
 # Citation markers like [1] with no reference list in the document: removed
@@ -106,7 +112,14 @@ INSERT_AFTER = {"post-acquisition-analytics-integration": [("A KPI bridge explai
 </tbody>
 </table></div>""")]}
 # Links shown in the reviewed PDF but not in the document: (exact phrase, href), first match in a paragraph
-LINKS = {"analytics-source-approval-ownership": [
+LINKS = {"ai-context-platforms-enterprise-analytics": [
+    ("ZenOptics Atlas", "../../atlas/"), ("ZenOptics Nexus", "../../nexus/"), ("ZenOptics Maestro", "../../maestro/"),
+    ("The Analytics Context Layer: The Missing Infrastructure for Enterprise AI", "../analytics-context-layer-enterprise/"),
+    ("structured source suitability review", "../ai-assistant-source-suitability-review/"),
+    ("establish who approves each source", "../analytics-source-approval-ownership/"),
+    ("NIST AI Risk Management Framework", "https://doi.org/10.6028/NIST.AI.100-1"),
+    ("Generative AI Profile", "https://doi.org/10.6028/NIST.AI.600-1"), ("https://zenoptics.com/", "../../")],
+    "analytics-source-approval-ownership": [
     ("Atlas", "../../atlas/"), ("Nexus", "../../nexus/"), ("Maestro", "../../maestro/"), ("Request a demo", "../../schedule-a-demo/"), ("Explore ZenOptics", "../../")],
     "post-acquisition-analytics-integration": [
     ("analytics modernization guide", "../enterprise-analytics-modernization-playbook/"), ("ZenOptics Atlas", "../../atlas/"),
@@ -142,7 +155,7 @@ published = set(chosen) | existing
 REPO_DIRS = {d for d in os.listdir(".") if os.path.isfile(os.path.join(d, "index.html"))}
 
 # ---------------- docx helpers ----------------
-LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details", "social media post copy and hashtags",
+LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details", "social media post copy and hashtags", "cms publishing details",
           "source and internal link references", "linkedin post copy", "seo and aeo publishing metadata"}
 META_LINE = re.compile(r"^(role|primary[ _]keywords?|audience|seo[ _]title|meta[ _]description|proposed[ _]slug|distinct[ _]angle|website[ _]copy|"
                        r"related[ _]searches|secondary[ _]keywords?|url[ _]slug|slug|url|title|subtitle|hub|internal[ _]links?|status|cluster)\s*[:|]", re.I)
@@ -193,8 +206,8 @@ def list_kind(d, p):
         num_id = pPr.numPr.numId.val; ilvl = pPr.numPr.ilvl.val if pPr.numPr.ilvl is not None else 0
         numbering = d.part.numbering_part.element
         ns = {"w": "http://schemas.openxmlformats.org/wordprocessingml/2006/main"}
-        abs_id = numbering.xpath(f'w:num[@w:numId="{num_id}"]/w:abstractNumId/@w:val', namespaces=ns)[0]
-        fmt = numbering.xpath(f'w:abstractNum[@w:abstractNumId="{abs_id}"]/w:lvl[@w:ilvl="{ilvl}"]/w:numFmt/@w:val', namespaces=ns)
+        abs_id = numbering.xpath(f'w:num[@w:numId="{num_id}"]/w:abstractNumId/@w:val')[0]
+        fmt = numbering.xpath(f'w:abstractNum[@w:abstractNumId="{abs_id}"]/w:lvl[@w:ilvl="{ilvl}"]/w:numFmt/@w:val')
         return "ol" if fmt and fmt[0] not in ("bullet", "none") else "ul"
     except Exception:
         return "ul"
@@ -240,7 +253,10 @@ def convert(slug, path):
     words = 0
     def close_refs():
         nonlocal refs
-        if refs: out.append('<div class="refs">\n' + "\n".join(f"<p>{x}</p>" for x in refs) + "\n</div>"); refs = None
+        # bare URLs in a reference list become links (unless the entry already has one)
+        link = lambda x: x if "<a " in x else re.sub(r"(https?://[^\s<]+?)([.,;)]?)(?=\s|$)",
+                                                     r'<a href="\1" target="_blank" rel="noopener">\1</a>\2', x)
+        if refs: out.append('<div class="refs">\n' + "\n".join(f"<p>{link(x)}</p>" for x in refs) + "\n</div>"); refs = None
     def close_list():
         nonlocal lst
         if lst: out.append(f"<{lst[0]}>\n" + "\n".join(f"<li>{x}</li>" for x in lst[1]) + f"\n</{lst[0]}>"); lst = None
@@ -303,9 +319,15 @@ def convert(slug, path):
         k = next((i for i, x in enumerate(out) if linked.search(x)), None)
         if k is not None:  # already a link in the document: point it at the intended page
             out[k] = linked.sub(lambda m: f'<a href="{href}">{esc(phrase)}</a>', out[k], 1); continue
-        k = next((i for i, x in enumerate(out) if x.startswith("<p>") and phrase in x and "<a " not in x), None)
+        unlinked = lambda x: re.sub(r"<a [^>]*>.*?</a>", "", x)
+        k = next((i for i, x in enumerate(out) if x.startswith("<p>") and esc(phrase) in unlinked(x)), None)
         if k is None: continue  # phrase absent or already linked in the document
-        out[k] = out[k].replace(esc(phrase), f'<a href="{href}">{esc(phrase)}</a>', 1)
+        ext = ' target="_blank" rel="noopener"' if href.startswith("http") else ""
+        parts = re.split(r"(<a [^>]*>.*?</a>)", out[k])  # link the first occurrence outside an existing link
+        for j, part in enumerate(parts):
+            if not part.startswith("<a ") and esc(phrase) in part:
+                parts[j] = part.replace(esc(phrase), f'<a href="{href}"{ext}>{esc(phrase)}</a>', 1); break
+        out[k] = "".join(parts)
     return {"doc_title": doc_title, "subtitle": subtitle, "meta": meta_desc, "html": out, "faq": faq, "words": words}
 
 def fit_desc(text):
