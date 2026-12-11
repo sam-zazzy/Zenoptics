@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post-Merger Analytics Integration Without BI Consolidation</title>
+  <meta name="description" content="Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://zenoptics.com/blog/post-merger-analytics-integration/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ZenOptics">
+  <meta property="og:title" content="Post-Merger Analytics Integration Without BI Consolidation">
+  <meta property="og:description" content="Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.">
+  <meta property="og:url" content="https://zenoptics.com/blog/post-merger-analytics-integration/">
+  <meta property="og:image" content="https://zenoptics.com/assets/images/blog/post-merger-analytics-integration/post-merger-analytics-integration.webp">
+  <meta property="article:published_time" content="2026-12-11">
+  <link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Post-Merger Analytics Integration: Why Business Decisions Cannot Wait for BI Consolidation", "datePublished": "2026-12-11", "description": "Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.", "image": "https://zenoptics.com/assets/images/blog/post-merger-analytics-integration/post-merger-analytics-integration.webp", "mainEntityOfPage": "https://zenoptics.com/blog/post-merger-analytics-integration/", "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can companies integrate BI reporting after a merger without migrating to one platform?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, where supported interfaces, lawful access and compatible reporting arrangements are available. A cross-platform analytics inventory and agreed metric definitions can support selected shared reports while migration proceeds. Financial consolidation and source integration may still be needed for specific measures."}}, {"@type": "Question", "name": "Which KPIs should be aligned first after an acquisition?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the KPIs that support the deal thesis and business continuity, such as revenue, margin, working capital, customer retention or realized synergies. The exact priorities depend on the acquisition rationale and the consequences of an incorrect decision."}}, {"@type": "Question", "name": "How can enterprises avoid double-counting M&A synergies?", "acceptedAnswer": {"@type": "Answer", "text": "Define the baseline, time period, scope and accountable owner of each benefit. Separate negotiated, implemented and realized savings, reconcile overlapping initiatives and require finance approval for adjustments."}}, {"@type": "Question", "name": "How can AI help with post-merger reporting?", "acceptedAnswer": {"@type": "Answer", "text": "AI can assist with discovering approved analytics, interpreting business definitions and drafting summaries. It should use authorized sources, distinguish local and group metrics, surface unresolved differences and avoid presenting unsupported conclusions as facts."}}, {"@type": "Question", "name": "What is the role of an analytics catalog in M&A integration?", "acceptedAnswer": {"@type": "Answer", "text": "An analytics catalog helps integration teams discover reporting assets across connected tools, understand ownership and certification, and identify assets that may require reconciliation or retention. It complements data integration and financial consolidation rather than replacing them."}}, {"@type": "Question", "name": "How can organizations measure post-merger analytics integration success?", "acceptedAnswer": {"@type": "Answer", "text": "Measure the time needed to produce approved reports, coverage of reconciled priority KPIs, unresolved exceptions, evidence traceability and ongoing reporting costs. Compare outcomes against a documented baseline and account for implementation and maintenance costs."}}]}</script>
+</head>
+<body class="bg-white font-sans text-navy antialiased">
+
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-white focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-navy focus:shadow-lg">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="sticky top-0 z-40 bg-white shadow-sm">
+    <div class="container-x flex flex-wrap items-center justify-between gap-x-3 sm:gap-x-6">
+      <a href="../../" class="flex h-[72px] items-center" aria-label="ZenOptics home"><img src="../../assets/images/logo.svg" alt="ZenOptics" class="h-7 w-auto sm:h-8"></a>
+      <!-- Main menu. On phones it opens from the burger button (script.js). -->
+      <nav aria-label="Main" id="main-menu" class="order-last hidden w-full border-t border-slate-100 md:order-none md:block md:w-auto md:border-0">
+        <ul class="flex flex-col gap-1 py-3 text-base font-medium md:flex-row md:items-center md:gap-8 md:py-0 md:text-sm">
+          <li><a href="../../atlas/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Atlas</a></li>
+          <li><a href="../../nexus/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Nexus</a></li>
+          <li><a href="../../maestro/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Maestro</a></li>
+          <li><a href="../" class="border-b-2 border-brand-orange inline-block py-2 md:py-1">Blog</a></li>
+          <li class="pt-2 md:hidden"><button type="button" data-demo-open class="btn w-full justify-center bg-brand-orange py-3 text-navy-deep">Get Demo</button></li>
+        </ul>
+      </nav>
+      <button type="button" data-demo-open class="btn bg-brand-orange text-navy-deep max-md:hidden">Get Demo</button>
+      <!-- Burger button: phones and small tablets only -->
+      <button type="button" data-menu-toggle aria-controls="main-menu" aria-expanded="false" aria-label="Open menu" class="-mr-2 flex size-11 items-center justify-center rounded-lg text-navy hover:bg-slate-100 md:hidden">
+        <svg data-menu-icon="open" class="size-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg data-menu-icon="close" class="hidden size-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ ANNOUNCEMENT (hidden for now: remove the "hidden" class to show it again) ============ -->
+  <div class="hidden bg-brand-blue px-4 py-3 text-center text-sm text-white">
+    ZenOptics was recognized as a Sample Vendor in Gartner® Hype Cycle™ for Data and Analytics Governance, 2026
+    <span class="mx-1 opacity-70">|</span>
+    <a href="#" class="font-medium text-brand-orange underline underline-offset-2">Learn more</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ POST HEADER ============ -->
+    <!-- Built from the Blog Content Archive (Word document) by tools/build-blog-archive.py -->
+    <section class="relative overflow-hidden bg-navy text-white">
+      <img src="../../assets/images/imgi_52_circle.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -top-24 -left-24 size-64">
+      <img src="../../assets/images/imgi_52_circle.svg" alt="" aria-hidden="true" class="pointer-events-none absolute -right-28 -bottom-24 size-80">
+      <div class="container-x relative py-12 sm:py-16">
+        <nav aria-label="Breadcrumb"><a href="../" class="text-sm font-medium text-white/85 underline-offset-4 hover:underline">Blog</a></nav>
+        <h1 class="mt-4 max-w-4xl text-3xl leading-tight font-semibold [text-shadow:0_5px_19px_#1f7bc0] sm:text-[42px]">Post-Merger Analytics Integration: Why Business Decisions Cannot Wait for BI Consolidation</h1>
+        <p class="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-white/85">
+          <span>Published <time datetime="2026-12-11">December 11, 2026</time></span>
+          <span>10 min read</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ COVER IMAGE ============ -->
+    <div class="container-x pt-10">
+      <img src="../../assets/images/blog/post-merger-analytics-integration/post-merger-analytics-integration.webp" alt="Two enterprise BI environments connected through a governed post-merger analytics layer." width="2500" height="1307" fetchpriority="high" decoding="async" class="mx-auto h-auto w-full max-w-4xl rounded-2xl">
+    </div>
+
+    <!-- ============ ARTICLE ============ -->
+    <div class="container-x grid grid-cols-1 gap-10 py-12 lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-16 lg:py-16">
+      <aside class="lg:order-last" aria-label="On this page">
+        <details class="rounded-2xl bg-soft p-5 lg:hidden">
+          <summary class="font-semibold">On this page</summary>
+          <ol class="mt-4 list-decimal space-y-2 pl-5 text-sm">
+              <li><a href="#why-post-merger-reporting-is-a-value-creation-issue" class="hover:underline">Why post-merger reporting is a value creation issue</a></li>
+              <li><a href="#what-is-post-merger-analytics-integration" class="hover:underline">What is post-merger analytics integration?</a></li>
+              <li><a href="#the-first-100-days-build-a-minimum-viable-decision-environment" class="hover:underline">The first 100 days: build a minimum viable decision environment</a></li>
+              <li><a href="#a-practical-example-the-difference-between-reported-and-realized-synergies" class="hover:underline">A practical example: the difference between reported and realized synergies</a></li>
+              <li><a href="#where-decision-intelligence-fits-before-and-after-system-consolidation" class="hover:underline">Where decision intelligence fits before and after system consolidation</a></li>
+              <li><a href="#how-should-leadership-measure-success" class="hover:underline">How should leadership measure success?</a></li>
+              <li><a href="#the-next-integration-milestone-should-be-a-business-decision" class="hover:underline">The next integration milestone should be a business decision</a></li>
+              <li><a href="#frequently-asked-questions" class="hover:underline">Frequently asked questions</a></li>
+              <li><a href="#references" class="hover:underline">References</a></li>
+          </ol>
+        </details>
+        <div class="sticky top-28 hidden rounded-2xl bg-soft p-6 lg:block">
+          <p class="font-semibold">On this page</p>
+          <ol class="mt-4 list-decimal space-y-3 pl-5 text-sm leading-snug">
+              <li><a href="#why-post-merger-reporting-is-a-value-creation-issue" class="hover:underline">Why post-merger reporting is a value creation issue</a></li>
+              <li><a href="#what-is-post-merger-analytics-integration" class="hover:underline">What is post-merger analytics integration?</a></li>
+              <li><a href="#the-first-100-days-build-a-minimum-viable-decision-environment" class="hover:underline">The first 100 days: build a minimum viable decision environment</a></li>
+              <li><a href="#a-practical-example-the-difference-between-reported-and-realized-synergies" class="hover:underline">A practical example: the difference between reported and realized synergies</a></li>
+              <li><a href="#where-decision-intelligence-fits-before-and-after-system-consolidation" class="hover:underline">Where decision intelligence fits before and after system consolidation</a></li>
+              <li><a href="#how-should-leadership-measure-success" class="hover:underline">How should leadership measure success?</a></li>
+              <li><a href="#the-next-integration-milestone-should-be-a-business-decision" class="hover:underline">The next integration milestone should be a business decision</a></li>
+              <li><a href="#frequently-asked-questions" class="hover:underline">Frequently asked questions</a></li>
+              <li><a href="#references" class="hover:underline">References</a></li>
+          </ol>
+        </div>
+      </aside>
+      <article class="prose-zo max-w-[46rem]">
+<p>A merger can close on Friday. By Monday morning, the combined leadership team needs answers. Which customers overlap? Where are margins under pressure? Which procurement savings have actually materialized? Can the combined business meet its working capital commitments?</p>
+<p>The systems that hold those answers may take months or years to integrate. One organization may run Power BI against an SAP environment, while the other relies on Tableau and a different ERP. Both may have reliable reporting within their own boundaries. Neither necessarily provides a reliable view of the combined business.</p>
+<p>This is a problem of decision continuity: the ability to make timely, defensible decisions as organizational structures, systems and definitions change. It deserves its own place in the integration plan, alongside technology migration and operating model design.</p>
+<p>Post-merger analytics integration should therefore start with the decisions the combined company needs to make, not the tools it intends to retire. A governed view of existing analytics, agreed business definitions and controlled access can support those decisions while longer-term integration proceeds. This is the decision intelligence opportunity that ZenOptics sees in complex, multi-platform enterprises.</p>
+<h2 id="why-post-merger-reporting-is-a-value-creation-issue">Why post-merger reporting is a value creation issue</h2>
+<p>PwC’s September 2026 <a href="https://www.pwc.com/us/en/services/consulting/deals/library/ma-integration-survey.html" target="_blank" rel="noopener">M&amp;A Integration Survey</a> draws on the experience of executives involved in transactions at large organizations. Its findings show that only about one in three acquirers fully achieved their deal objectives. Integration success cannot be reduced to completing technical milestones.</p>
+<p>BCG’s May 2026 analysis of <a href="https://www.bcg.com/publications/2026/ai-is-rewriting-m-and-as-tech-and-digital-playbook" target="_blank" rel="noopener">AI and the M&amp;A technology playbook</a> also emphasizes how technology integration choices affect business continuity and longer-term economics. The implications extend beyond IT: finance, operations and commercial teams all depend on the availability of trustworthy information.</p>
+<p>Consider procurement savings. An integration office may report that suppliers have been consolidated and new agreements signed. Finance may still be unable to establish the actual savings because the two companies classify freight, rebates and purchase volumes differently. Both workstreams may be performing as planned, but the enterprise cannot confidently determine whether the deal is delivering the expected benefit.</p>
+<p>The question is not merely whether reporting systems have been connected. It is whether leadership can use the information produced by those systems to test the assumptions behind the acquisition.</p>
+<h2 id="what-is-post-merger-analytics-integration">What is post-merger analytics integration?</h2>
+<p>Post-merger analytics integration is the process of making reporting assets, business metrics, ownership and access arrangements across combining organizations usable for shared business decisions. It includes identifying authoritative sources, reconciling definitions and establishing how combined measures will be calculated and reviewed.</p>
+<p>It is related to, but different from, data migration and BI platform consolidation. Data migration moves information between environments. BI consolidation reduces the number of reporting platforms. Analytics integration establishes how people can interpret and use evidence across those environments. The three workstreams can progress at different speeds, subject to security, legal and technical constraints.</p>
+<p>That distinction matters when integration teams have already committed to a target architecture. Choosing a future BI platform does not settle how revenue should be measured today, which inventory valuation should inform the next operating review, or who can approve a combined customer view.</p>
+<h2 id="the-first-100-days-build-a-minimum-viable-decision-environment">The first 100 days: build a minimum viable decision environment</h2>
+<p>Rather than promise a unified view of every metric, the integration team should prioritize a small collection of decisions that cannot be delayed. The following framework is a proposed operating approach, not a claim that every merger should follow an identical timetable.</p>
+<h3 id="1-start-with-the-deal-thesis">1. Start with the deal thesis</h3>
+<p>If the acquisition was justified by procurement leverage, focus on category spend, supplier overlap and realized savings. If it was justified by cross-selling, prioritize customer identity, product eligibility, account ownership and incremental revenue. A cost reduction deal and a market expansion deal should not inherit the same executive dashboard by default.</p>
+<p>For each priority decision, identify the accountable executive, the decision frequency, the required evidence and the consequence of an incorrect answer. A weekly sales planning decision can often tolerate more uncertainty than a regulatory filing or a liquidity decision. The level of validation should reflect that difference.</p>
+<h3 id="2-create-an-inventory-of-the-analytics-that-support-those-decisions">2. Create an inventory of the analytics that support those decisions</h3>
+<p>The integration team needs to know which reports and dashboards exist in both businesses, what they measure, who owns them and whether they are approved for use. Start with the assets linked to priority decisions rather than attempting a complete inventory before producing any value.</p>
+<p>A report&#x27;s title is not sufficient evidence of equivalence. Two dashboards named Customer Profitability may use different cost allocations. Two sales reports may apply different currency conversion dates. Record these differences explicitly rather than hiding them behind a common label.</p>
+<p>Cross-platform visibility also helps identify dependencies before a reporting tool is retired. A low-usage report may still support a critical month-end control. Usage is useful for prioritization, not proof that an asset can safely be removed.</p>
+<h3 id="3-establish-a-common-language-without-erasing-legitimate-differences">3. Establish a common language without erasing legitimate differences</h3>
+<p>For each shared KPI, agree the business purpose, formula, exclusions, reporting period, currency policy, organizational perimeter and owner. Where differences are legitimate, retain local definitions and create a separately approved group definition.</p>
+<p>For example, a newly acquired distributor may report gross invoiced sales as revenue for operational tracking. The parent company may use net revenue after specific deductions for management reporting. Replacing both labels with Group Revenue would conceal the difference. A better approach is to preserve both local measures, document their relationship and approve a separate reconciliation for group reporting.</p>
+<p>This is not a purely technical mapping exercise. Finance and commercial leaders must agree which definition is appropriate for which decision. The data team can implement that agreement, but it should not have to invent it.</p>
+<h3 id="4-establish-controlled-access-and-evidence-for-combined-reporting">4. Establish controlled access and evidence for combined reporting</h3>
+<p>Access rights do not automatically transfer because ownership changes. Customer data, employee information and commercially sensitive material may remain subject to contractual, regulatory or organizational restrictions. Before close, competition law and clean-team rules can impose additional constraints. Legal and security teams should approve what may be shared, with whom and when.</p>
+<p>A combined management report should reference the approved source assets, reporting dates and reconciliation assumptions. Where the underlying information cannot yet be lawfully accessed or reconciled, the report should identify the gap rather than present a misleading aggregate.</p>
+<h3 id="5-validate-the-decision-process-before-scaling-it">5. Validate the decision process before scaling it</h3>
+<p>Test the priority reports using representative scenarios: a period spanning the acquisition date, a customer appearing in both systems, a missing currency conversion and a change to the group reporting perimeter. Ask the business owner to confirm that the output is fit for the intended decision.</p>
+<p>The same tests should apply when an AI assistant summarizes those reports. The assistant must distinguish approved group figures from local measures, respect the user&#x27;s permissions and acknowledge unresolved conflicts. An answer generated more quickly is not a benefit if someone must spend hours reconciling it afterwards.</p>
+<h2 id="a-practical-example-the-difference-between-reported-and-realized-synergies">A practical example: the difference between reported and realized synergies</h2>
+<p>Imagine a consumer products manufacturer acquiring a regional distributor. The board expects $5 million in annual procurement savings. The following figures are hypothetical and illustrate the measurement problem, not a customer result.</p>
+<p>The sourcing team identifies $5 million in annualized negotiated savings. By the end of the first quarter, $900,000 of savings has been estimated from actual purchases. Finance identifies $150,000 of overlap with an existing productivity program and $100,000 of incremental freight expense. On this simplified basis, the adjusted quarterly benefit is $650,000, before any other relevant adjustments. It is not appropriate to compare that quarterly figure directly with a full-year run-rate target without clarifying timing and scope.</p>
+<p>A useful integration review distinguishes negotiated commitments, implemented actions, realized benefits and finance-approved adjustments. It also shows the source and owner of each measure. Otherwise, a dashboard can appear to show progress while the economics behind it remain disputed.</p>
+<p>The same principle applies to cross-selling, retention and working capital. A combined customer count may be inflated by duplicates; a reduction in inventory may reflect a change in valuation or business perimeter; and an apparent increase in revenue may include foreign exchange movements. The decision environment must help executives understand these differences, rather than simply displaying a consolidated number.</p>
+<h2 id="where-decision-intelligence-fits-before-and-after-system-consolidation">Where decision intelligence fits before and after system consolidation</h2>
+<p>A shared analytics governance layer can help the integration office establish visibility over the reports that exist on both sides of a transaction. It can also help teams determine which assets support common measures, which definitions require reconciliation and which reports must be retained during migration.</p>
+<p>This is where ZenOptics fits into the integration architecture. <a href="../../atlas/">Atlas</a> provides a governed inventory of connected analytics assets, including their ownership and certification information. It can help teams discover existing reporting across supported BI platforms without treating the retirement of those platforms as a prerequisite for cataloging them.</p>
+<p>Once business owners have agreed the relevant definitions, <a href="../../nexus/">Nexus</a> can organize governed analytics metadata and business meaning into context that AI-enabled applications can use. That is particularly useful when an assistant needs to interpret whether a question refers to a local measure, an approved group measure or a particular reporting perimeter.</p>
+<p>As the organization develops repeatable integration decisions, <a href="../../maestro/">Maestro</a> addresses the governed execution part of the architecture, connecting analytical evidence to structured processes and traceability. An example would be an approved workflow for investigating synergy variances, with clear review responsibilities before action is authorized.</p>
+<p>These capabilities complement, rather than replace, ERP integration, master data management, financial consolidation and access controls. A catalog cannot resolve a disputed accounting policy by itself. Nor should an AI context layer be expected to bypass a source system&#x27;s permissions. The value is in connecting approved evidence and business meaning to the people and processes that need them.</p>
+<h2 id="how-should-leadership-measure-success">How should leadership measure success?</h2>
+<p>A post-merger analytics program should be evaluated against the decisions it enables, not only the number of systems migrated or dashboards consolidated. Four useful measures are time to produce an approved management report, the proportion of priority KPIs with reconciled definitions, unresolved exceptions in critical reporting, and the time required to reconstruct the evidence behind a disputed decision.</p>
+<p>The integration office should establish baselines before changing the process. If the first combined commercial review requires six analysts to reconcile reports manually, measure that effort and the elapsed time. Compare it with later reviews after the common definitions and approved sources are established. Include the ongoing cost of maintaining those definitions and integrations; a reduction in manual effort alone is not a complete ROI calculation.</p>
+<p>PwC’s October 2026 research on <a href="https://www.pwc.com/us/en/services/consulting/deals/library/ai-thesis-to-measurable-value.html" target="_blank" rel="noopener">turning an AI deal thesis into measurable value</a> highlights the importance of building a repeatable connection between investment assumptions and operating results. For analytics leaders, the implication is clear: the reporting foundation needs to survive changes in platforms, teams and AI applications.</p>
+<p>As migration progresses, update the inventory, reassess the sources supporting priority metrics and retire assets only when replacement evidence has been validated. The goal is not to preserve every legacy dashboard forever. It is to ensure that the business does not lose its ability to make critical decisions during the transition.</p>
+<h2 id="the-next-integration-milestone-should-be-a-business-decision">The next integration milestone should be a business decision</h2>
+<p>A merger creates the opportunity to operate as one business. Technology consolidation may be part of that ambition, but it is not the only route to shared understanding. A company can establish a controlled view of its most important analytics while working toward its future architecture.</p>
+<p>The first step is practical: take the next executive integration meeting and list the ten questions leadership must answer. Identify the evidence behind each, the differences between source definitions and the person accountable for resolving them. That list is a more useful starting point than a promise to consolidate every dashboard.</p>
+<p>Decision continuity should be planned, funded and measured as a workstream in its own right. The value of an acquisition depends on what the combined organization can do, not simply on how quickly its systems become identical.</p>
+<p><a href="../../">Explore ZenOptics</a> to learn how a governed analytics foundation can support decision-making across a fragmented BI environment.</p>
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="can-companies-integrate-bi-reporting-after-a-merger-without-migrating-to-one-pla">Can companies integrate BI reporting after a merger without migrating to one platform?</h3>
+<p>Yes, where supported interfaces, lawful access and compatible reporting arrangements are available. A cross-platform analytics inventory and agreed metric definitions can support selected shared reports while migration proceeds. Financial consolidation and source integration may still be needed for specific measures.</p>
+<h3 id="which-kpis-should-be-aligned-first-after-an-acquisition">Which KPIs should be aligned first after an acquisition?</h3>
+<p>Start with the KPIs that support the deal thesis and business continuity, such as revenue, margin, working capital, customer retention or realized synergies. The exact priorities depend on the acquisition rationale and the consequences of an incorrect decision.</p>
+<h3 id="how-can-enterprises-avoid-double-counting-m-a-synergies">How can enterprises avoid double-counting M&amp;A synergies?</h3>
+<p>Define the baseline, time period, scope and accountable owner of each benefit. Separate negotiated, implemented and realized savings, reconcile overlapping initiatives and require finance approval for adjustments.</p>
+<h3 id="how-can-ai-help-with-post-merger-reporting">How can AI help with post-merger reporting?</h3>
+<p>AI can assist with discovering approved analytics, interpreting business definitions and drafting summaries. It should use authorized sources, distinguish local and group metrics, surface unresolved differences and avoid presenting unsupported conclusions as facts.</p>
+<h3 id="what-is-the-role-of-an-analytics-catalog-in-m-a-integration">What is the role of an analytics catalog in M&amp;A integration?</h3>
+<p>An analytics catalog helps integration teams discover reporting assets across connected tools, understand ownership and certification, and identify assets that may require reconciliation or retention. It complements data integration and financial consolidation rather than replacing them.</p>
+<h3 id="how-can-organizations-measure-post-merger-analytics-integration-success">How can organizations measure post-merger analytics integration success?</h3>
+<p>Measure the time needed to produce approved reports, coverage of reconciled priority KPIs, unresolved exceptions, evidence traceability and ongoing reporting costs. Compare outcomes against a documented baseline and account for implementation and maintenance costs.</p>
+<h2 id="references">References</h2>
+<div class="refs">
+<p>PwC, 2026 M&amp;A Integration Survey, September 29, 2026. <a href="https://www.pwc.com/us/en/services/consulting/deals/library/ma-integration-survey.html" target="_blank" rel="noopener">Read the survey</a>.</p>
+<p>BCG, AI Is Rewriting M&amp;A’s Tech and Digital Playbook, May 19, 2026. <a href="https://www.bcg.com/publications/2026/ai-is-rewriting-m-and-as-tech-and-digital-playbook" target="_blank" rel="noopener">Read the analysis</a>.</p>
+<p>PwC, M&amp;A value creation with AI after close, October 29, 2026. <a href="https://www.pwc.com/us/en/services/consulting/deals/library/ai-thesis-to-measurable-value.html" target="_blank" rel="noopener">Read the research</a>.</p>
+<p>Further reading: E78 Partners, Measuring Post-Merger Integration Success: KPIs That Drive Value, November 5, 2026. <a href="https://e78partners.com/blog/measure-post-merger-integration-success/" target="_blank" rel="noopener">Read the article</a>.</p>
+<p>Further reading: CFO Brew, How CFOs can steer post-acquisition integration, October 23, 2026. <a href="https://www.cfobrew.com/stories/how-cfos-can-get-better-post-acquisition-integration" target="_blank" rel="noopener">Read the article</a>.</p>
+<p>ZenOptics related reading: <a href="../bi-tool-sprawl-cost/">The Hidden Cost of BI Tool Sprawl</a> and <a href="../duplicate-reports-elimination/">How to Rationalize Duplicate Reports</a>.</p>
+</div>
+      </article>
+    </div>
+
+    <!-- ============ ONE PLATFORM, THREE LAYERS (same card lines as the product pages) ============ -->
+    <section class="bg-soft">
+      <div class="container-x py-16 lg:py-20">
+        <h2 class="text-2xl font-semibold sm:text-3xl">One platform, three layers</h2>
+        <ol class="mt-10 grid gap-4 lg:grid-cols-3">
+          <li class="rounded-2xl bg-atlas-light p-7">
+            <span class="flex size-8 items-center justify-center rounded-full bg-white text-sm font-semibold" aria-hidden="true">1</span>
+            <h3 class="mt-4 text-xl font-semibold">Atlas | Know</h3>
+            <p class="mt-2 text-navy/90">Catalog, certify, and govern reports, dashboards, and KPIs.</p>
+            <p class="mt-4"><a href="../../atlas/" class="font-medium underline underline-offset-2">Explore Atlas</a></p>
+          </li>
+          <li class="rounded-2xl bg-nexus-light p-7">
+            <span class="flex size-8 items-center justify-center rounded-full bg-white text-sm font-semibold" aria-hidden="true">2</span>
+            <h3 class="mt-4 text-xl font-semibold">Nexus | Understand</h3>
+            <p class="mt-2 text-navy/90">Give AI the definitions and relationships it needs to interpret analytics.</p>
+            <p class="mt-4"><a href="../../nexus/" class="font-medium underline underline-offset-2">Explore Nexus</a></p>
+          </li>
+          <li class="rounded-2xl bg-maestro-light p-7">
+            <span class="flex size-8 items-center justify-center rounded-full bg-white text-sm font-semibold" aria-hidden="true">3</span>
+            <h3 class="mt-4 text-xl font-semibold">Maestro | Act</h3>
+            <p class="mt-2 text-navy/90">Run governed workflows and capture how decisions were made.</p>
+            <p class="mt-4"><a href="../../maestro/" class="font-medium underline underline-offset-2">Explore Maestro</a></p>
+          </li>
+        </ol>
+        <div class="mt-10 flex flex-wrap gap-3">
+          <button type="button" data-demo-open class="btn bg-brand-orange text-navy-deep">Get Demo</button>
+          <button type="button" data-contact-open class="btn border border-navy text-navy hover:bg-navy hover:text-white">Contact Us</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MORE FROM THE BLOG ============ -->
+    <section class="container-x py-16 lg:py-20">
+      <div class="flex flex-wrap items-baseline justify-between gap-3">
+        <h2 class="text-2xl font-semibold sm:text-3xl">More from the blog</h2>
+        <a href="../" class="font-medium underline decoration-brand-orange decoration-2 underline-offset-4 hover:decoration-navy">View all posts</a>
+      </div>
+      <ul class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_8px_30px_rgba(30,48,95,0.08)] ring-1 ring-slate-200 transition hover:shadow-[0_12px_36px_rgba(30,48,95,0.16)] has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-navy">
+            <img src="../../assets/images/blog/ai-context-platforms-enterprise-analytics/ai-context-platform-for-analytics-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <div class="flex flex-1 flex-col p-6">
+              <time datetime="2026-12-07" class="text-sm text-navy/70">December 7, 2026</time>
+              <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../ai-context-platforms-enterprise-analytics/" class="after:absolute after:inset-0 focus-visible:outline-none">AI Context Platforms: How to Turn Enterprise Analytics into Trusted AI-Driven Decisions in 2027</a></h3>
+              <p class="mt-3 line-clamp-3 text-navy/80">Turn your existing BI estate into governed AI context. Explore Gartner’s 2027 technology trend and a roadmap for trusted AI-driven decisions.</p>
+            </div>
+          </li>
+          <li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_8px_30px_rgba(30,48,95,0.08)] ring-1 ring-slate-200 transition hover:shadow-[0_12px_36px_rgba(30,48,95,0.16)] has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-navy">
+            <img src="../../assets/images/blog/ai-assistant-source-suitability-review/are-ai-assistant-reports-fit-for-use-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <div class="flex flex-1 flex-col p-6">
+              <time datetime="2026-12-04" class="text-sm text-navy/70">December 4, 2026</time>
+              <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../ai-assistant-source-suitability-review/" class="after:absolute after:inset-0 focus-visible:outline-none">Are Your AI Assistant’s Reports Still Fit for Use?</a></h3>
+              <p class="mt-3 line-clamp-3 text-navy/80">Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant&#x27;s analytics sources fit for use.</p>
+            </div>
+          </li>
+          <li class="relative flex flex-col overflow-hidden rounded-2xl bg-white shadow-[0_8px_30px_rgba(30,48,95,0.08)] ring-1 ring-slate-200 transition hover:shadow-[0_12px_36px_rgba(30,48,95,0.16)] has-[a:focus-visible]:ring-2 has-[a:focus-visible]:ring-navy">
+            <img src="../../assets/images/blog/analytics-source-approval-ownership/who-approves-analytics-sources-ai-agents-800.webp" alt="" width="800" height="450" loading="lazy" decoding="async" class="aspect-video w-full object-cover">
+            <div class="flex flex-1 flex-col p-6">
+              <time datetime="2026-12-02" class="text-sm text-navy/70">December 2, 2026</time>
+              <h3 class="mt-2 text-lg leading-snug font-semibold"><a href="../analytics-source-approval-ownership/" class="after:absolute after:inset-0 focus-visible:outline-none">Who Approves the Analytics Sources Your AI Agents Use?</a></h3>
+              <p class="mt-3 line-clamp-3 text-navy/80">Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics.</p>
+            </div>
+          </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-navy-deep text-white">
+    <div class="container-x flex flex-col items-center justify-between gap-10 py-12 text-center md:flex-row md:text-left">
+      <!-- Left: white logo -->
+      <div>
+        <a href="../../" class="inline-block" aria-label="ZenOptics home"><img src="../../assets/images/imgi_42_footer-logo.svg" alt="ZenOptics" class="h-8 w-auto"></a>
+        <p class="mt-2 text-sm text-white/70">The Decision Intelligence Platform</p>
+      </div>
+
+      <!-- Right: newsletter -->
+      <div class="w-full max-w-sm">
+        <h4 class="text-center text-sm font-medium text-white/70">Stay up to date</h4>
+        <div class="mt-4 min-h-24" id="hubspot-newsletter">
+          <p class="py-4 text-center text-xs text-white/50" data-hs-loading>Loading…</p>
+        </div>
+      </div>
+    </div>
+    <!-- Footer links: the same set on every page.
+         A link with the "hidden" class has no page yet. Remove "hidden" when its page goes live. -->
+    <nav aria-label="Footer" class="container-x border-t border-white/10 py-6">
+      <ul class="flex flex-wrap justify-center gap-x-7 gap-y-3 text-sm text-white/80 md:justify-start">
+        <li><a href="../../" class="hover:text-white">Home</a></li>
+        <li class="hidden"><a href="#" class="hover:text-white">Products</a></li>
+        <li><a href="../../atlas/" class="hover:text-white">Atlas</a></li>
+        <li><a href="../../nexus/" class="hover:text-white">Nexus</a></li>
+        <li><a href="../../maestro/" class="hover:text-white">Maestro</a></li>
+        <li><a href="../" class="hover:text-white">Blog</a></li>
+        <li class="hidden"><a href="../../about/" class="hover:text-white">About Us</a></li>
+        <li><button type="button" data-contact-open class="hover:text-white">Contact Us</button></li>
+        <li><button type="button" data-demo-open class="hover:text-white">Get a Demo</button></li>
+        <li><a href="../../privacy-policy/" class="hover:text-white">Privacy Policy</a></li>
+      </ul>
+    </nav>
+    <div class="container-x flex flex-col items-center justify-between gap-4 border-t border-white/10 py-6 text-xs text-white/70 sm:flex-row">
+      <p>&copy; <span id="year"></span> Zenoptics Inc. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a href="https://twitter.com/ZENOPTICS" target="_blank" rel="noopener noreferrer" aria-label="ZenOptics on X" class="hover:text-white"><svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a href="https://www.linkedin.com/company/zenoptics/" target="_blank" rel="noopener noreferrer" aria-label="ZenOptics on LinkedIn" class="hover:text-white"><svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a href="https://www.youtube.com/@zenoptics" target="_blank" rel="noopener noreferrer" aria-label="ZenOptics on YouTube" class="hover:text-white"><svg class="size-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ CONTACT US MODAL (HubSpot form, loaded on first open by script.js) ============ -->
+  <div id="contact-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-deep/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="contact-title">
+    <div class="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl sm:p-8">
+      <button type="button" data-modal-close class="absolute right-4 top-4 flex size-9 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100" aria-label="Close">
+        <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="contact-title" class="pr-10 text-2xl font-semibold">Contact Us</h2>
+      <p class="mt-1 text-sm text-slate-600">Tell us a little about you and we’ll get back to you shortly.</p>
+      <div class="hs-modal-form mt-6" id="hubspot-contact-form">
+        <p class="py-10 text-center text-sm text-slate-500" data-hs-loading>Loading form…</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ GET DEMO MODAL ============ -->
+  <div id="demo-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-deep/70 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="demo-title">
+    <div class="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl sm:p-8">
+      <button type="button" data-demo-close data-modal-close class="absolute right-4 top-4 flex size-9 items-center justify-center rounded-full text-slate-500 hover:bg-slate-100" aria-label="Close">
+        <svg class="size-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <h2 id="demo-title" class="pr-10 text-2xl font-semibold">Get a Demo</h2>
+      <p class="mt-1 text-sm text-slate-600">See how ZenOptics unifies your BI and analytics assets.</p>
+
+      <div class="mt-6" id="hubspot-demo-form">
+        <p class="py-10 text-center text-sm text-slate-500" data-hs-loading>Loading form…</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../script.js"></script>
+  <!-- Start of HubSpot Embed Code -->
+  <script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/2836830.js"></script>
+  <!-- End of HubSpot Embed Code -->
+</body>
+</html>
