@@ -13,12 +13,13 @@ head_end = blog.index("</head>")
 header = blog[blog.index("<body"):blog.index('<main id="main">')]
 footer = blog[blog.index("</main>") + len("</main>"):]
 
-# Header and footer without "Blog" marked as the current page
-# Blog isn't launched yet: no Blog in the top menu, and the footer link stays hidden (as on the other pages)
-header = header.replace('          <li><a href="./" aria-current="page" class="border-b-2 border-brand-orange inline-block py-2 md:py-1">Blog</a></li>\n', '')
-footer = footer.replace('<li><a href="./" aria-current="page" class="font-medium text-white">Blog</a></li>',
-                        '<li class="hidden"><a href="../blog/" class="hover:text-white">Blog</a></li>')
-assert 'Blog' not in header and 'aria-current' not in header and 'aria-current' not in footer
+# Global menu (header + footer) has Resources, not Blog. Nothing is marked current here;
+# resources/ marks Resources as the current page below.
+assert 'Blog</a></li>' not in header + footer and 'aria-current' not in header + footer
+assert 'resources/" class="border-b-2' in header and 'resources/" class="hover:text-white">Resources' in footer
+res_header = header.replace('<a href="../resources/" class="border-b-2 border-transparent inline-block py-2 md:py-1 hover:border-slate-300">Resources</a>',
+                            '<a href="./" aria-current="page" class="border-b-2 border-brand-orange inline-block py-2 md:py-1">Resources</a>')
+res_footer_sub = ('<a href="../resources/" class="hover:text-white">Resources</a>', '<a href="./" aria-current="page" class="font-medium text-white">Resources</a>')
 
 def head(title, desc, url):
     t, d = html.escape(title), html.escape(desc)
@@ -342,6 +343,6 @@ VIDEO_MODAL = """
 page = (head("Thought Leadership and Resource Library | ZenOptics",
              "Blogs, white papers and webinars to guide Analytics leaders and teams who desire to improve efficiency, productivity and value from their analytics investments.",
              "https://zenoptics.com/resources/")
-        + header + '<main id="main">\n' + res_main + "\n  </main>" + VIDEO_MODAL + footer)
+        + res_header + '<main id="main">\n' + res_main + "\n  </main>" + VIDEO_MODAL + footer.replace(*res_footer_sub))
 open("resources/index.html", "w", encoding="utf-8").write(page)
 print("ok", len(logos), "logos")
