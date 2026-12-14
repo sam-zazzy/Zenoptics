@@ -1,0 +1,1553 @@
+# ZenOptics
+
+> ZenOptics is the decision intelligence platform for enterprise analytics. It brings reports, dashboards and KPIs from many BI tools into one governed catalog (Atlas), gives AI copilots and agents the business context behind that analytics (Nexus), and runs governed, auditable business workflows on top of it (Maestro).
+
+Key facts:
+- Company: Zenoptics Inc., 1762 Technology Drive, Suite 108, San Jose, CA 95110, USA
+- Contact: info@zenoptics.com
+- Request a demo: https://zenoptics.com/schedule-a-demo/
+- Category: decision intelligence, analytics catalog, BI portal, analytics governance, AI context layer for enterprise analytics
+- Works across BI tools such as Power BI, Tableau, Qlik, MicroStrategy, SAP BusinessObjects, Cognos and Oracle analytics
+- LinkedIn: https://www.linkedin.com/company/zenoptics/ | YouTube: https://www.youtube.com/@zenoptics | X: https://twitter.com/ZENOPTICS
+- Full text of the pages below: https://zenoptics.com/llms-full.txt
+
+---
+
+# ZenOptics | The Decision Intelligence Platform
+
+URL: https://zenoptics.com/
+
+ZenOptics is the decision intelligence platform for enterprise analytics: catalog and govern BI assets with Atlas, add AI context with Nexus, act with Maestro.
+
+## The Decision Intelligence Platform
+
+AI-Powered |
+Analytics Ops
+•
+Analytics Catalog
+•
+Analytics Governance
+
+### Organizations Transforming their BI and Analytics with ZenOptics
+
+### Many organizations have:
+
+360+
+SaaS Applications with Embedded Analytics
+4+
+BI and Analytics Platforms
+30%
+Increased Spreadsheet Usage
+
+### ZenOptics is a Unified Hub for BI and Analytics Assets
+
+By creating a single access point that connects to all your BI and reporting tools, an analytics hub simplifies the discovery, use, and management of analytics assets such as reports, dashboards, spreadsheets, and more.
+
+#### Atlas (Know)
+
+What analytics do we have, and can we trust them? Atlas catalogs, certifies, and governs every analytics asset across your BI tools.
+
+#### Nexus (Understand)
+
+How do teams and AI systems interpret our analytics consistently? Nexus builds the context layer that connects meaning across people and AI agents.
+
+#### Maestro (Act)
+
+How do we ensure the right analytics drive the right decisions? Maestro orchestrates analytics-driven processes with AI-governed execution and full traceability.
+
+#### Consumable Experience
+
+Interactions are designed to increase the consumption of all your analytics. The interface allows users to focus on what is critical and guides them to the appropriate asset with business context.
+
+### Driving Analytics Adoption at Brown-Forman
+
+Recognizing they weren’t getting the analytics adoption they desired, the enterprise team went to the source and surveyed their internal customers. The resulting solution: a one-stop-shop for easy access to analytics
+
+### The Power of Simplicity for Analytics
+
+#### Streamlined Search and Access
+
+Report sprawl across various BI and analytics tools complicates the process of finding and accessing meaningful data.
+Business users benefit from intuitive search across connected analytics sources to discover the relevant information they need.
+
+### Who Benefits from an Analytics Hub?
+
+People from across the organization face problems that ZenOptics can solve. From the executive team to IT to business analysts, these are some common challenges we hear:
+
+---
+
+# Atlas | Analytics System of Record
+
+URL: https://zenoptics.com/atlas/
+
+Atlas brings reports, dashboards and KPIs from every BI tool into one governed catalog, so teams find trusted analytics and manage certification and ownership.
+
+Atlas | Know
+
+## The system of record for enterprise analytics
+
+Find the approved report, see who owns it, and know which KPI definition to use. Atlas brings reports, dashboards, and KPIs from connected BI tools into one governed catalog. Business users can find trusted analytics, and BI teams can manage certification, ownership, and changes.
+Trusted by
+
+### One place to find and govern analytics across BI tools
+
+Atlas catalogs reports, dashboards, and KPIs from connected BI platforms. It gives business users one place to find certified analytics and helps BI teams manage ownership, definitions, and certification across tools.
+
+#### How Atlas works alongside your data catalog
+
+Atlas focuses on the reports, dashboards, and KPIs people use to make decisions. It helps users find the approved version, see who owns it, and understand how it should be used.
+
+### How Atlas works
+
+Atlas operates as a centralized analytics metadata service and governance engine. Its core components ingest, catalog, govern, and surface analytics assets across the enterprise.
+
+#### Ingest
+
+Connect Atlas to supported BI tools and other sources to bring available analytics metadata into the catalog.
+
+#### Catalog
+
+Index reports, dashboards, and KPIs from connected sources. Bring together available definitions, lineage, and usage information alongside ownership and certification details.
+
+#### Govern
+
+Assign ownership, review reports and KPI definitions, and certify the assets teams should use.
+
+#### Surface
+
+People search one place for certified analytics, whatever tool built them.
+
+### What Atlas includes
+
+#### BI Portal
+
+Search across connected BI tools from one place. See a report’s source, owner, and certification status before choosing which version to use.
+
+#### Analytics Catalog
+
+Atlas catalogs dashboards, reports, and metrics across the enterprise. View available definitions, ownership, lineage, and usage information for cataloged reports, dashboards, and KPIs.
+
+#### Analytics Governance
+
+Certification, approval, and change workflows let teams define authoritative metrics, certify dashboards, and assign accountability.
+
+#### Smart Connectors
+
+Connect Power BI, Tableau, Qlik, SAP BusinessObjects, Looker, Microsoft SSRS, and more. Explore connectors and integrations
+
+#### Analytics Automation
+
+Group reports and dashboards for recurring work, schedule refreshes for supported assets, and launch the collection in one click.
+
+#### Analytics Collaboration
+
+Leave comments and feedback on reports and dashboards so questions and suggestions stay with the asset they refer to.
+
+### Single interface for analytics
+
+Improve access to cross-platform information assets
+Search for a report across connected BI tools and see its certification status, owner, and source in the results. For example, when several versions of a sales dashboard appear, users can identify the certified version before opening it.
+
+### Governance by design
+
+Improve trust with consistency and standardization
+See which reports and dashboards are certified, review ownership and usage, and identify assets that need attention. BI teams can use this information to review duplicates and decide which reports to keep, consolidate, or retire.
+
+### Analytics catalog and KPI management
+
+Define, track, and govern your enterprise metrics
+Document KPI definitions, assign owners, and track certification status. When teams use different definitions for the same KPI, they can check the catalog for the approved definition and see who maintains it.
+
+### Usage intelligence and data lineage
+
+Understand how analytics are used and where data flows
+Review available usage data to see which reports teams rely on and which may be candidates for retirement. Where lineage is available, see how source datasets connect to downstream reports and identify which reports may be affected by a change.
+
+### Who Atlas is for
+
+#### Business users
+
+Find the certified report, check who owns it, and see which KPI definition to use.
+
+#### Analytics teams
+
+Review usage and ownership to identify duplicate or low-use reports and decide what to maintain, consolidate, or retire.
+
+#### Data and analytics leaders
+
+Track ownership and certification across connected BI tools and identify where governance needs attention.
+
+### Customer results
+
+GAP Group had more than 1,600 reports across multiple systems. With ZenOptics, it created a central place to find and access reports and improved governance across the report release process.
+Bimbo Bakeries USA eliminated 25 separate SharePoint sites and created one manufacturing analytics experience across 53 bakeries. Report discovery time improved by 5 to 10% for bakery teams and about 5% for the Operational Excellence team.
+“ZenOptics helped improve our teams’ productivity by enabling them to work more efficiently, consistently, and with trust in their reporting.”
+Mike Katz, Director of Business Intelligence, Bimbo Bakeries USA
+
+### One platform, three layers
+
+Atlas provides the governed analytics foundation for the ZenOptics Decision Intelligence Platform.
+You are here
+
+#### Atlas | Know
+
+Catalog, certify, and govern reports, dashboards, and KPIs.
+
+#### Nexus | Understand
+
+Give AI the definitions and relationships it needs to interpret analytics.
+Explore Nexus
+
+#### Maestro | Act
+
+Run governed workflows and capture how decisions were made.
+Explore Maestro
+
+### Explore Atlas connectors and integrations
+
+Atlas connects to supported BI platforms and other enterprise tools. Available capabilities vary by connector, including asset indexing, usage data, and lineage.
+
+#### Featured integrations
+
+- Power BI
+- SAP BusinessObjects
+- Microsoft SSRS
+
+### See how Atlas works across your BI tools
+
+See how to find the certified version of a report, check who owns it, and identify reports worth reviewing for retirement.
+
+---
+
+# Nexus | Analytics Context Layer for AI
+
+URL: https://zenoptics.com/nexus/
+
+Nexus gives AI copilots and agents the business context behind your reports and KPIs, turning governed BI metadata and KPI definitions into a context layer.
+
+Nexus | Understand
+
+## The analytics context layer for AI
+
+Nexus gives AI copilots and agents the business context behind your reports and KPIs. It turns governed BI metadata, KPI definitions, and business relationships into a context layer AI can use to interpret questions the way your business defines them.
+Connect governed analytics context to AI
+Talk to us about how Nexus can fit into your AI environment.
+
+### Why AI needs your business definitions
+
+Ask two AI tools for net sales and they may use different definitions, filters, or reports. Nexus gives AI the business context to interpret the question and identify the relevant analytics.
+
+#### Conflicting KPI definitions
+
+Give AI the approved meaning of a KPI, including the terms and dimensions your teams use.
+
+#### Unclear source authority
+
+Use certification and ownership metadata from Atlas to help identify which reports to reference.
+
+#### Ambiguous business terms
+
+Use approved aliases and business relationships to help AI interpret terms such as direct sales in the right context.
+
+### Build on the BI metadata you already have
+
+Nexus uses metadata from Atlas as a starting point. Data stewards add business terms and resolve conflicting definitions so AI can use the context across reports, KPIs, and business domains.
+
+#### What Nexus uses to build context
+
+Nexus uses structural metadata such as schema information, query patterns, and relationships to build the context layer. That process uses metadata, while access to underlying data for a KPI answer depends on the AI application and its setup.
+
+### Nexus builds context in four steps
+
+#### Import
+
+Bring in governed metadata from Atlas and add metadata from manual sources where needed.
+
+#### Curate
+
+Review definitions, aliases, descriptions, and ownership gaps in the Semantic Curation Studio.
+
+#### Map
+
+Organize reports and KPIs by business domain and map their relationships in the Knowledge Graph.
+
+#### Use
+
+Give AI applications the context to interpret a business question and identify the relevant metrics and reports.
+
+### Review business context in the Semantic Curation Studio
+
+Data stewards review descriptions and aliases, resolve naming conflicts, and identify gaps such as missing owners or uncertified reports. The Curation Health Index helps teams track progress across their analytics assets.
+
+### Map everyday language to business definitions
+
+Curate the terms and aliases teams use when they ask questions. For example, clarify whether online sales is a separate channel or a category that includes several channels.
+
+### See how your reports, KPIs, and business concepts connect
+
+The Nexus Knowledge Graph connects reports, KPIs, and business concepts across domains. For example, it can help an AI application identify the approved net sales metric, the dimensions used to break it down, and the reports that provide the relevant context.
+
+### See the context behind an AI analytics question
+
+A question about net sales variance needs a KPI definition, a comparison period, and the relevant sales dimensions. Nexus gives AI the business context to interpret those terms and identify which reports to reference.
+Example questions Nexus can help answer
+- How did net sales compare with plan by product segment in January and February 2026?
+- Which sales channels contributed most to the net sales variance versus plan in February 2026?
+- What are year-to-date operating expenses for the current fiscal year?
+- How have operating expenses changed month over month this fiscal year?
+
+### Reuse governed context across AI use cases
+
+Use the same approved KPI definitions, business terms, and report relationships across multiple copilots and analytics use cases. Teams can build on the context they have already curated as they expand to new questions and business domains.
+
+### One platform, three layers
+
+Atlas provides governed analytics metadata. Nexus enriches it with business context for AI. Maestro uses trusted analytics and context in governed workflows.
+
+#### Atlas | Know
+
+Catalog, certify, and govern reports, dashboards, and KPIs.
+Explore Atlas
+You are here
+
+#### Nexus | Understand
+
+Give AI the definitions and relationships it needs to interpret analytics.
+
+#### Maestro | Act
+
+Run governed workflows and capture how decisions were made.
+Explore Maestro
+
+### See how Nexus gives AI context for your KPIs
+
+Walk through a business question and see how Nexus connects it to the relevant KPI definition, dimensions, and source reports.
+
+---
+
+# Maestro | Govern Analytics-Driven Decisions
+
+URL: https://zenoptics.com/maestro/
+
+Maestro connects trusted analytics to business workflows. Define what people and AI agents do, require reviews and approvals, and keep a record of decisions.
+
+Maestro | Act
+
+## Govern how analytics-driven decisions are made
+
+Maestro connects trusted analytics to the business workflows that use them. Define what people and AI agents do, set where reviews and approvals are required, and keep a record of the evidence and decisions captured in the workflow.
+Example workflows
+- Month-end close
+- Cash flow forecasting
+- Quarterly business review preparation
+- Contract review and approval
+- Quarterly demand planning
+- Payroll audit
+
+### When decisions are spread across tools, the evidence is hard to reconstruct
+
+Reports, recommendations, and approvals often sit in different places. Maestro brings them into a workflow that shows what was reviewed, who was responsible, and what the team decided.
+
+#### Inconsistent steps
+
+Define the sequence and assign responsibility so teams can follow the same process each time.
+
+#### Unclear review requirements
+
+Define where agent work needs a person’s review and where a decision requires approval.
+
+#### Scattered decision evidence
+
+Link the relevant analytics and capture the reviews and decisions made in the workflow.
+
+### Governed AI execution for your business processes
+
+Build workflows with defined steps, owners, and review points. Link the relevant reports or KPIs from Atlas so participants can review the same evidence where they need it.
+
+#### Define where AI agents participate
+
+Assign supported tasks to AI agents within a workflow. Specify what the agent is expected to do and where a person must review or approve the result before the workflow moves on.
+
+### A process in Maestro moves through four stages
+
+#### Build
+
+Start with a template, use the manual builder, or describe the process to ZIVA to generate a draft for your team to review.
+
+#### Assign
+
+Define owners, reviewers, and the analytics needed at relevant steps.
+
+#### Execute
+
+Carry out the workflow with people and AI agents, applying the configured reviews and approvals.
+
+#### Trace
+
+Review the evidence, actions, and decisions captured during the run.
+In a quarterly demand planning review, a planning lead reviews booking attainment and the booking trend using linked reports. If the figures indicate underbooking risk, the team reviews mitigation options and records its decision and approval in the workflow.
+
+### Start from a template or draft a workflow with ZIVA
+
+Browse the library by business function, or build a workflow from scratch. Describe your process to ZIVA to generate a draft with proposed steps and decision points. Review the draft and configure the process before using it.
+
+### Set review and approval requirements where they matter
+
+Define which steps need review or approval and link the analytics reviewers should use. Configure the conditions a step must meet before it can move forward.
+
+### Review agent work before approving the next step
+
+Where a workflow requires human approval, reviewers can assess the agent’s output alongside the linked analytics before approving it or requesting changes.
+
+### See what informed a decision
+
+Use the workflow record to review the analytics, actions, and approvals captured during a run. See which evidence informed the decision, who reviewed it, and what the team decided.
+
+### Who uses Maestro
+
+#### Workflow owners
+
+Design processes, assign responsibilities, link relevant analytics, and define where review or approval is required.
+
+#### Participants and reviewers
+
+Use My Workflows to see assigned work and identify steps that require review or approval.
+
+### Decisions that teams can repeat and trace
+
+- Give teams a consistent process for recurring decisions.
+- Connect decisions recorded in the workflow to the relevant analytics and approvals.
+- Use AI agents for defined tasks with human review where the workflow requires it.
+
+### One platform, three layers
+
+Atlas catalogs and governs the reports and KPIs teams rely on. Nexus adds business definitions and relationships AI can use. Maestro brings that analytics foundation into workflows with defined responsibilities, review points, and decision records.
+
+#### Atlas | Know
+
+Catalog, certify, and govern reports, dashboards, and KPIs.
+Explore Atlas
+
+#### Nexus | Understand
+
+Give AI the definitions and relationships it needs to interpret analytics.
+Explore Nexus
+You are here
+
+#### Maestro | Act
+
+Run governed workflows and capture how decisions were made.
+
+### See a governed workflow in action
+
+Walk through a recurring business process, from the reports that inform it to the review, approval, and decision record.
+
+---
+
+# Build vs Buy a BI Portal: Executive Guide
+
+URL: https://zenoptics.com/build-vs-buy-guide/
+
+Is your homegrown BI portal really free? This executive guide gives a build-vs-buy framework for KPI governance, dashboard certification and AI readiness.
+
+Executive Guide for BI leaders
+
+## Build vs Buy: The portal you consider free is actually your most expensive system
+
+Your homegrown portal solved report discovery but lacked governance for KPIs and dashboard certification, which has led to annual compounding costs and inaccurate data for your copilots. This guide presents a build‑vs‑buy framework to address these issues.
+Get the guide directly in your inbox; no sales call.
+
+##### Unlock the full guide
+
+Submit your email to read all chapters [+12 pages].
+Click to preview pages
+THE PORTAL PROBLEM
+
+### Your portal solved discovery. It was never built for governance or AI
+
+#### KPI definitions that drift
+
+Finance defines revenue one way, Operations another, Supply Chain a third. Every executive meeting turns into a debate over which dashboard to trust instead of what to do next.
+
+#### An analytics estate AI can’t use
+
+Copilots can’t ask a colleague which workspace holds the certified number; lacking a governed context layer. They rely on the first metric they deem reliable, which can be wrong at enterprise scale.
+Most homegrown portals meet none of these criteria. Score your estate against the seven criteria in the guide and get your copy today.
+THE BUILD-VS-BUY TEST
+
+#### Can your portal do this?
+
+Assess your homegrown portal against the build-vs-buy criteria that matter now.
+Govern every analytics asset across every BI tool, not just the ones it natively connects to.
+One certified definition per KPI, owned by the business and standardized across functions.
+A machine-readable context layer that AI can ground its answers in.
+Decision provenance, every answer traces back to a KPI, an owner, and a policy.
+A total cost of ownership that doesn’t compound year over year.
+INSIDE THE GUIDE
+
+### What the decision actually comes down to.
+
+01
+DIAGNOSIS
+02
+THE FRAMEWORK
+03
+TCO ANALYSIS
+04
+Hear from Fortune 500s
+DIAGNOSIS
+
+#### The hidden cost of a homegrown portal
+
+Most teams treat the portal as a sunk cost: the build was budgeted and the license is paid. The guide quantifies what that view overlooks: four compounding failures, the FTEs required for manual upkeep, and an AI‑readiness gap that widens each quarter the portal remains in use.
+THE FRAMEWORK
+
+#### The criteria that actually decide it
+
+Decide whether your estate becomes the governed system of record that grounds every AI decision, or remains a directory of links AI can’t use. The guide outlines seven criteria that distinguish a true system of record from a portal masquerading as one, letting you evaluate any option on the table.
+TCO ANALYSIS
+
+#### The real total cost of ownership
+
+A side‑by‑side comparison of homegrown portal upkeep versus a governed system of record, cataloging, certification, AI readiness, onboarding each new BI tool, and decision traceability. The guide includes a calculation framework so you can run the numbers on your own estate and evaluate.
+Hear from Fortune 500s
+
+#### What changed at Fortune 500 scale
+
+Illumina, GAP Group, Bimbo Bakeries USA, and Brown-Forman moved from homegrown analytics environments to a governed system of record. The guide details what each rationalized, retired, & recovered, and the outcomes measured afterward.
+WHO IT'S FOR
+
+### Built for the people who own the analytics estate
+
+Whether you manage the portal or own the strategy, here is what you will take away.
+
+#### VP of BI / Analytics
+
+Reduce portal maintenance and reclaim BI capacity.
+Inside the whitepaper:
+The $500K-$1M hidden cost breakdown
+FTE capacity recovery analysis
+7-point comparison table
+
+#### Chief Data & AI Officer
+
+Build the AI-readiness case for the executive team.
+Inside the whitepaper:
+Why portals block AI adoption
+TCO framework for CFO approval
+Decision traceability roadmap
+
+#### IT / Platform Engineering
+
+Evaluate the migration path and connector architecture.
+Inside the whitepaper:
+100+ Smart Connector architecture
+Zero-disruption migration steps
+Automated governance framework
+THE PROOF
+
+### Why enterprises are migrating at scale
+
+0%
+duplicate report reduction typical with Atlas rationalization
+$0K+
+annual portal cost eliminated through automated governance
+0+
+Smart Connectors with automated ingestion across BI tools
+KEEP LEARNING
+
+### More from ZenOptics
+
+Case Study
+
+#### Brown-Forman: From SharePoint to Atlas
+
+How a Fortune 500 spirits company replaced their legacy portal with a governed analytics system of record.
+Read the case study →
+Case Study
+
+#### Janney: Unified BI Governance
+
+How a financial services firm standardized KPI definitions across 5 BI platforms with Atlas.
+Read the case study →
+Product
+
+#### Atlas: The Governed Analytics System of Record
+
+Everything your homegrown portal cannot do, Atlas does by default.
+Explore Atlas →
+Guide
+
+#### The Portal Migration Playbook
+
+Step-by-step guide to migrating from SharePoint to a governed analytics catalog.
+Read the guide →
+
+---
+
+# Thought Leadership and Resource Library
+
+URL: https://zenoptics.com/resources/
+
+Guides, webinars and white papers for analytics leaders who want more efficiency, productivity and value from their BI and analytics investments.
+
+## Resources
+
+Blogs, white papers and webinars to guide Analytics leaders and teams who desire to improve efficiency, productivity and value from their analytics investments.
+
+### Blogs
+
+Blog
+
+#### Post-Merger Analytics Integration: Why Business Decisions Cannot Wait for BI Consolidation
+
+Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.
+December 11, 2026
+Blog
+
+#### AI Context Platforms: How to Turn Enterprise Analytics into Trusted AI-Driven Decisions in 2027
+
+Turn your existing BI estate into governed AI context. Explore Gartner’s 2027 technology trend and a roadmap for trusted AI-driven decisions.
+December 7, 2026
+Blog
+
+#### Are Your AI Assistant’s Reports Still Fit for Use?
+
+Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.
+December 4, 2026
+Blog
+
+#### Who Approves the Analytics Sources Your AI Agents Use?
+
+Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics.
+December 2, 2026
+Blog
+
+#### Two Companies, One Management View: A CIO’s Analytics Plan After an Acquisition
+
+Connect two companies through one management view. A CIO guide to analytics integration, KPI bridges and reporting continuity after acquisition.
+November 24, 2026
+Blog
+
+#### Turn Your Next BI Renewal into a Strategic Advantage: A CIO’s 60-Day Playbook
+
+Make your next BI renewal a strategic decision. A CIO playbook covering business needs, usage evidence, commercial options and continuity.
+November 9, 2026
+Blog
+
+#### Where Should Your Next Analytics Dollar Go? A CIO’s Investment Playbook
+
+Decide where your next analytics dollar should go. A CIO playbook for investment choices, business value, dependencies and operating capacity.
+November 5, 2026
+Blog
+
+#### Launching a New KPI? A CIO’s Plan for Business-Wide Adoption
+
+Launch a new KPI across business teams with a CIO led rollout plan covering ownership, testing, historical comparisons and adoption.
+November 2, 2026
+Blog
+
+#### Bringing Finance and Operations Together: The CIO’s Role in Better Margin Decisions
+
+Help finance and operations act on shared evidence. A CIO guide to margin review workflows, trusted measures and clear business accountability.
+October 30, 2026
+Blog
+
+#### Better Quarterly Business Reviews: How CIOs Connect Analytics with Business Priorities
+
+Connect quarterly business reviews with business priorities. A CIO guide to trusted metrics, AI assisted preparation and accountable decisions.
+October 28, 2026
+Blog
+
+#### From Boardroom Questions to Business Action: A CIO’s Analytics Playbook
+
+Connect boardroom priorities with recurring business decisions. A CIO playbook for trusted analytics, clear ownership and practical workflows.
+October 26, 2026
+Blog
+
+#### Decision Clock Speed and the Case for Trusted Analytics
+
+Improve decision clock speed with trusted analytics. Learn five checks for approved sources, clear metric definitions and accountable AI-supported decisions.
+October 23, 2026
+Blog
+
+#### How to Measure AI’s Impact on Business Decisions
+
+Learn how to measure AI’s impact on business decisions with practical metrics, trusted analytics, and governed workflows supported by ZenOptics.
+October 19, 2026
+Blog
+
+#### You Have a Semantic Layer. Why Does AI Still Misread Your Business?
+
+A semantic layer defines your metrics, but AI can still misinterpret the question. Learn how analytics context connects calculations to business meaning.
+October 16, 2026
+Blog
+
+#### Can Your AI Agent Trust the Reports It Reads
+
+An AI agent can retrieve a number from a dashboard in seconds. Before that number supports a forecast, a board presentation, or an operational decision, the…
+October 12, 2026
+Blog
+
+#### AI Agent Analytics Provenance Audit
+
+Agent traces record the call, the tool and the source. BI audit logs record the access. Neither records whether the asset was certified at the moment the…
+October 9, 2026
+Blog
+
+#### A Semantic Layer Governs Your Model, Not Your Dashboards
+
+A governed semantic model enforces definitions, row-level security and access control wherever it is queried.
+October 5, 2026
+Blog
+
+#### Authoritative Analytics for AI Agents Across Your BI Estate
+
+Connecting an AI agent to Power BI, Tableau and other platforms is getting easier. Deciding which report is authoritative for a business question is a…
+October 1, 2026
+Blog
+
+#### Insight to Action Isn’t Enough: Why Enterprise AI Needs Governed Execution
+
+Learn how certified analytics, business context, approvals, and action records help enterprises trace AI-supported decisions from insight to outcome.
+September 28, 2026
+Blog
+
+#### Explainable AI Is Not Enough: Enterprises Must Explain the Decision
+
+Model transparency explains an AI output. Decision explainability shows what the agent did, which analytics it used, who authorized it and what happened next.
+September 25, 2026
+Blog
+
+#### Why Decision Governance Matters in the Age of AI Agents
+
+Learn how decision governance connects trusted analytics, accountable workflows, AI agent actions, and measurable business outcomes.
+September 21, 2026
+Blog
+
+#### From Analytics to Action: Embedding Intelligence into Business Workflows
+
+The analytics-to-action gap is a workflow governance problem. Learn what governed analytics-to-action workflows require for enterprise operations.
+September 18, 2026
+Blog
+
+#### Why AI Agent Pilots Stall Before Production
+
+Learn why technically successful AI agent pilots can still stall before production and how governed workflows help enterprises move forward with confidence.
+September 15, 2026
+Blog
+
+#### Why Enterprise AI Gets Metrics Wrong Even When the Data Is Clean
+
+Learn why governed data alone cannot ensure accurate AI analytics and how certified metrics and analytics context help AI interpret business information…
+September 11, 2026
+Blog
+
+#### Why Enterprise Copilots Need Governed BI Context
+
+Learn why enterprise copilots need certified metrics, ownership, lineage, and cross-platform BI governance to deliver trusted analytics answers.
+September 7, 2026
+Blog
+
+#### Enterprise Analytics AI Needs Better Context
+
+Enterprise organizations that have invested in data infrastructure (data catalogs, enriched schemas, governed lineage, quality pipelines) often find that…
+September 4, 2026
+Blog
+
+#### GraphRAG vs. Analytics Context: What's the Difference?
+
+GraphRAG was built for unstructured document intelligence. Enterprise analytics AI needs governed analytics context. Here is how the two differ.
+August 31, 2026
+Blog
+
+#### Why AI Hallucinations Are Governance Failures
+
+Most enterprise AI analytics trust failures trace to one of four analytics governance failures, not model behavior.
+August 28, 2026
+Blog
+
+#### Defined Is Not Certified
+
+Defining a metric and certifying one are different acts. Learn why only certified metrics are reliable AI grounding inputs, and what certification actually…
+August 24, 2026
+Blog
+
+#### Why Analytics Catalogs Must Go Beyond Metadata
+
+Metadata describes your analytics estate. Governed analytics catalogs add certification, ownership, and lifecycle governance. Learn what that requires.
+August 21, 2026
+Blog
+
+#### Finding a Report Is Not the Same as Trusting It
+
+Report discovery tells you what exists. Certification, ownership, and lifecycle governance tell you what to trust. Learn what discovery tools cannot provide.
+August 17, 2026
+Blog
+
+#### How to Rationalize Duplicate Reports
+
+Duplicate detection finds the overlap. Governed elimination decides which version survives and prevents re-creation across Power BI, Tableau, SAP BO, and Qlik.
+August 14, 2026
+Blog
+
+#### The Hidden Cost of BI Tool Sprawl
+
+Most large enterprises know they have BI tool sprawl. Power BI in finance. Tableau in marketing. SAP BusinessObjects in operations.
+August 10, 2026
+Blog
+
+#### Your BI Tools Govern Themselves. But Who Governs the Analytics Estate?
+
+Individual BI tools govern their own content, but enterprise analytics governance requires a unified inventory across the entire analytics estate.
+August 7, 2026
+Blog
+
+#### Why AI Breaks Traditional Analytics Portals
+
+Analytics portal AI integration fails not because of AI limitations, but because the portal was never a context layer. Here is what AI actually needs.
+August 3, 2026
+Blog
+
+#### Why Every Enterprise Needs an Analytics System of Record
+
+Analytics system of record: what it is, why the analytics estate needs one, and how it differs from data governance, data catalogs, and BI tools.
+July 31, 2026
+Blog
+
+#### Why Modern Analytics Portals Fail Without a Governance Layer
+
+The build-vs.-buy analytics portal debate misses the real issue. Learn why lasting modernization requires a governed analytics system of record.
+July 28, 2026
+Blog
+
+#### Your Intranet Isn't Your Analytics Portal
+
+An intranet can publish BI reports. An analytics portal helps users discover them. Learn why enterprise AI also needs a governed analytics system of record.
+July 24, 2026
+Blog
+
+#### Modernizing Homegrown Analytics Portals: A Reference Architecture for SharePoint, .NET & Custom Intranets
+
+Most enterprises built a SharePoint site, .NET portal, or custom intranet to centralize analytics access. These solved the discovery problem.
+July 20, 2026
+Blog
+
+#### How to Measure Analytics Estate Maturity
+
+Standard analytics maturity models measure what your organization does with data. Analytics estate maturity measures whether AI can reliably use your…
+July 17, 2026
+Blog
+
+#### The Hidden Cost of an Ungoverned Analytics Estate
+
+An ungoverned analytics estate generates three hidden costs: AI waste, decision latency, and compounding remediation.
+July 13, 2026
+Blog
+
+#### AI Agents Don't Read Data Warehouses. They Read Analytics Estates.
+
+Enterprise AI agents don't query the data warehouse. They read from analytics estates: the certified reports, dashboards, and metrics that sit above the data.
+July 10, 2026
+Blog
+
+#### Why Most AI Readiness Assessments Miss the Analytics Layer
+
+Standard AI readiness assessments check data quality, infrastructure, and talent. None assess the analytics estate your AI systems actually read from.
+July 6, 2026
+Blog
+
+#### The AI Readiness Checklist Every Analytics Leader Should Complete
+
+Every AI readiness framework circulating in mid-2026 assesses the same layer: data quality, infrastructure, governance controls at the pipeline level…
+July 3, 2026
+Blog
+
+#### Your Analytics Estate Isn't AI Ready. Here's How to Fix It.
+
+Every major AI readiness framework published in the last two years assesses the same things: data infrastructure quality, pipeline reliability, talent…
+June 29, 2026
+Blog
+
+#### Why RAG Is Not Enough for Enterprise Analytics AI: The Governance Layer Retrieval Cannot Replace
+
+Retrieval-Augmented Generation has become the standard architecture for enterprise AI deployments that need to operate on organizational knowledge rather…
+June 26, 2026
+Blog
+
+#### Enterprise AI Doesn't Hallucinate. It Reads Ungoverned Analytics.
+
+The word "hallucination" has become the default explanation for enterprise AI outputs that cannot be reconciled with what the business knows to be true.
+June 22, 2026
+Blog
+
+#### How Enterprise AI Reasons Across Metrics: The Role of the Analytics Knowledge Graph
+
+Most enterprise analytics teams now understand that AI needs certified metric definitions to produce trusted outputs.
+June 19, 2026
+Blog
+
+#### Data Governance vs. Analytics Governance: Why Enterprise AI Needs Both and Why They Are Not the Same
+
+Most enterprise AI programs are built on data governance. Data governance is necessary. It does not govern the analytics layer where AI most commonly fails.
+June 15, 2026
+Blog
+
+#### What Is Analytics Context Engineering? The Discipline Enterprise AI Teams Are Missing
+
+Enterprise AI teams have data engineers and prompt engineers. Most are missing the function that sits between the two.
+June 12, 2026
+Blog
+
+#### Analytics Context Layer vs. Semantic Layer: What the Difference Means for Your AI Deployment
+
+Most enterprise analytics teams have a semantic layer. Many assume that covers the AI context requirement. It does not.
+June 8, 2026
+Blog
+
+#### The Analytics Context Layer: The Missing Infrastructure for Enterprise AI
+
+Enterprise AI tools have access to more data than ever. Most still produce outputs teams cannot trust. The missing layer is not the model and not the pipeline.
+June 5, 2026
+Blog
+
+#### AI Agent Governance for Enterprise Analytics: Why Decision Traceability Is Non-Negotiable
+
+As AI agents enter enterprise analytics workflows, the governance question moves from planning to execution. Decision traceability is the mechanism.
+June 1, 2026
+Blog
+
+#### Why Agentic Analytics Pilots Fail: The Three Gaps Between Proof of Concept and Production
+
+Most agentic analytics pilots look promising. Few survive contact with the real enterprise environment. The cause is almost never the AI model.
+May 29, 2026
+Blog
+
+#### Agentic Analytics in the Enterprise: From Pilot to Production
+
+Most enterprises can run an agentic analytics pilot. Very few make it to production. The gap is not the technology.
+May 22, 2026
+Blog
+
+#### Modernizing the Enterprise Analytics Estate: A Pre-AI Playbook
+
+The analytics modernization framework is well understood. Executing it at enterprise scale is not. Here is the sequencing logic, the failure modes at each…
+May 18, 2026
+Blog
+
+#### The Hidden Cost of Analytics Sprawl: How BI Estate Debt Limits AI Scale
+
+Analytics sprawl costs more than most BI leaders account for. Duplicate reports, orphaned assets, and ungoverned metrics accumulate quietly, and then become…
+May 13, 2026
+Blog
+
+#### Analytics Modernization in the AI Era: Why Your BI Estate Is the New Starting Line
+
+Most enterprises treat analytics modernization as a tool migration. It is not. Here is why the BI estate is the substrate AI needs, and the four-step…
+May 11, 2026
+Blog
+
+#### Governing Autonomous Analytics AI at Enterprise Scale: Beyond Data Governance
+
+Autonomous analytics AI governance is not a data governance problem. Here is what runtime enforcement of analytics policy requires at the AI layer, and…
+May 4, 2026
+Blog
+
+#### Analytics AI Time-to-Value at Enterprise Scale: Why Context Is the Bottleneck
+
+Most enterprise analytics AI time to value is lost to context work, not modeling. Here is why context is the bottleneck, and how a certified substrate…
+April 28, 2026
+Blog
+
+#### Analytics AI at Enterprise Scale: Why the Value Gap Is a Context Gap
+
+The analytics AI value gap is real, and most enterprise analytics AI is stalling because the estate lacks a context substrate.
+April 23, 2026
+Blog
+
+#### The Future of Analytics Portals
+
+ZenOptics transforms analytics portals beyond dashboards by unifying BI tools, enforcing governance, and delivering real-time insights that drive confident enterprise decision making.
+December 15, 2025
+Blog
+
+#### Modernizing Analytics for Automotive Fleets
+
+Modern analytics empower fleet leaders to reduce costs, strengthen compliance, improve driver safety, and gain predictive insights by unifying telematics diagnostics and safety data on one platform.
+December 8, 2025
+Blog
+
+#### Streamlining Claims Reporting for Insurers
+
+Unified analytics empower insurers to streamline claims reporting by eliminating data silos, accelerating decision-making, and strengthening compliance as regulations and customer demands grow.
+December 2, 2025
+Blog
+
+#### How a Unified View of Analytics Drive Faster Decisions in Manufacturing
+
+ZenOptics delivers a unified analytics catalog platform that centralizes reports, dashboards, and KPIs, helping manufacturers eliminate data silos, accelerate decision making, and improve operational agility.
+November 25, 2025
+Blog
+
+#### Modern Analytics Governance: Ensuring Compliance and Trust in Self-Service BI
+
+Modern analytics governance centralizes catalogs, governance, and operational insights across BI analytics tools, helping organizations ensure compliance, trust, and strengthen decision-making.
+November 19, 2025
+Blog
+
+#### Analytics Catalogs vs. Data Catalogs: What Business Leaders Need to Know
+
+Learn the differences between data and analytics catalogs, which help business leaders unify governance, insights, and decision-making across BI tools for trusted enterprise analytics.
+November 11, 2025
+Blog
+
+#### 5 Steps to Eliminating Report Chaos with an Analytics Intelligence Platform
+
+Discover 5 steps to eliminate report chaos using an Analytics Intelligence Platform that unifies BI tools, automates reports, improves governance, and empowers data-driven decision-making.
+November 6, 2025
+Blog
+
+#### The Future of Analytics Governance in a Data‑Driven World
+
+ZenOptics unifies all reports, dashboards, and KPIs into a single analytics catalog platform that empowers leaders to align teams, enhance collaboration, and streamline analytics governance across enterprises.
+October 29, 2025
+Blog
+
+#### How to Lead Through Intelligence: Turning AI Chaos into Business Clarity
+
+ZenOptics empowers leaders to turn AI and analytics chaos into business growth and operational clarity by unifying data, strengthening governance, and driving confident insight-based decisions.
+October 21, 2025
+Blog
+
+#### The Foundation of AI Success: Why Analytics Governance Matters More Than Ever
+
+ZenOptics helps enterprises achieve clarity, compliance, and agility by unifying analytics governance to automate workflows, powering AI with clean data, and driving data intelligence at scale.
+October 21, 2025
+Blog
+
+#### How Cross-Functional Alignment with an Analytics Catalog Drives Business Outcomes
+
+An analytics catalog unifies data, enhances governance, and enables smarter decisions, empowering IT and business teams by connecting analytics insights for strategic business outcomes.
+October 7, 2025
+Blog
+
+#### The Value of a Unified Analytics Platform for the Modern Enterprise
+
+A unified analytics platform with an Analytics Catalog centralizes BI, eliminates silos, reduces duplication, and enhances governance to help modern enterprises build trust and accelerate decision-making.
+October 1, 2025
+Blog
+
+#### Empowering Information Consumers with Consistent Terminology and Knowledge Sharing
+
+Empower business users with consistent data terminology, knowledge sharing, and an analytics catalog to streamline reporting, strengthen governance, and drive smarter decision-making.
+September 16, 2025
+Blog
+
+#### How Self-Service Analytics Catalog Empowers Business Units
+
+Discover how a self-service analytics catalog eliminates bottlenecks, accelerates decision-making, reduces IT dependency, and empowers business users with trusted insights.
+September 12, 2025
+Blog
+
+#### Future-Proofing Your Business with an Analytics Catalog
+
+The analytics catalog unifies BI data assets, strengthens governance, improves data literacy, and empowers employees with trusted insights to prepare your business for the future.
+August 27, 2025
+Blog
+
+#### How an Analytics Catalog Strengthens Governance and Compliance
+
+Analytics catalogs strengthen governance and compliance by centralizing reports, providing audit trails, supporting GDPR and HIPAA, and ensuring transparency with lineage across BI tools.
+August 19, 2025
+Blog
+
+#### Reducing Report Redundancy with Analytics Ops
+
+Analytics Ops identifies duplicate dashboards, reduces BI spend, reclaims unused licenses, and improves governance to cut costs & maximize business value from BI tools.
+August 15, 2025
+Blog
+
+#### The Strategic Value of an Analytics Catalog in Today’s Data-Driven World
+
+An analytics catalog unifies data, boosts governance, centralizes reporting, and helps teams make faster, more confident decisions across BI tools in your enterprise.
+August 7, 2025
+Blog
+
+#### 5 Tipping Points in the Enterprise that Demand an Analytics Catalog
+
+ZenOptics streamlines enterprise analytics with an AI-powered catalog that unifies scattered BI tools, eliminates duplication, reduces costs, and enhances governance and compliance.
+July 8, 2025
+Blog
+
+#### Best Practices for Implementing an Analytics Catalog in Large Organizations
+
+Discover best practices for implementing an analytics catalog in large organizations to boost productivity, enhance governance, and improve decision-making for seamless adoption and success.
+November 21, 2024
+Blog
+
+#### What Is an Analytics Catalog and Why Does It Matter for Modern Enterprises?
+
+Understanding the role of analytics catalogs in modern enterprises to improve data-driven decision-making, enhance governance, simplify data management, and organize analytics assets.
+October 23, 2024
+Blog
+
+#### Preparing Your Organization for AI with ZenOptics: Key Insights from ZenTalk 9
+
+Explore expert insights from ZenTalk 9 on preparing your data and analytics programs for AI integration, learning strategies to tackle technical debt, and optimizing D&A for AI technologies.
+September 5, 2024
+Blog
+
+#### Evolving Enterprise Data Management: Insights from Steve Dine and Saurbh Khera
+
+Explore industry expert insights on the evolving landscape of enterprise data management and discover strategies for integrating AI, navigating data complexity, enhancing user experience, and future-proofing analytics platforms.
+July 17, 2024
+Blog
+
+#### Navigating Organizational Change with Continuity: Insights from Stephen Dine and Saurbh Khera
+
+Learn how to manage organizational change effectively with insights from Stephen Dine and Saurbh Khera and discover strategies for ensuring continuity and efficiency in data and analytics programs.
+June 19, 2024
+Blog
+
+#### Navigating Report Chaos: Challenges and Solutions for Modern BI
+
+ZenOptics platform streamlines reporting chaos and navigates the complexities of self-service BI tools. It allows business users to centralize reports and enhance productivity, collaboration, and governance through an intuitive interface.
+June 12, 2024
+Blog
+
+#### How to Deliver Analytics Governance in a Decentralized World: Thoughts and Experiences from Donald Farmer and Heena Sood
+
+Learn about the trend of decentralized analytics governance from Donald Farmer and Heena Sood as they delved into strategic approaches, activities, and essential platform capabilities recommended for effective decentralized stewardship.
+May 3, 2024
+Blog
+
+#### Understanding the Impact of Analytics Governance: Insights from Donald Farmer
+
+Enhance decision-making and foster innovation through analytics governance. Gain insights from Donald Farmer on strategic data management. Contact us for solutions.
+April 10, 2024
+Blog
+
+#### Enhancing Business Decision-Making Through Analytics Governance: Key Takeaways from Donald Farmer
+
+Explore the significance of analytics governance in enhancing business decision-making with insights and understand the pivotal role of governance processes and technology in driving data-driven strategies.
+March 27, 2024
+Blog
+
+#### Exploring the Impact of AI in Analytics
+
+Discover AI's impact on analytics as we explore AI evolution, AI Adoption Strategies, and Enhancing Analytics workflow with AI. Learn how augmented intelligence optimizes performance to drive organizational success.
+March 21, 2024
+Blog
+
+#### Enhancing Self-Service Analytics: Balancing Empowerment and Governance
+
+Explore the delicate balance between empowerment and governance in self-service analytics. Learn about governance's goals, challenges, and critical role in enabling meaningful access to data-driven insights.
+February 21, 2024
+Blog
+
+#### Top 4 Challenges of Self-Service BI and Analytics: Understanding the Mounting Problems
+
+Learn the top 4 challenges of Self-Service BI & Analytics—from data inconsistency to governance gaps
+February 9, 2024
+Blog
+
+#### 7 Factors in Driving Success with Key Performance Indicators
+
+While KPIs present individuals with meaningful information for decision-making purposes, there are several factors that one must consider, including defining, calculating and presenting the information for efficient decision making
+January 24, 2024
+Blog
+
+#### Analytics Automation—Enhancing Analytical Processes and Outcomes
+
+The analytics automation functionality in ZenOptics Analytics Hub enables businesses to unlock the full potential of their data and analytics.
+November 28, 2023
+Blog
+
+#### Advancing Analytics Governance to Achieve Organizational Success
+
+By centralizing analytics governance processes, ensuring analytics integrity, and promoting transparency, ZenOptics empowers individuals to make timely and confident information-driven decisions.
+November 14, 2023
+Blog
+
+#### Top Challenges That Hinder Analytics Adoption—and How to Overcome Them
+
+Unlock your organization's potential with data-driven transformation. Read our blog to discover how ZenOptics can accelerate your journey toward successful analytics adoption.
+July 24, 2023
+Blog
+
+#### Empowering Analytics Teams: How To Centralize, Stabilize, and Streamline Analytics for Quick and Confident Decision-Making
+
+Empower your Analytics teams with data-driven decision-making. Discover how to centralize, stabilize, and streamline your analytics processes in our latest blog
+June 28, 2023
+Blog
+
+#### ZenOptics: Unleashing the Power of Analytics Software
+
+In this blog, we will explore the reasons why ZenOptics stands out as the best analytics software in the market, unleashing the power of analytics software
+June 14, 2023
+Blog
+
+#### Analytics Collaboration Delivers Increased Understanding, Improved Analysis, and Better Decision-Making
+
+Analytics collaboration facilitates the ability to provide understanding by gathering ratings, feedback, comments, metadata, sourcing, and other relevant information and combining it with each analytics asset within an analytics hub.
+May 8, 2023
+Blog
+
+#### Less Is More: How to Eliminate Report S
+
+ZenOptics Analytics Hub helps organizations make data-driven decisions faster by eliminating report clutter and simplifying access to trusted reports and dashboards.
+February 15, 2023
+Blog
+
+#### Analytics Catalogs: Curating, Organizing, and Categorizing Enterprise Analytics
+
+The analytics catalog was created to compile a listing of analytic assets that are rendered or made available via a BI portal. Behind the scenes of the technology, an analytics catalog captures and stores the metadata about each of the analytic assets to provide standardization and additional context for consumers of the information
+January 27, 2023
+Blog
+
+#### The Impact of Report Sprawl on Your Organization
+
+Report sprawl can significantly impact your organization's efficiency, analytics governance, employee satisfaction, and the ability to make consistent, fully informed decisions.
+January 19, 2023
+Blog
+
+#### Business Intelligence Portals: A Single Interface for Accessing Reports, Dashboards, and Visualizations
+
+Most organizations have multiple BI applications that require individuals to log onto each of those applications separately in order to find and access the desired report, dashboard, or visualization. A BI portal simplifies access by providing a single interface to multiple BI applications and their content.
+January 11, 2023
+Blog
+
+#### Analytics Hub: A Single Source for Trusted Enterprise Analytics
+
+The components of an analytics hub are application layers that enhance and provide rich capabilities for business users to search, discover, interact, and analyze information that facilitate decision making. These components are all critical to deliver a cohesive, intuitive analytics experience for users.
+January 3, 2023
+Blog
+
+#### Why your analytics strategy is not working…it’s not what you would think
+
+Learn why many organizations fail with analytics strategy adoption and discover the essential elements of access, awareness, and experience necessary for effective digital transformation.
+April 6, 2022
+Blog
+
+#### Founder Perspective: Insights, Decisions, and the Unified View that Powers Them
+
+How can organizations ensure that all users can find the analytics assets that they need to make informed decisions? How can you make sure that the data strategy is supported by an overarching information strategy? This challenge certainly isn’t new. But how organizations solve this challenge needs to change. And that’s where ZenOptics comes in.
+February 28, 2022
+Blog
+
+#### Report Clutter Kills Productivity – What to Do?
+
+As remote work becomes the new normal, ZenOptics solutions can facilitate seamless communication, enhance productivity and overcome the challenges of virtual collaboration.
+February 16, 2022
+Blog
+
+#### Who is your Analytics Consumer?
+
+ZenOptics provides an intuitive user experience for analytics consumers, enabling them to find and use analytics to make data-driven decisions and efficiently support their daily work.
+February 2, 2022
+Blog
+
+#### How to Control Report Sprawl
+
+Using an analytics catalog, analytics consumers can discover the analytics assets that best meet their needs, within an experience designed for them.
+December 7, 2021
+Blog
+
+#### Keys to Successful Tool Migration
+
+ZenOptics provides keys to successful tool migration and unified access to cross-platform analytics assets for business evolution. Learn how to structure your migration for success and ensure seamless digital transformation.
+September 9, 2021
+Blog
+
+#### Report and Analytics Governance – Why Do I Need It?
+
+Discover why reporting and analytics governance is essential for businesses in a data-driven world and how ZenOptics' decision confidence platform can streamline your governance initiatives to drive business outcomes.
+April 9, 2021
+Blog
+
+#### Beyond Data: Three Keys to Organized and Governed Reports
+
+ZenOptics decision confidence platform provides three keys to organizing and governing information assets that drive better decision-making and efficiently deliver valuable insight to your organization.
+March 29, 2021
+Blog
+
+#### Too Many Information Sources: Risks and Opportunities
+
+Empower your business with insights from the rise of BI tools and data sources. Learn how ZenOptics decision confidence platform overcomes risks and seizes opportunities to drive your business forward with data-driven decision-making.
+March 19, 2021
+Blog
+
+#### Solving Reporting Problems Caused by Disparate Systems
+
+ZenOptics resolves the challenges of scattered data across disparate systems, enabling businesses to make informed decisions confidently by offering a single point of access, governance, and analytics acceleration.
+March 3, 2021
+Blog
+
+#### How to Navigate the Complexities of Today’s BI Environment
+
+ZenOptics BI analytics catalog effectively manages the complexities of today's business intelligence environment. Gain practical insights and strategies to streamline your BI processes and drive better business outcomes.
+November 17, 2020
+Blog
+
+#### BI Mistakes That Need Your Attention
+
+Discover the top BI investment mistakes and proactive correction strategies to ensure optimal ROI with ZenOptics analytics catalog's comprehensive functionality and expert guidance.
+November 16, 2020
+Blog
+
+#### Self-Service BI Governance: The Key to Streamlining Report Management
+
+Discover the power of self-service BI governance in streamlining report management and harnessing actionable insights. Empower data strategy and optimize decision-making processes effortlessly with ZenOptics BI Analytics catalog.
+November 16, 2020
+Blog
+
+#### The Whys and Hows of Enabling a BI Governance Model
+
+Discover the essential steps to enable a BI governance model for your business and learn how ZenOptics BI analytics catalog empowers organizations with productivity, collaboration, and effective governance.
+November 9, 2020
+Blog
+
+#### Top BI Challenges That Are Hurting Your Organization’s Productivity
+
+Explore the top business intelligence challenges and learn how ZenOptics analytics catalog can revolutionize your organization’s productivity with our comprehensive Business Intelligence solutions.
+November 5, 2020
+Blog
+
+#### The Hidden Costs of Siloed Report Management
+
+Hidden data carry their own penalties. Siloed report management can result in anything from a slight inconvenience to an expensive nightmare.
+November 3, 2020
+
+### Guides
+
+Executive guide
+
+#### Build vs Buy: The portal you consider free is actually your most expensive system
+
+Your homegrown portal solved report discovery but lacked governance for KPIs and dashboard certification, which has led to annual compounding costs and inaccurate data for your copilots. This guide presents a build‑vs‑buy framework to address these issues.
+Assessment
+
+#### BI Rationalization & BI Estate Assessment
+
+Identify reports to retain, consolidate or retire. Explore reporting maintenance costs and discuss a focused BI Estate Assessment with ZenOptics.
+Workshop
+
+#### Trusted AI for Enterprise Analytics
+
+Help AI copilots and agents use the right KPI definitions, owners and governed analytics sources. Discuss a ZenOptics AI Context Workshop.
+
+### Webinars
+
+Webinar
+
+#### How To Help Data Consumers Find What They’re Looking For
+
+Webinar
+
+#### How to Increase Analytics Adoption
+
+Webinar
+
+#### Streamlining Analytics and KPIs for Financial Services
+
+Webinar
+
+#### Increasing Adoption and Value of Data with An Analytics Catalog
+
+Webinar
+
+#### What is an Analytics Catalog?
+
+Webinar
+
+#### Brown-Forman Discusses their Analytics Catalog Journey and Demos their Implementation
+
+Webinar
+
+#### 3 Ways to Boost Your Analytics Action Plan Today
+
+### White papers
+
+White paper
+
+#### The Power of Informed Decision Making
+
+---
+
+# Schedule a Demo - Unify Analytics with ZenOptics
+
+URL: https://zenoptics.com/schedule-a-demo/
+
+Schedule a demo to see how ZenOptics unifies reports, dashboards, and analytics in a single portal, enhancing efficiency, governance, and data accessibility.
+
+## Discover
+
+See and learn why ZenOptics Analytics Hub is chosen by data driven organizations to:
+- Unify their reports, dashboards, visualizations, data sets and documents in one single sign-on portal,
+- Enable greater discoverability and access to the needed data and analytic assets,
+- Enhance business process efficiency and productivity through analytic workflows, and
+- Govern analytics to retire unused reports, identify duplicates and certify analytic assets.
+Watch Overview
+
+### A member of our team will reach out to schedule your demo
+
+Loading form…
+Analytics Leader
+“My challenge is that not only do we have multiple BI tools (along with thousands of reports, spreadsheets, presentations, and PDFs) – sheer chaos. How do I rationalize and prioritize which reports to focus on?”
+Charles W.
+Director of Analytics
+Supply Chain
+“I have reports coming from our BI tools, our SaaS applications, our transportation and logistics partners, and a bunch of custom spreadsheets. Trying to find what we need, when we need it is daunting. How can I efficiently find the right information?”
+Lucy B.
+Director of Supply Chain
+Analytics Leader
+“We have invested in multiple analytics technologies, but many businesspeople aren’t using the tools. My challenge is how to remove frustrations and enable people to effectively create and use BI and analytics resources.”
+Fernando R.
+Director, Data and Analytics
+Analytics Leader
+“The CEO and Board need to better understand how data and analytics initiatives are yielding results and how to hit our strategic goals. I need visibility so I can understand how our tools are being utilized – and how to optimize them.”
+Ana G.
+Chief Digital Officer
+Finance
+“I am challenged with navigating the sheer volume of reports. It leaves me very little time for actual analysis. It would be great if all the reports were accessible through a single analytics portal to reduce the time spent on tedious activities.”
+Raj P.
+Financial Planning & Analysis Analyst
+ESG Reporting
+“With new regulations on ESG reporting, we need to do a better job of aggregating and managing the various reports. I am looking for a solution that allows me to define the workflows along with the associated reports, and efficiently share this with the team and our executives.”
+Zoey M.
+Manager, ESG Reporting & Analytics
+
+### Organizations Transforming their BI and Analytics with ZenOptics
+
+---
+
+# Privacy Policy
+
+URL: https://zenoptics.com/privacy-policy/
+
+How ZenOptics collects, uses, shares and protects personal information from our website, events and gated content, and the choices and rights you have.
+
+## Privacy Policy
+
+ZENOPTICS, Inc., (“Company”, “we,” or “us”) respects the privacy of individuals who visit the Company’s web sites, our customers, and individuals who register to attend the Company’s corporate events or access certain restricted content on our Website. By using our www.zenoptics.com website, any other webpages which we operate, and software and web-based applications that use cookies (collectively the “Website”), or where we post a direct link to this privacy policy (“Policy”), you consent to the collection, use, and disclosure of personal information in accordance with this Policy. This Policy describes our use and disclosure of the personal information we collect.
+
+### 1. Personal Information
+
+“Personal Information,” as used in this Policy, means any information relating to an identified or identifiable person. An identifiable person is a person who can be identified, directly or indirectly, in particular by reference to an identification number or to one or more factors specific to the person.
+- First and last name;
+- Title;
+- Email address;
+- Postal address;
+- Telephone number;
+- Employer information; and
+- Any other Personal Information as may be relevant for uses identified in Section 3
+Personal Information does not include “aggregate” or other non-personally identifiable information. Aggregate information is information that we collect about a group or category of products, services, or users that is not personally identifiable or from which individual identities are removed. We may use and disclose aggregate information, and other non-personally identifiable information, for various purposes.
+
+### 2. Collection of Information
+
+#### Collection of Voluntarily-Provided Information
+
+We collect Personal Information that our users provide to us in a variety of ways. These include the following:
+- Subscribing to Email Newsletters.
+- Registering for events (including, without limitation, seminars, webinars).
+- Requesting information about our products.
+- Correspondence. If you contact us by e-mail, using a contact form on the Website, or by mail, fax, or other means, we collect the Personal Information contained within, and associated with, your correspondence.
+- Applying for a job.
+- Personal information collected online may be supplemented with information you provide to ZENOPTICS through other ZENOPTICS services, as well as other sources such as trade shows or seminars, and other data appending methods such as spot tags, tracking and cookies as referenced below.
+
+#### Passive Information Collection
+
+When you visit our Website, some information is collected automatically. For example, we automatically collect your browser’s Internet Protocol (IP) address, your browser type, the nature of the device from which you are visiting the Website (e.g., a personal computer or a mobile device), the identifier for any handheld or mobile device that you may be using, the actions you take on our Website. We also may collect information regarding your interaction with e-mail messages, such as whether you opened, clicked on, or forwarded a message.
+We may collect this information passively using technologies such as standard server logs, cookies, and clear GIFs (also known as “Web beacons”). We only collect data using cookies and clear GIFs where you have consented to their use. Cookies are identifiers that can be sent from a site via your browser to be placed on your computer’s hard drive. Thereafter when you visit a site, a message is sent back to the web server by the browser accessing the site. You can also control the use of cookies at the individual browser level, but if you choose to disable cookies, it may limit your use of certain features or functions on our Website. We use passively-collected information to administer, operate, and improve the Website, to improve the effectiveness of advertising, and to provide advertisements and other content that is tailored to you. If we link or associate any information gathered through passive means with Personal Information, or if applicable laws require us to treat any information gathered through passive means as Personal Information, we treat the combined information as Personal Information under this Policy. Otherwise, we use and disclose information collected by passive means in aggregate form or otherwise in a non-personally identifiable form.
+
+#### Information from Other Sources
+
+We may receive information about you, including Personal Information, from third parties, and may combine this information with other Personal Information we maintain about you. If we do so, this Policy governs any combined information that we maintain in personally identifiable format.
+
+### 3. Purpose and Legal Basis of Processing Personal Information
+
+We use Personal Information to provide the materials that you request; manage our events; enhance, improve, operate, and maintain our Websites, products and services, and other systems; prevent fraudulent use of our Websites, products and services, and other systems; prevent or take action against activities that are, or may be, in violation of our Website Terms of Use, customer agreements, or applicable law; tailor advertisements, content, and other aspects of your experience on and in connection with the products and services we offer; maintain a record of our dealings with you; for other administrative purposes; for processing employment applications; and for any other purposes that we may disclose to you at the point at which we request your Personal Information, and pursuant to your consent. Occasionally we may use your information to contact you to complete surveys that we use for marketing and quality assurance purposes.
+We may also use Personal Information you provide to contact you regarding products, services, and offers, both from ourselves and from third parties, that we believe you may find of interest. We allow you to opt-out from receiving marketing communications from us as described in the “Choice” section below. We process your Personal Information on the basis of your consent, for the performance of a contract to which you (or your company) is a party, and/or as necessary for compliance with our legal obligations.
+
+### 4. Recipients of Personal Information
+
+Except as described in this Policy, we will not disclose your Personal Information that we collect to third parties without your consent. We may disclose information to third parties if you consent to us doing so, as well as in the following circumstances:
+
+#### Service Providers
+
+We may disclose Personal Information to third-party service providers (e.g., payment processing, data storage and processing facilities, event venues, marketing companies etc) that assist us in our work. We limit the Personal Information provided to these service providers to that which is reasonably necessary for them to perform their functions, and we require them to agree to maintain the confidentiality of such Personal Information.
+Where you transmit data to us via email, your enquiry is stored and processed as an email which is hosted by Microsoft. It may also be logged on a CRM system, Salesforce.com. Our website is hosted by a third-party provider who would also receive your data. Any data you enter into our website is stored in our CRM system.
+
+#### ZENOPTICS Affiliates
+
+ZENOPTICS may share Personal Information with other companies in order to work with them, including affiliates of the ZENOPTICS corporate group. For example, ZENOPTICS may need to share Personal Information with other companies within the ZENOPTICS corporate family for customer support, marketing, technical operations and account management purposes.
+
+#### Business Transfers
+
+Information about our users, including Personal Information, may be disclosed and otherwise transferred to an acquirer, or successor or assignee as part of any merger, acquisition, debt financing, sale of company assets, or similar transaction, as well as in the event of an insolvency, bankruptcy, or receivership in which Personal Information is transferred to one or more third parties as one of our business assets.
+
+#### For Legal Reasons
+
+We also disclose Personal Information if we believe that doing so is legally required, or is in our interest to protect our property or other legal rights (including, but not limited to, enforcement of our agreements), or the rights or property of others, or otherwise to help protect the safety or security of our Website and other users of the Website.
+We take appropriate steps to safeguard your data as required by law, including those allowed under Article 46 of Regulation (EU) 2016/679. You may request additional information about such steps by contacting us as described in Section 16 (Contacting Us) below. We reserve the right to fully use and disclose any information that is not in personally identifiable form.
+
+### 5. Choice
+
+If you receive commercial e-mail from us, you may unsubscribe at any time by following the instructions contained within the e-mail. You may also opt-out from receiving commercial e-mail from us, and any other promotional communications that we may send to you from time to time (e.g., by postal mail) by sending your request to us by e-mail or by writing to us at the address given at the end of this policy.
+Please be aware that if you opt-out of receiving commercial e-mail from us, it may take up to ten business days for us to process your opt-out request, and you may receive commercial e-mail from us during that period.
+
+### 6. Personal Information Retention Period
+
+We do not store your Personal Information for more time than necessary. Retention periods may vary depending on the data categories and the processing activities. Where we are processing and using your Personal Information as permitted by law or under your consent, we will store it (i) only as long as required to fulfill the purposes set out above, (ii) where we have a legitimate interest in using the Personal Information, until you object to our use of the Personal Information, or (iii) where you gave you consent, until you withdraw it. However, where we are required by applicable law to retain the Personal Information longer or where the Personal Information is required to assert or defend against legal claims, we will retain it until the end of the relevant retention period or until the claims in question have been settled.
+
+### 7. Access
+
+Our customers have the ability to create user accounts or profiles on our Website for providing software support services, you may have the ability to access and update many categories of personal information that you provide to us by logging in to your account and accessing your account settings.
+If you request that we delete your account (via a user settings page, by e-mail, or otherwise), we will do so within a reasonable period of time, but we may need to retain some of your Personal Information in order to satisfy our legal obligations, or where we reasonably believe that we have a legitimate reason to do so. If you are an employee of a ZENOPTICS customer, you may also wish to contact your company’s system administrator for assistance in correcting or updating your information.
+
+### 8. Customer Data
+
+ZENOPTICS customers may electronically submit data or information into the ZENOPTICS application (“Customer Data”). ZENOPTICS will only have access to such Customer Data in the event the Customer also has engaged ZENOPTICS to provide related services, which may include, but not be limited to, hosting, maintenance and support, or managed services (“Services”). Where ZENOPTICS has such access, it will not review, share, distribute, or reference any such Customer Data except as provided in the applicable Master License Agreement, Services Agreement, and/or Data Processing Agreement (the “Agreement”), or as may be required by law. In accordance with the Agreement, ZENOPTICS may access Customer Data only for the purpose of providing the Services or preventing or addressing service or technical problems or as may be required by law.
+ZENOPTICS acknowledges that you have the right to access your personal information. If personal information pertaining to you as an individual has been submitted to us by a ZENOPTICS customer and you wish to exercise any rights you may have to access, correct, amend, or delete such data, please inquire with our customer directly. Because ZENOPTICS personnel have limited ability to access data our customers submit to our Services, if you wish to make your request directly to ZENOPTICS, please provide the name of the ZENOPTICS customer who submitted your data to our Services. We will refer your request to that customer, and will support them as needed in responding to your request within a reasonable timeframe.
+
+### 9. Links
+
+The Website may contain links to other web sites, products, or services that we do not own or operate. If you choose to visit or use any Third-Party Sites or products or services available on or through such Third-Party Sites, please be aware that this Policy will not apply to your activities or any information you disclose while using those Third-Party Sites or any products or services available on or through such Third-Party Sites. We are not responsible for the privacy practices of these Third-Party Sites or any products or services on or through them.
+
+### 10. Children
+
+Children’s safety is important to us, and we encourage parents and guardians to take an active interest in the online activities of their children. Our Website, products, and services are not directed to, or intended to be used by, children under the age of 13, and we do not knowingly collect Personal Information from children under the age of 13 without obtaining parental consent. If we learn that we have collected personal information from a child under the age of 13 on our Website, we will delete that information as quickly as possible. If you believe that we may have collected any such personal information, please notify us as provided in Section 16 (“Contacting Us”) below.
+
+### 11. International Visitors
+
+If you choose to use the Website from outside the U.S., then you should know that you are transferring your Personal Information outside of your region and into the U.S. for storage and processing. By providing your Personal Information to us through your use of the Website, you agree to that transfer, storage, and processing in the U.S. Also, we may transfer your data from the U.S. to other countries or regions in connection with storage and processing of data, fulfilling your requests, and operating the Website. However, we will take steps to ensure that all information collected through our website and applications is treated securely and in accordance with this Privacy Policy.
+
+### 12. Security
+
+We use reasonable security measures that are designed to protect personal information from accidental loss, disclosure, misuse, and destruction. Please be aware, however, that no data security measures can be guaranteed to be completely effective. Consequently, we cannot ensure or warrant the security of any information that you provide to us. You transmit information to us at your own risk.
+
+### 13. Your Rights as a Data Subject
+
+By law, you can ask us what information we hold about you, and you can ask us to correct it if it is inaccurate. If we have asked for your consent to process your personal data, you may withdraw that consent at any time.
+If we are processing your personal data for reasons of consent or to fulfil a contract, you can ask us to give you a copy of the information in a machine-readable format so that you can transfer it to another provider.
+If we are processing your personal data for reasons of consent or legitimate interest, you can request that your data be erased.
+You have the right to ask us to stop using your information for a period of time if you believe we are not doing so lawfully.
+Finally, in some circumstances you can ask us not to reach decisions affecting you using automated processing or profiling. To submit a request regarding your personal data by email, post or telephone, please use the contact information provided below in the Section labelled “Contacting Us”.
+
+### 14. Your Right to Complain
+
+If you have a complaint about our use of your information, we would prefer you to contact us directly in the first instance so that we can address your complaint. Please find our contact information in Section 16 (“Contacting Us”) below.
+While we prefer you contact us directly to enable us to promptly address your concerns. You have the legal right to contact the local supervisory authority in your country to lodge a complaint.
+
+### 15. Updates to this Policy
+
+We may occasionally update this Policy. When we do, we will also revise the “last updated” date at the beginning of the Policy. Your continued use of our Website after such changes will be subject to the then-current policy. As may be required by applicable law, if we change this Policy in a manner that is materially less restrictive of our use or disclosure of your Personal Information, we will use reasonable efforts to notify you of the change and to obtain your consent prior to applying the change to any Personal Information that we collected from you prior to the date the change becomes effective. We encourage you to periodically review this Policy to stay informed about how we collect, use, and disclose personal information.
+
+### 16. Contacting Us
+
+If you have any questions or comments about this Policy, please contact us in writing, using the following contact information:
+ZENOPTICS, Inc.
+Attn: Privacy
+1762 Technology Drive, Suite 108
+San Jose, CA 95110
+We are not required to have a data protection officer, so any enquiries about our use of your personal data should be addressed to the contact details above.

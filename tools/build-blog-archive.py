@@ -448,10 +448,22 @@ def headings_with_ids(b):
 
 for slug, p in posts.items():
     url = f"{SITE}/blog/{slug}/"; body, toc = headings_with_ids(p["body"])
+    body = body.replace('href="/request-assessment/"', 'href="../../bi-estate-assessment/"')  # old WordPress URL, no such page
+    body = re.sub(r'<a [^>]*>(\s*)</a>', r'\1', body)  # empty links left by split Word hyperlinks
     title = TITLE_TAG.get(slug) or f"{p['title']} | ZenOptics"; cover_abs = f"{SITE}/assets/images/blog/{slug}/{cv(slug)}.webp"; w, h = p["cover"]
-    ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "datePublished": p["date"],
-           "description": p["description"], "image": cover_abs, "mainEntityOfPage": url,
-           "author": {"@type": "Organization", "name": "ZenOptics"}, "publisher": {"@type": "Organization", "name": "ZenOptics"}}]
+    org = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "ZenOptics", "url": f"{SITE}/",
+           "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/images/logo.svg"}}
+    cover_alt = COVER_ALT.get(slug) or p["title"]
+    ld = [{"@context": "https://schema.org", "@type": "BlogPosting", "@id": url + "#article", "headline": p["title"],
+           "datePublished": p["date"], "dateModified": p["date"], "description": p["description"], "inLanguage": "en",
+           "image": {"@type": "ImageObject", "url": cover_abs, "width": w, "height": h, "caption": cover_alt},
+           "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url,
+           "isPartOf": {"@type": "Blog", "@id": f"{SITE}/blog/#blog", "name": "ZenOptics Blog", "url": f"{SITE}/blog/"},
+           "author": org, "publisher": org},
+          {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+              {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+              {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
+              {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}]
     faq = [(q, " ".join(re.sub(r"<[^>]+>", "", html.unescape(a)) for a in ans)) for q, ans in p["faq"]]
     faq = [(q, a) for q, a in faq if a]
     if faq:
@@ -490,7 +502,19 @@ for slug, p in posts.items():
   <meta property="og:description" content="{esc(p['description'])}">
   <meta property="og:url" content="{url}">
   <meta property="og:image" content="{cover_abs}">
+  <meta property="og:image:width" content="{w}">
+  <meta property="og:image:height" content="{h}">
+  <meta property="og:image:alt" content="{esc(cover_alt)}">
+  <meta property="og:locale" content="en_US">
   <meta property="article:published_time" content="{p['date']}">
+  <meta property="article:author" content="ZenOptics">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ZENOPTICS">
+  <meta name="twitter:title" content="{esc(title)}">
+  <meta name="twitter:description" content="{esc(p['description'])}">
+  <meta name="twitter:image" content="{cover_abs}">
+  <meta name="twitter:image:alt" content="{esc(cover_alt)}">
+  <meta name="theme-color" content="#1e305f">
   <link rel="icon" href="../../assets/images/favicon.ico" sizes="any">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -517,7 +541,7 @@ for slug, p in posts.items():
 
     <!-- ============ COVER IMAGE ============ -->
     <div class="container-x pt-10">
-      <img src="../../assets/images/blog/{slug}/{cv(slug)}.webp" alt="{esc(COVER_ALT.get(slug, ''))}" width="{w}" height="{h}" fetchpriority="high" decoding="async" class="mx-auto h-auto w-full max-w-4xl rounded-2xl">
+      <img src="../../assets/images/blog/{slug}/{cv(slug)}.webp" alt="{esc(cover_alt)}" width="{w}" height="{h}" fetchpriority="high" decoding="async" class="mx-auto h-auto w-full max-w-4xl rounded-2xl">
     </div>
 
     <!-- ============ ARTICLE ============ -->
@@ -541,6 +565,50 @@ for slug, p in posts.items():
   </main>{FOOTER}"""
     os.makedirs(f"blog/{slug}", exist_ok=True)
     open(f"blog/{slug}/index.html", "w", encoding="utf-8").write(page)
+
+# Posts that are not rebuilt from the archive (older hand-made posts): bring their SEO head up to the same
+# standard as the built ones (social tags, theme colour, full BlogPosting + BreadcrumbList, hero alt text).
+def upgrade_seo(slug, p):
+    f = f"blog/{slug}/index.html"; s = open(f, encoding="utf-8").read()
+    url = f"{SITE}/blog/{slug}/"
+    m = re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S); old = json.loads(m.group(1))
+    hero = re.search(r'<img src="\.\./\.\./assets/images/blog/' + re.escape(slug) + r'/([^"]+)" alt="([^"]*)" width="(\d+)" height="(\d+)" fetchpriority', s)
+    img_abs = old.get("image") if isinstance(old.get("image"), str) else (old.get("image") or {}).get("url")
+    alt = (hero.group(2) if hero and hero.group(2) else "") or COVER_ALT.get(slug) or p["title"]
+    org = {"@type": "Organization", "@id": f"{SITE}/#org", "name": "ZenOptics", "url": f"{SITE}/",
+           "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/images/logo.svg"}}
+    img = {"@type": "ImageObject", "url": img_abs, "caption": alt}
+    if hero: img.update(width=int(hero.group(3)), height=int(hero.group(4)))
+    new_ld = {"@context": "https://schema.org", "@type": "BlogPosting", "@id": url + "#article", "headline": p["title"],
+              "datePublished": p["date"], "dateModified": old.get("dateModified", p["date"]), "description": p["description"],
+              "inLanguage": "en", "image": img, "mainEntityOfPage": {"@type": "WebPage", "@id": url}, "url": url,
+              "isPartOf": {"@type": "Blog", "@id": f"{SITE}/blog/#blog", "name": "ZenOptics Blog", "url": f"{SITE}/blog/"},
+              "author": old.get("author") if old.get("author", {}).get("@type") == "Person" else org, "publisher": org}
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{SITE}/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{SITE}/blog/"},
+        {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}
+    s = s[:m.start(1)] + json.dumps(new_ld, ensure_ascii=False) + s[m.end(1):]
+    if '"@type": "BreadcrumbList"' not in s:
+        s = s.replace("</script>", "</script>\n  " + f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script>', 1)
+    title = re.search(r"<title>(.*?)</title>", s).group(1)
+    s = re.sub(r'\n  <meta (?:property|name)="(?:og:image:(?:width|height|alt)|og:locale|article:author|twitter:[a-z:]+|theme-color)"[^>]*>', "", s)
+    tags = [f'<meta property="og:image:alt" content="{esc(alt)}">', '<meta property="og:locale" content="en_US">']
+    if hero: tags = [f'<meta property="og:image:width" content="{hero.group(3)}">', f'<meta property="og:image:height" content="{hero.group(4)}">'] + tags
+    if "article:published_time" not in s: tags.append(f'<meta property="article:published_time" content="{p["date"]}">')
+    tags += ['<meta property="article:author" content="ZenOptics">', '<meta name="twitter:card" content="summary_large_image">',
+             '<meta name="twitter:site" content="@ZENOPTICS">', f'<meta name="twitter:title" content="{title}">',
+             f'<meta name="twitter:description" content="{esc(p["description"])}">', f'<meta name="twitter:image" content="{img_abs}">',
+             f'<meta name="twitter:image:alt" content="{esc(alt)}">', '<meta name="theme-color" content="#1e305f">']
+    og = re.search(r'<meta property="og:image" content="[^"]*">', s)
+    s = s[:og.end()] + "".join("\n  " + t for t in tags) + s[og.end():]
+    if hero and not hero.group(2):
+        s = s[:hero.start(2)] + esc(alt) + s[hero.end(2):]
+    s = s.replace('href="/request-assessment/"', 'href="../../bi-estate-assessment/"')
+    open(f, "w", encoding="utf-8").write(s)
+
+for slug in everything:
+    if slug not in posts: upgrade_seo(slug, everything[slug])
 
 # "More from the blog" on every post: the three posts nearest in date
 for p in ordered:

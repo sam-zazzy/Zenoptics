@@ -62,11 +62,13 @@ Until a file is added, the page shows a grey placeholder in its place.
 
 1. Check every page on phone and tablet widths (320 to 1180 px): no sideways scroll, nothing cut off, menu and forms usable.
 2. Run `python3 tools/seo.py` from the repo root. It:
-   - sets the title, meta description, canonical, Open Graph and Twitter tags of the main pages (edit the `PAGES` list in the script to change them; titles ~50–60 characters, descriptions ~140–160);
-   - writes `sitemap.xml` (indexable pages only), `robots.txt` (search engines and AI crawlers allowed) and `llms.txt` (plain summary of the site for AI assistants);
+   - sets the title, meta description, canonical, Open Graph and Twitter tags and theme colour of the main pages (edit the `PAGES` list in the script to change them; titles ~50–60 characters, descriptions ~140–160);
+   - adds one JSON-LD block per main page (`SCHEMA` in the script): Organization + WebSite + the page + BreadcrumbList, plus SoftwareApplication (Atlas, Nexus, Maestro), Service (BI Estate Assessment, Trusted AI), Blog (blog list) and FAQPage (built from the page's `<details>` questions);
+   - writes `sitemap.xml` (indexable pages only), `robots.txt` (search engines and AI crawlers allowed), `llms.txt` (summary and key facts for AI assistants) and `llms-full.txt` (visible text of every indexable page);
    - prints an audit of every page. Indexable pages must come out clean.
 3. A new page that should be indexed: add it to `PAGES` (and to `LLMS_ORDER` if it belongs in llms.txt), then run the script.
 4. Pages with `<meta name="robots" content="noindex">` stay out of the sitemap and llms.txt. Today that is the blog, BI Estate Assessment and Trusted AI.
+5. Blog posts get their SEO head from `tools/build-blog-archive.py`: BlogPosting + BreadcrumbList (+ FAQPage), Twitter tags and hero alt text (`COVER_ALT`, else the post title). Older posts that are not rebuilt from the archive are brought to the same standard by `upgrade_seo()`.
 5. The staging copy must not be indexed: its build replaces `robots.txt` with `Disallow: /` and adds `noindex` to every page.
 
 Default share image: `assets/images/og-zenoptics.jpg` (1200×630).

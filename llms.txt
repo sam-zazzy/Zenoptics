@@ -2,7 +2,14 @@
 
 > ZenOptics is the decision intelligence platform for enterprise analytics. It brings reports, dashboards and KPIs from many BI tools into one governed catalog (Atlas), gives AI copilots and agents the business context behind that analytics (Nexus), and runs governed, auditable business workflows on top of it (Maestro).
 
-ZenOptics, Inc. is based in San Jose, California. Contact: info@zenoptics.com. Request a demo: https://zenoptics.com/schedule-a-demo/
+Key facts:
+- Company: Zenoptics Inc., 1762 Technology Drive, Suite 108, San Jose, CA 95110, USA
+- Contact: info@zenoptics.com
+- Request a demo: https://zenoptics.com/schedule-a-demo/
+- Category: decision intelligence, analytics catalog, BI portal, analytics governance, AI context layer for enterprise analytics
+- Works across BI tools such as Power BI, Tableau, Qlik, MicroStrategy, SAP BusinessObjects, Cognos and Oracle analytics
+- LinkedIn: https://www.linkedin.com/company/zenoptics/ | YouTube: https://www.youtube.com/@zenoptics | X: https://twitter.com/ZENOPTICS
+- Full text of the pages below: https://zenoptics.com/llms-full.txt
 
 ## Products
 

@@ -58,7 +58,7 @@ quotes = [
     ("slide-5", "ESG Reporting", "With new regulations on ESG reporting, we need to do a better job of aggregating and managing the various reports. I am looking for a solution that allows me to define the workflows along with the associated reports, and efficiently share this with the team and our executives.", "Zoey M.", "Manager, ESG Reporting & Analytics"),
 ]
 quote_cards = "\n".join(f"""          <li class="flex flex-col overflow-hidden rounded-2xl bg-white ring-1 ring-slate-200 shadow-[0_8px_30px_rgba(30,48,95,0.08)]">
-            <img src="../assets/images/schedule-a-demo/{img}.webp" alt="" width="600" height="400" loading="lazy" decoding="async" data-fallback="hide" class="aspect-[3/2] w-full object-cover">
+            <img src="../assets/images/schedule-a-demo/{img}.webp" alt="{html.escape(n)}, {html.escape(r)}" width="600" height="400" loading="lazy" decoding="async" data-fallback="hide" class="aspect-[3/2] w-full object-cover">
             <figure class="flex flex-1 flex-col p-6">
               <span class="text-xs font-semibold tracking-wider text-brand-blue uppercase">{html.escape(tag)}</span>
               <blockquote class="mt-3 flex-1 text-navy/85">“{html.escape(q)}”</blockquote>
