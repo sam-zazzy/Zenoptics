@@ -599,6 +599,12 @@ Blogs, white papers and webinars to guide Analytics leaders and teams who desire
 
 Blog
 
+#### When AI Recommends a Trade Promotion, Who Owns the Decision?
+
+Explore how CPG teams connect AI-generated trade promotion recommendations to trusted analytics, financial review and accountable business decisions.
+December 15, 2026
+Blog
+
 #### Post-Merger Analytics Integration: Why Business Decisions Cannot Wait for BI Consolidation
 
 Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.
