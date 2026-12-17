@@ -23,6 +23,7 @@ Key facts:
 - [Thought Leadership and Resource Library](https://zenoptics.com/resources/): Guides, webinars and white papers for analytics leaders who want more efficiency, productivity and value from their BI and analytics investments.
 - [Schedule a Demo - Unify Analytics with ZenOptics](https://zenoptics.com/schedule-a-demo/): Schedule a demo to see how ZenOptics unifies reports, dashboards, and analytics in a single portal, enhancing efficiency, governance, and data accessibility.
 - [Privacy Policy](https://zenoptics.com/privacy-policy/): How ZenOptics collects, uses, shares and protects personal information from our website, events and gated content, and the choices and rights you have.
+- [BI Migration Decision Sheet](https://zenoptics.com/briefs/bi-migration-decision-sheet/): Use five questions to decide which reports move, merge, stay, retire or wait for review before a BI migration. Get the editable Excel version free.
 
 ## Home
 

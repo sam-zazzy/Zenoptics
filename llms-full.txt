@@ -1557,3 +1557,67 @@ Attn: Privacy
 1762 Technology Drive, Suite 108
 San Jose, CA 95110
 We are not required to have a data protection officer, so any enquiries about our use of your personal data should be addressed to the contact details above.
+
+---
+
+# BI Migration Decision Sheet
+
+URL: https://zenoptics.com/briefs/bi-migration-decision-sheet/
+
+Use five questions to decide which reports move, merge, stay, retire or wait for review before a BI migration. Get the editable Excel version free.
+
+## Decide which reports move before you rebuild them.
+
+Ask five questions about each report, then decide whether it should move, merge, stay, retire or wait for review.
+
+### Get the editable sheet
+
+Track every report's decision and sign-off in Excel.
+Or book 15 minutes with Saurbh Khera, our co-founder.
+
+### Usage alone can't decide what moves.
+
+A report opened once a quarter can still be critical to finance.
+Heavily used reports can duplicate a report that another team already maintains.
+But each report's business owner should make the final call. The sheet weighs usage, business importance and owner sign-off together.
+
+### The five questions, free to read
+
+Ask these about every report before it joins the migration backlog.
+Who owns this report?
+Who uses it, including at quarter end?
+Does another report serve the same purpose?
+Should it move, merge, stay, retire or wait for review?
+Who approves the decision and checks that nothing breaks after cutover?
+
+### What each decision means
+
+Rebuild it on the new platform.
+
+### The Excel file tracks every report through to cutover.
+
+- Each report gets its own row, with the five questions as columns.
+- A drop-down holds the five decisions, so every reviewer uses the same words.
+- The owner signs off in a separate column.
+- A last column records that the report still works after cutover.
+
+### GAP Group and Illumina reviewed their report estates with ZenOptics.
+
+24%of legacy reports removed
+GAP Group had more than 1,600 reports across several systems and a platform transition to manage. With ZenOptics, it removed 24% of its legacy reports.
+just over 4,000high-quality reports identified from 10,000+
+With ZenOptics, Illumina's teams now find more than 100 key reports in one place.
+"We had more than 10,000+ reports but no way to evaluate relevance, freshness, and reliable key reports over time."
+Obay Mouradi, Director, Data Informatics, Illumina
+Analytics teams at these companies use ZenOptics.
+
+### Atlas builds the inventory across your BI tools.
+
+Filling in the sheet by hand is slow when you have hundreds of reports in several BI tools. Atlas lists the reports in each tool with their usage and ownership, and finds the unused and duplicate ones.
+It connects to Power BI, Tableau, Qlik, MicroStrategy, SAP BusinessObjects and Looker. Your team and the business owners still make every decision.
+Once the inventory exists, Nexus gives AI copilots and agents your metric definitions and business logic.
+
+### Get the editable sheet before you lock migration scope.
+
+It's free and opens in Excel.
+Get the editable sheet

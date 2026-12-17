@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BI Migration Decision Sheet | ZenOptics</title>
+<meta name="description" content="Use five questions to decide which reports move, merge, stay, retire or wait for review before a BI migration. Get the editable Excel version free.">
+<link rel="canonical" href="https://zenoptics.com/briefs/bi-migration-decision-sheet/">
+<meta name="theme-color" content="#070f1e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BI Migration Decision Sheet | ZenOptics">
+<meta property="og:description" content="Use five questions to decide which reports move, merge, stay, retire or wait for review before a BI migration. Get the editable Excel version free.">
+<meta property="og:url" content="https://zenoptics.com/briefs/bi-migration-decision-sheet/">
+<meta property="og:image" content="https://zenoptics.com/assets/images/og-zenoptics.jpg">
+<link rel="icon" href="/assets/images/favicon.ico" sizes="any">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/page.css">
+<script>
+  /* Content stays visible if scripts fail: the "js" class is removed again after 4 s unless page.js reports ready. */
+  (function (d) {
+    d.classList.remove('no-js'); d.classList.add('js');
+    setTimeout(function () { if (!window.__pageReady) d.classList.remove('js'); }, 4000);
+  })(document.documentElement);
+</script>
+</head>
+<body>
+<a class="skip" href="#sheet-form">Skip to the form</a>
+
+<!-- Fixed layers: background, header -->
+<div class="bg" aria-hidden="true">
+  <i class="bg-grain"></i>
+</div>
+
+<header class="top">
+  <div class="top-bar glass">
+    <img class="top-logo" src="assets/zenoptics-logo-white.svg" width="150" height="30" alt="ZenOptics">
+    <div class="top-actions">
+      <a class="btn btn--ghost" href="#sheet-form" data-open-form>Get the editable sheet</a>
+    </div>
+  </div>
+</header>
+
+<div id="smooth-wrapper">
+<div id="smooth-content">
+<main>
+
+<!-- 1. Hero (Attention) -->
+<section class="hero" id="top">
+  <div class="hero-decor" aria-hidden="true">
+    <div class="float" data-speed="0.82" style="--x:1%;--y:86%"><div class="rt rt--bars"><i></i><i></i><i></i><i></i></div></div>
+    <div class="float" data-speed="0.75" style="--x:93%;--y:78%"><div class="rt rt--line rt--sm"><i></i></div></div>
+    <div class="float" data-speed="1.1" style="--x:30%;--y:88%"><div class="rt rt--rows rt--sm"><i></i><i></i><i></i></div></div>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 data-enter>Decide which reports move <span class="draw">before you rebuild them.</span></h1>
+      <p class="lede" data-enter>Ask five questions about each report, then decide whether it should move, merge, stay, retire or wait for review.</p>
+    </div>
+
+    <div class="form-card glass" id="form-card" data-enter>
+      <canvas class="fx" id="form-fx" aria-hidden="true"></canvas>
+      <div class="state state--form" id="state-form">
+        <h2 class="form-title">Get the editable sheet</h2>
+        <p class="form-line">Track every report's decision and sign-off in Excel.</p>
+        <form id="sheet-form" novalidate>
+          <div class="field">
+            <input id="firstname" name="firstname" type="text" autocomplete="given-name" required placeholder=" " aria-describedby="firstname-err">
+            <label for="firstname">First name</label>
+            <p class="err" id="firstname-err" hidden>Enter your first name.</p>
+          </div>
+          <div class="field">
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder=" " aria-describedby="email-err">
+            <label for="email">Work email</label>
+            <p class="err" id="email-err" hidden>Enter your work email address.</p>
+          </div>
+          <button class="btn btn--primary btn--full" type="submit"><span class="btn-label">Send me the editable sheet</span><i class="btn-spin" aria-hidden="true"></i></button>
+          <p class="err err--form" id="form-err" role="alert" hidden>That didn't send. Please try again.</p>
+          <p class="fine">Free. <a href="https://zenoptics.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a></p>
+        </form>
+        <p class="alt"><a href="https://calendly.com/skhera/15min" target="_blank" rel="noopener">Or book 15 minutes with Saurbh Khera, our co-founder.</a></p>
+        <p class="preview-note" id="preview-note" hidden>Preview mode. This form is not connected to HubSpot yet.</p>
+      </div>
+
+      <!-- 8. Thank-you state (Action): shown in place of the form after it is sent -->
+      <div class="state state--thanks" id="state-thanks" hidden aria-live="polite">
+        <h2 class="form-title" id="thanks-title" tabindex="-1">Your decision sheet is ready.</h2>
+        <a class="btn btn--primary btn--full" href="assets/BI-Migration-Decision-Sheet.xlsx" download><span class="btn-label">Download the Excel file</span></a>
+        <p class="form-line">We've also sent a copy to your inbox.</p>
+        <div class="thanks-next">
+          <h3>Skip building the inventory by hand.</h3>
+          <p>Saurbh Khera, our co-founder, can walk you through how we build the inventory across BI tools in 15 minutes.</p>
+          <a class="btn btn--ghost btn--full" href="https://calendly.com/skhera/15min" target="_blank" rel="noopener">Book 15 minutes with Saurbh</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Why usage can't decide (Interest) -->
+<section class="usage" id="usage">
+  <div class="wrap">
+    <h2>Usage alone can't decide what moves.</h2>
+    <div class="usage-grid">
+      <article class="card glass">
+        <div class="viz viz--quarter" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="peak"></i>
+        </div>
+        <p class="card-text">A report opened once a quarter can still be critical to finance.</p>
+      </article>
+      <article class="card glass">
+        <div class="viz viz--twin" aria-hidden="true">
+          <div class="rt rt--bars twin twin--a"><i></i><i></i><i></i><i></i></div>
+          <div class="rt rt--bars twin twin--b"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <p class="card-text">Heavily used reports can duplicate a report that another team already maintains.</p>
+      </article>
+    </div>
+    <p class="statement">But each report's business owner should make the final call. The sheet weighs usage, business importance and owner sign-off together.</p>
+  </div>
+</section>
+
+<!-- 3. The five questions (Desire): pinned scroll scene on desktop -->
+<section class="q" id="questions">
+  <div class="q-pin">
+    <div class="wrap q-grid">
+      <div class="q-copy">
+        <h2>The five questions, free to read</h2>
+        <p class="lede">Ask these about every report before it joins the migration backlog.</p>
+        <ol class="q-list">
+          <li class="q-item"><span class="q-num" aria-hidden="true">1</span><p>Who owns this report?</p></li>
+          <li class="q-item"><span class="q-num" aria-hidden="true">2</span><p>Who uses it, including at quarter end?</p></li>
+          <li class="q-item"><span class="q-num" aria-hidden="true">3</span><p>Does another report serve the same purpose?</p></li>
+          <li class="q-item"><span class="q-num" aria-hidden="true">4</span><p>Should it move, merge, stay, retire or wait for review?</p></li>
+          <li class="q-item"><span class="q-num" aria-hidden="true">5</span><p>Who approves the decision and checks that nothing breaks after cutover?</p></li>
+        </ol>
+      </div>
+      <div class="q-stage glass" aria-hidden="true">
+        <div class="q-lanes">
+          <span data-lane="move">Move</span><span data-lane="merge">Merge</span><span data-lane="stay">Stay</span><span data-lane="retire">Retire</span><span data-lane="wait">Wait for review</span>
+        </div>
+        <div class="q-field"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3, continued. What each decision means: interactive -->
+<section class="d" id="decisions">
+  <div class="wrap">
+    <h2 class="h3">What each decision means</h2>
+    <div class="d-box glass">
+      <div class="d-tabs" role="tablist" aria-label="The five decisions">
+        <button role="tab" type="button" id="tab-move" aria-controls="panel-move" aria-selected="true" data-decision="move">Move</button>
+        <button role="tab" type="button" id="tab-merge" aria-controls="panel-merge" aria-selected="false" tabindex="-1" data-decision="merge">Merge</button>
+        <button role="tab" type="button" id="tab-stay" aria-controls="panel-stay" aria-selected="false" tabindex="-1" data-decision="stay">Stay</button>
+        <button role="tab" type="button" id="tab-retire" aria-controls="panel-retire" aria-selected="false" tabindex="-1" data-decision="retire">Retire</button>
+        <button role="tab" type="button" id="tab-wait" aria-controls="panel-wait" aria-selected="false" tabindex="-1" data-decision="wait">Wait for review</button>
+      </div>
+      <div class="d-body">
+        <div class="d-panels">
+          <p role="tabpanel" id="panel-move" aria-labelledby="tab-move" data-name="Move">Rebuild it on the new platform.</p>
+          <p role="tabpanel" id="panel-merge" aria-labelledby="tab-merge" data-name="Merge" hidden>Combine it with an overlapping report and rebuild one.</p>
+          <p role="tabpanel" id="panel-stay" aria-labelledby="tab-stay" data-name="Stay" hidden>Keep it on the current platform for now.</p>
+          <p role="tabpanel" id="panel-retire" aria-labelledby="tab-retire" data-name="Retire" hidden>Stop maintaining it and don't rebuild it.</p>
+          <p role="tabpanel" id="panel-wait" aria-labelledby="tab-wait" data-name="Wait for review" hidden>Hold the decision until the owner confirms what the report is for.</p>
+        </div>
+        <div class="d-stage" aria-hidden="true">
+          <div class="d-zone d-zone--cur"><span>Current platform</span></div>
+          <div class="d-zone d-zone--new"><span>New platform</span></div>
+          <div class="d-hold"></div>
+          <div class="d-slot">
+            <div class="rt rt--bars d-tile d-tile--b"><i></i><i></i><i></i><i></i></div>
+            <div class="rt rt--bars d-tile d-tile--a"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. The editable file (Desire) -->
+<section class="file" id="file">
+  <div class="wrap file-grid">
+    <div class="file-copy">
+      <h2>The Excel file tracks every report through to cutover.</h2>
+      <ul class="points">
+        <li data-point="1" tabindex="0">Each report gets its own row, with the five questions as columns.</li>
+        <li data-point="2" tabindex="0">A drop-down holds the five decisions, so every reviewer uses the same words.</li>
+        <li data-point="3" tabindex="0">The owner signs off in a separate column.</li>
+        <li data-point="4" tabindex="0">A last column records that the report still works after cutover.</li>
+      </ul>
+    </div>
+    <div class="sheet glass" role="img" aria-label="Preview of the BI Migration Decision Sheet, with one row per report and a column for each question.">
+      <div class="sheet-bar" aria-hidden="true"><span>BI Migration Decision Sheet</span><i></i></div>
+      <div class="sheet-view" aria-hidden="true">
+        <div class="sheet-track" data-hl="1">
+          <div class="sheet-row sheet-row--head">
+            <span class="c c-name">Report name</span>
+            <span class="c c-tool">BI tool</span>
+            <span class="c c-q"><small>Question 1</small>Who owns this report?</span>
+            <span class="c c-q"><small>Question 2</small>Who uses it, including at quarter end?</span>
+            <span class="c c-use"><small>Usage</small>How often, over what period</span>
+            <span class="c c-imp">Business importance</span>
+            <span class="c c-q"><small>Question 3</small>Does another report serve the same purpose?</span>
+            <span class="c c-q c-dec"><small>Question 4</small>Should it move, merge, stay, retire or wait for review?</span>
+            <span class="c c-q"><small>Question 5</small>Who approves the decision and checks that nothing breaks after cutover?</span>
+            <span class="c c-notes">Notes</span>
+            <span class="c c-sign">Owner sign-off</span>
+            <span class="c c-cut">Works after cutover</span>
+          </div>
+          <div class="sheet-row sheet-row--ex">
+            <span class="c c-name">Example: Quarterly revenue by region</span>
+            <span class="c c-tool">Power BI</span>
+            <span class="c c-q">Finance director</span>
+            <span class="c c-q">Finance team, mainly at quarter-end close</span>
+            <span class="c c-use">Opened 12 times in the last 90 days</span>
+            <span class="c c-imp">High</span>
+            <span class="c c-q">No overlap found</span>
+            <span class="c c-q c-dec"><b class="dd">Move</b>
+              <span class="dd-list"><i>Move</i><i>Merge</i><i>Stay</i><i>Retire</i><i>Wait for review</i></span>
+            </span>
+            <span class="c c-q">Head of BI approves. Finance analyst checks after cutover.</span>
+            <span class="c c-notes">Needed for the board pack</span>
+            <span class="c c-sign"><b class="tag">Signed off</b></span>
+            <span class="c c-cut"><b class="tag tag--wait">Not checked yet</b></span>
+          </div>
+          <div class="sheet-row"><span class="c c-name"></span><span class="c c-tool"></span><span class="c c-q"></span><span class="c c-q"></span><span class="c c-use"></span><span class="c c-imp"></span><span class="c c-q"></span><span class="c c-q c-dec"></span><span class="c c-q"></span><span class="c c-notes"></span><span class="c c-sign"></span><span class="c c-cut"></span></div>
+          <div class="sheet-row"><span class="c c-name"></span><span class="c c-tool"></span><span class="c c-q"></span><span class="c c-q"></span><span class="c c-use"></span><span class="c c-imp"></span><span class="c c-q"></span><span class="c c-q c-dec"></span><span class="c c-q"></span><span class="c c-notes"></span><span class="c c-sign"></span><span class="c c-cut"></span></div>
+          <div class="sheet-row"><span class="c c-name"></span><span class="c c-tool"></span><span class="c c-q"></span><span class="c c-q"></span><span class="c c-use"></span><span class="c c-imp"></span><span class="c c-q"></span><span class="c c-q c-dec"></span><span class="c c-q"></span><span class="c c-notes"></span><span class="c c-sign"></span><span class="c c-cut"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Proof (Desire) -->
+<section class="proof" id="proof">
+  <div class="wrap">
+    <h2>GAP Group and Illumina reviewed their report estates with ZenOptics.</h2>
+    <div class="proof-grid">
+      <article class="card card--stat glass">
+        <p class="stat"><span class="stat-num">24%</span><span class="stat-label">of legacy reports removed</span></p>
+        <p class="card-text">GAP Group had more than 1,600 reports across several systems and a platform transition to manage. With ZenOptics, it removed 24% of its legacy reports.</p>
+      </article>
+      <article class="card card--stat glass">
+        <p class="stat"><span class="stat-num stat-num--sm">just over 4,000</span><span class="stat-label">high-quality reports identified from 10,000+</span></p>
+        <p class="card-text">With ZenOptics, Illumina's teams now find more than 100 key reports in one place.</p>
+        <figure class="quote">
+          <blockquote>"We had more than 10,000+ reports but no way to evaluate relevance, freshness, and reliable key reports over time."</blockquote>
+          <figcaption>Obay Mouradi, Director, Data Informatics, Illumina</figcaption>
+        </figure>
+      </article>
+    </div>
+    <div class="logos">
+      <p class="logos-line">Analytics teams at these companies use ZenOptics.</p>
+      <div class="logos-view">
+        <ul class="logos-track">
+          <li><img src="assets/logos/nestle.webp" width="125" height="34" alt="Nestlé" loading="lazy"></li>
+          <li><img src="assets/logos/sysco.webp" width="88" height="34" alt="Sysco" loading="lazy"></li>
+          <li><img src="assets/logos/bimbo-bakeries-usa.png" width="66" height="52" alt="Bimbo Bakeries USA" loading="lazy"></li>
+          <li><img src="assets/logos/brown-forman.svg" width="111" height="52" alt="Brown-Forman" loading="lazy"></li>
+          <li><img src="assets/logos/kering-eyewear.svg" width="79" height="34" alt="Kering Eyewear" loading="lazy"></li>
+          <li><img src="assets/logos/intuit.svg" width="119" height="24" alt="Intuit" loading="lazy"></li>
+          <li><img src="assets/logos/lyondellbasell.webp" width="131" height="34" alt="LyondellBasell" loading="lazy"></li>
+          <li><img src="assets/logos/gap-group.webp" width="63" height="34" alt="GAP Group" loading="lazy"></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Where ZenOptics fits (Desire) -->
+<section class="atlas" id="atlas">
+  <div class="wrap atlas-grid">
+    <div class="atlas-viz" aria-hidden="true">
+      <svg viewBox="0 0 500 444" class="atlas-svg">
+        <g class="wires" fill="none">
+          <path d="M204 28 C 283 28, 283 208, 362 208"/>
+          <path d="M204 100 C 283 100, 283 208, 362 208"/>
+          <path d="M204 172 C 283 172, 283 208, 362 208"/>
+          <path d="M204 244 C 283 244, 283 208, 362 208"/>
+          <path d="M204 316 C 283 316, 283 208, 362 208"/>
+          <path d="M204 388 C 283 388, 283 208, 362 208"/>
+        </g>
+        <g class="pulses" fill="none">
+          <path pathLength="100" d="M204 28 C 283 28, 283 208, 362 208"/>
+          <path pathLength="100" d="M204 100 C 283 100, 283 208, 362 208"/>
+          <path pathLength="100" d="M204 172 C 283 172, 283 208, 362 208"/>
+          <path pathLength="100" d="M204 244 C 283 244, 283 208, 362 208"/>
+          <path pathLength="100" d="M204 316 C 283 316, 283 208, 362 208"/>
+          <path pathLength="100" d="M204 388 C 283 388, 283 208, 362 208"/>
+        </g>
+        <g class="tools">
+          <g transform="translate(0 6)" role="img" aria-label="Power BI"><rect width="204" height="44" rx="14"/><image href="assets/tools/power-bi.webp" x="57.4" y="10" width="18" height="24"/><text x="83.4" y="27" class="t-start">Power BI</text></g>
+          <g transform="translate(0 78)" role="img" aria-label="Tableau"><rect width="204" height="44" rx="14"/><image href="assets/tools/tableau.webp" x="50.2" y="11" width="103.5" height="22"/></g>
+          <g transform="translate(0 150)" role="img" aria-label="Qlik"><rect width="204" height="44" rx="14"/><image href="assets/tools/qlik.webp" x="75" y="10" width="54" height="24"/></g>
+          <g transform="translate(0 222)" role="img" aria-label="MicroStrategy"><rect width="204" height="44" rx="14"/><text x="102" y="27">MicroStrategy</text></g>
+          <g transform="translate(0 294)" role="img" aria-label="SAP BusinessObjects"><rect width="204" height="44" rx="14"/><image href="assets/tools/sap.webp" x="17.9" y="12" width="40.4" height="20"/><text x="65.3" y="27" class="t-start">BusinessObjects</text></g>
+          <g transform="translate(0 366)" role="img" aria-label="Looker"><rect width="204" height="44" rx="14"/><image href="assets/tools/looker.webp" x="60.6" y="11" width="82.7" height="22"/></g>
+        </g>
+        <g transform="translate(430 208)">
+          <g class="hub-ring">
+            <circle r="62" pathLength="100" transform="rotate(-90)" class="arc arc--blue"/>
+            <circle r="62" pathLength="100" transform="rotate(-18)" class="arc arc--teal"/>
+            <circle r="62" pathLength="100" transform="rotate(54)" class="arc arc--green"/>
+            <circle r="62" pathLength="100" transform="rotate(126)" class="arc arc--orange"/>
+            <circle r="62" pathLength="100" transform="rotate(198)" class="arc arc--pink"/>
+          </g>
+          <circle r="46" class="hub-core"/>
+          <text y="8" class="hub-label">Atlas</text>
+        </g>
+      </svg>
+    </div>
+    <div class="atlas-copy">
+      <h2>Atlas builds the inventory across your BI tools.</h2>
+      <p>Filling in the sheet by hand is slow when you have hundreds of reports in several BI tools. Atlas lists the reports in each tool with their usage and ownership, and finds the unused and duplicate ones.</p>
+      <p>It connects to Power BI, Tableau, Qlik, MicroStrategy, SAP BusinessObjects and Looker. Your team and the business owners still make every decision.</p>
+      <p>Once the inventory exists, Nexus gives AI copilots and agents your metric definitions and business logic.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Closing call to action (Action) -->
+<section class="close" id="close">
+  <div class="close-ring" aria-hidden="true" data-speed="0.8"><i></i></div>
+  <div class="wrap close-inner">
+    <h2>Get the editable sheet before you lock migration scope.</h2>
+    <p class="lede">It's free and opens in Excel.</p>
+    <a class="btn btn--primary btn--xl" href="#sheet-form" data-open-form><span class="btn-label">Get the editable sheet</span></a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <img src="assets/zenoptics-logo-white.svg" width="120" height="24" alt="ZenOptics">
+    <p>&copy; 2026 ZenOptics</p>
+    <a href="https://zenoptics.com/privacy-policy/" target="_blank" rel="noopener">Privacy Policy</a>
+  </div>
+</footer>
+
+</div>
+</div>
+
+<!-- Popup form. The header and closing buttons open it; page.js moves the hero form's contents in and back out. -->
+<dialog class="modal" id="form-modal" aria-label="Get the editable sheet">
+  <div class="form-card glass" id="modal-panel">
+    <button class="modal-close" id="modal-close" type="button" aria-label="Close">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</dialog>
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/vendor/ScrollSmoother.min.js" defer></script>
+<script src="js/page.js" defer></script>
+<!-- HubSpot tracking, same loader as zenoptics.com -->
+<script type="text/javascript" id="hs-script-loader" async defer src="//js-na2.hs-scripts.com/2836830.js"></script>
+</body>
+</html>

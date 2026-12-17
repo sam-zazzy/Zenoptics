@@ -186,7 +186,7 @@ def set_head(f, cfg):
 
 
 def all_pages():
-    files = sorted(glob.glob("*.html") + glob.glob("*/index.html") + glob.glob("blog/*/index.html"))
+    files = sorted(glob.glob("*.html") + glob.glob("*/index.html") + glob.glob("blog/*/index.html") + glob.glob("briefs/*/index.html"))
     return [f for f in files if not f.startswith(("node_modules/", "tools/"))]
 
 
