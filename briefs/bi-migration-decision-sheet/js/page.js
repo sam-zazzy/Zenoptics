@@ -4,10 +4,10 @@
   'use strict';
 
   var CONFIG = {
-    // portalId is the HubSpot account zenoptics.com already loads. The HubSpot tracking script on this page
-    // (Collected forms) sends every submission to HubSpot as the non-HubSpot form "#bi-migration-decision-sheet"
-    // (named after the form's id). Optional: paste a HubSpot form's ID into formId to also send it through the Forms API.
-    hubspot: { host: 'https://api-na2.hsforms.com', portalId: '2836830', formId: '' }
+    // Submissions go to the HubSpot form "BI Migration Decision Sheet" (portal 2836830) through the Forms API.
+    // The form tag carries data-hs-do-not-collect so HubSpot's Collected forms does not count it a second time.
+    // HubSpot's own thank-you message and redirect settings do not apply; this page shows its own thank-you state.
+    hubspot: { host: 'https://api-na2.hsforms.com', portalId: '2836830', formId: 'a0b33d10-eedf-4614-9578-bfc6e49ff878' }
   };
 
   var doc = document, root = doc.documentElement;
