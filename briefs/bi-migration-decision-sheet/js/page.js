@@ -4,8 +4,9 @@
   'use strict';
 
   var CONFIG = {
-    // portalId is the HubSpot account zenoptics.com already loads. Paste the form's ID into formId before go-live.
-    // While formId is empty the page runs in preview mode: nothing is sent and the form shows a preview note.
+    // portalId is the HubSpot account zenoptics.com already loads. The HubSpot tracking script on this page
+    // (Collected forms) sends every submission to HubSpot as the non-HubSpot form "#bi-migration-decision-sheet"
+    // (named after the form's id). Optional: paste a HubSpot form's ID into formId to also send it through the Forms API.
     hubspot: { host: 'https://api-na2.hsforms.com', portalId: '2836830', formId: '' }
   };
 
@@ -21,9 +22,9 @@
   if (!motion) root.classList.remove('js');
 
   /* ---------- Form ---------- */
-  var form = $('#sheet-form'), card = $('#form-card');
+  var form = $('#bi-migration-decision-sheet'), card = $('#form-card');
   var live = !!CONFIG.hubspot.formId;
-  if (!live) $('#preview-note').hidden = false;
+  // Submissions reach HubSpot through Collected forms, so the preview note stays hidden.
 
   function isValid(input) {
     var v = input.value.trim();
