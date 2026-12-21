@@ -33,15 +33,18 @@ COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126
           "ai-assistant-source-suitability-review": f"{ARCHIVE}/Blog Images/are-ai-assistant-reports-fit-for-use.jpg",
           "ai-context-platforms-enterprise-analytics": f"{ARCHIVE}/Blog Images/ai-context-platform-for-analytics.png",
           "post-merger-analytics-integration": f"{ARCHIVE}/Blog Images/post-merger-analytics-integration.png",
-          "ai-trade-promotion-decisions-cpg": f"{ARCHIVE}/Blog Images/ai-in-trade-promotion-management.png"}
+          "ai-trade-promotion-decisions-cpg": f"{ARCHIVE}/Blog Images/ai-in-trade-promotion-management.png",
+          "decision-intelligence-business-case-2027": f"{ARCHIVE}/Blog Images/decision-intelligence-business-case-roi.png"}
 # Descriptive cover file name (default "cover" -> cover.webp and cover-800.webp). These covers keep the size of the
 # supplied image (already reduced to 50%) instead of the 1600px cap, and the hero cover gets the alt text below.
 COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents",
               "ai-assistant-source-suitability-review": "are-ai-assistant-reports-fit-for-use",
               "ai-context-platforms-enterprise-analytics": "ai-context-platform-for-analytics",
               "post-merger-analytics-integration": "post-merger-analytics-integration",
-              "ai-trade-promotion-decisions-cpg": "ai-in-trade-promotion-management"}
-COVER_ALT = {"ai-trade-promotion-decisions-cpg": "AI in trade promotion management: an AI trade promotion recommendation governed in ZenOptics Maestro with trusted business evidence, defined ownership, review and approval, and a decision record",
+              "ai-trade-promotion-decisions-cpg": "ai-in-trade-promotion-management",
+              "decision-intelligence-business-case-2027": "decision-intelligence-business-case-roi"}
+COVER_ALT = {"decision-intelligence-business-case-2027": "Decision intelligence ROI: start with one decision, establish the baseline and measure the impact with ZenOptics Atlas, Nexus and Maestro for reduced decision time, lower cost per decision and improved decision quality and accountability",
+             "ai-trade-promotion-decisions-cpg": "AI in trade promotion management: an AI trade promotion recommendation governed in ZenOptics Maestro with trusted business evidence, defined ownership, review and approval, and a decision record",
              "post-merger-analytics-integration": "Two enterprise BI environments connected through a governed post-merger analytics layer.",
              "ai-context-platforms-enterprise-analytics": "AI context platform for analytics: ZenOptics Atlas, Nexus and Maestro turn an existing BI estate into semantics, operational state and provenance for trusted AI-driven decisions",
              "ai-assistant-source-suitability-review": "Are your AI assistant's reports still fit for use: an approved cost report whose calculation changed, checked in ZenOptics Atlas for source scope, definition changes, source ownership and business purpose",
@@ -94,15 +97,18 @@ PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-so
            "ai-assistant-source-suitability-review": "2026-12-04",
            "ai-context-platforms-enterprise-analytics": "2026-12-07",
            "post-merger-analytics-integration": "2026-12-11",
-           "ai-trade-promotion-decisions-cpg": "2026-12-15"}
+           "ai-trade-promotion-decisions-cpg": "2026-12-15",
+           "decision-intelligence-business-case-2027": "2026-12-21"}
 # Meta description supplied with the post when the document has none
-META = {"ai-trade-promotion-decisions-cpg": "Explore how CPG teams connect AI-generated trade promotion recommendations to trusted analytics, financial review and accountable business decisions.",
+META = {"decision-intelligence-business-case-2027": "Build a decision intelligence business case for 2027 with measurable decision outcomes, realistic ROI calculations and a 90-day pilot.",
+        "ai-trade-promotion-decisions-cpg": "Explore how CPG teams connect AI-generated trade promotion recommendations to trusted analytics, financial review and accountable business decisions.",
         "post-merger-analytics-integration": "Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.",
         "ai-context-platforms-enterprise-analytics": "Turn your existing BI estate into governed AI context. Explore Gartner’s 2027 technology trend and a roadmap for trusted AI-driven decisions.",
         "ai-assistant-source-suitability-review": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.",
         "analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
 # Meta title supplied with the post (default: "<post title> | ZenOptics")
-TITLE_TAG = {"ai-trade-promotion-decisions-cpg": "AI in Trade Promotion: Who Owns the Decision?",
+TITLE_TAG = {"decision-intelligence-business-case-2027": "Decision Intelligence Business Case for 2027 | ZenOptics",
+             "ai-trade-promotion-decisions-cpg": "AI in Trade Promotion: Who Owns the Decision?",
              "post-merger-analytics-integration": "Post-Merger Analytics Integration Without BI Consolidation",
              "ai-context-platforms-enterprise-analytics": "AI Context Platforms for Analytics: A 2027 CIO Guide",
              "analytics-source-approval-ownership": "Who Approves AI Analytics Sources? | ZenOptics"}
@@ -169,7 +175,8 @@ REPO_DIRS = {d for d in os.listdir(".") if os.path.isfile(os.path.join(d, "index
 # ---------------- docx helpers ----------------
 LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details", "social media post copy and hashtags", "cms publishing details", "agency publishing brief",
           "source and internal link references", "linkedin post copy", "seo and aeo publishing metadata",
-          "publishing details", "suggested creative copy"}
+          "publishing details", "suggested creative copy",
+          "publication details agency only do not publish in article body", "linkedin post publish after the blog is live"}
 META_LINE = re.compile(r"^(role|primary[ _]keywords?|audience|seo[ _]title|meta[ _]description|proposed[ _]slug|distinct[ _]angle|website[ _]copy|"
                        r"related[ _]searches|secondary[ _]keywords?|url[ _]slug|slug|url|title|subtitle|hub|internal[ _]links?|status|cluster)\s*[:|]", re.I)
 CTA_START = re.compile(r"^(schedule|request|talk to|ready to|book|see how|explore|discover|bring|see the|see what)", re.I)
@@ -450,7 +457,7 @@ def headings_with_ids(b):
         while i in seen: i = f"{base}-{n}"; n += 1
         seen.add(i); return f'<h{lvl} id="{i}">{inner}</h{lvl}>'
     b = re.sub(r"<h([23])>([\s\S]*?)</h\1>", hid, b)
-    toc = [(m.group(1), html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip()) for m in re.finditer(r'<h2 id="([^"]+)">([\s\S]*?)</h2>', b)]
+    toc = [(m.group(1), re.sub(r"^\d+[.)]\s+", "", html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).strip())) for m in re.finditer(r'<h2 id="([^"]+)">([\s\S]*?)</h2>', b)]
     return b, toc
 
 for slug, p in posts.items():
