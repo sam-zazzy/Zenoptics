@@ -34,7 +34,8 @@ COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126
           "ai-context-platforms-enterprise-analytics": f"{ARCHIVE}/Blog Images/ai-context-platform-for-analytics.png",
           "post-merger-analytics-integration": f"{ARCHIVE}/Blog Images/post-merger-analytics-integration.png",
           "ai-trade-promotion-decisions-cpg": f"{ARCHIVE}/Blog Images/ai-in-trade-promotion-management.png",
-          "decision-intelligence-business-case-2027": f"{ARCHIVE}/Blog Images/decision-intelligence-business-case-roi.png"}
+          "decision-intelligence-business-case-2027": f"{ARCHIVE}/Blog Images/decision-intelligence-business-case-roi.png",
+          "decision-intelligence-ai-decision-validity-window": f"{ARCHIVE}/Blog Images/decision-validity-window.png"}
 # Descriptive cover file name (default "cover" -> cover.webp and cover-800.webp). These covers keep the size of the
 # supplied image (already reduced to 50%) instead of the 1600px cap, and the hero cover gets the alt text below.
 COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents",
@@ -42,8 +43,10 @@ COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sou
               "ai-context-platforms-enterprise-analytics": "ai-context-platform-for-analytics",
               "post-merger-analytics-integration": "post-merger-analytics-integration",
               "ai-trade-promotion-decisions-cpg": "ai-in-trade-promotion-management",
-              "decision-intelligence-business-case-2027": "decision-intelligence-business-case-roi"}
-COVER_ALT = {"decision-intelligence-business-case-2027": "Decision intelligence ROI: start with one decision, establish the baseline and measure the impact with ZenOptics Atlas, Nexus and Maestro for reduced decision time, lower cost per decision and improved decision quality and accountability",
+              "decision-intelligence-business-case-2027": "decision-intelligence-business-case-roi",
+              "decision-intelligence-ai-decision-validity-window": "decision-validity-window"}
+COVER_ALT = {"decision-intelligence-ai-decision-validity-window": "Decision intelligence: can a business decision expire? Introducing the decision validity window, shown as an operations manager in a distribution warehouse looking up at a wall clock",
+             "decision-intelligence-business-case-2027": "Decision intelligence ROI: start with one decision, establish the baseline and measure the impact with ZenOptics Atlas, Nexus and Maestro for reduced decision time, lower cost per decision and improved decision quality and accountability",
              "ai-trade-promotion-decisions-cpg": "AI in trade promotion management: an AI trade promotion recommendation governed in ZenOptics Maestro with trusted business evidence, defined ownership, review and approval, and a decision record",
              "post-merger-analytics-integration": "Two enterprise BI environments connected through a governed post-merger analytics layer.",
              "ai-context-platforms-enterprise-analytics": "AI context platform for analytics: ZenOptics Atlas, Nexus and Maestro turn an existing BI estate into semantics, operational state and provenance for trusted AI-driven decisions",
@@ -98,16 +101,19 @@ PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-so
            "ai-context-platforms-enterprise-analytics": "2026-12-07",
            "post-merger-analytics-integration": "2026-12-11",
            "ai-trade-promotion-decisions-cpg": "2026-12-15",
-           "decision-intelligence-business-case-2027": "2026-12-21"}
+           "decision-intelligence-business-case-2027": "2026-12-21",
+           "decision-intelligence-ai-decision-validity-window": "2026-12-24"}
 # Meta description supplied with the post when the document has none
-META = {"decision-intelligence-business-case-2027": "Build a decision intelligence business case for 2027 with measurable decision outcomes, realistic ROI calculations and a 90-day pilot.",
+META = {"decision-intelligence-ai-decision-validity-window": "Learn how decision validity windows help enterprises revalidate AI-assisted decisions, connect trusted analytics to action, and prevent outdated approvals.",
+        "decision-intelligence-business-case-2027": "Build a decision intelligence business case for 2027 with measurable decision outcomes, realistic ROI calculations and a 90-day pilot.",
         "ai-trade-promotion-decisions-cpg": "Explore how CPG teams connect AI-generated trade promotion recommendations to trusted analytics, financial review and accountable business decisions.",
         "post-merger-analytics-integration": "Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.",
         "ai-context-platforms-enterprise-analytics": "Turn your existing BI estate into governed AI context. Explore Gartner’s 2027 technology trend and a roadmap for trusted AI-driven decisions.",
         "ai-assistant-source-suitability-review": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.",
         "analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
 # Meta title supplied with the post (default: "<post title> | ZenOptics")
-TITLE_TAG = {"decision-intelligence-business-case-2027": "Decision Intelligence Business Case for 2027 | ZenOptics",
+TITLE_TAG = {"decision-intelligence-ai-decision-validity-window": "Decision Intelligence: When Should AI Decisions Expire?",
+             "decision-intelligence-business-case-2027": "Decision Intelligence Business Case for 2027 | ZenOptics",
              "ai-trade-promotion-decisions-cpg": "AI in Trade Promotion: Who Owns the Decision?",
              "post-merger-analytics-integration": "Post-Merger Analytics Integration Without BI Consolidation",
              "ai-context-platforms-enterprise-analytics": "AI Context Platforms for Analytics: A 2027 CIO Guide",
@@ -130,7 +136,8 @@ INSERT_AFTER = {"post-acquisition-analytics-integration": [("A KPI bridge explai
 </tbody>
 </table></div>""")]}
 # Links shown in the reviewed PDF but not in the document: (exact phrase, href), first match in a paragraph
-LINKS = {"ai-context-platforms-enterprise-analytics": [
+LINKS = {"decision-intelligence-ai-decision-validity-window": [("Talk to the ZenOptics team", "../../schedule-a-demo/")],
+    "ai-context-platforms-enterprise-analytics": [
     ("ZenOptics Atlas", "../../atlas/"), ("ZenOptics Nexus", "../../nexus/"), ("ZenOptics Maestro", "../../maestro/"),
     ("The Analytics Context Layer: The Missing Infrastructure for Enterprise AI", "../analytics-context-layer-enterprise/"),
     ("structured source suitability review", "../ai-assistant-source-suitability-review/"),
@@ -176,7 +183,8 @@ REPO_DIRS = {d for d in os.listdir(".") if os.path.isfile(os.path.join(d, "index
 LABELS = {"zenoptics blog publication package", "seo and publishing instructions", "social media post", "seo publishing details", "website publishing details", "social media post copy and hashtags", "cms publishing details", "agency publishing brief",
           "source and internal link references", "linkedin post copy", "seo and aeo publishing metadata",
           "publishing details", "suggested creative copy",
-          "publication details agency only do not publish in article body", "linkedin post publish after the blog is live"}
+          "publication details agency only do not publish in article body", "linkedin post publish after the blog is live",
+          "publication details"}
 META_LINE = re.compile(r"^(role|primary[ _]keywords?|audience|seo[ _]title|meta[ _]description|proposed[ _]slug|distinct[ _]angle|website[ _]copy|"
                        r"related[ _]searches|secondary[ _]keywords?|url[ _]slug|slug|url|title|subtitle|hub|internal[ _]links?|status|cluster)\s*[:|]", re.I)
 CTA_START = re.compile(r"^(schedule|request|talk to|ready to|book|see how|explore|discover|bring|see the|see what)", re.I)
@@ -221,7 +229,10 @@ def inline_html(p):
 
 def list_kind(d, p):
     pPr = p._p.pPr
-    if pPr is None or pPr.numPr is None or pPr.numPr.numId is None: return None
+    if pPr is None or pPr.numPr is None or pPr.numPr.numId is None:
+        # numbering that comes from the paragraph style (Word's "List Bullet" / "List Number")
+        st = p.style.name if p.style is not None else ""
+        return "ol" if st.startswith("List Number") else "ul" if st.startswith("List Bullet") else None
     try:
         num_id = pPr.numPr.numId.val; ilvl = pPr.numPr.ilvl.val if pPr.numPr.ilvl is not None else 0
         numbering = d.part.numbering_part.element
@@ -262,7 +273,7 @@ def convert(slug, path):
     for i in range(start + 1, len(allb)):
         b = allb[i]
         if isinstance(b, Paragraph) and b.text.strip() and (
-                re.fullmatch(r"(old|previous) version|earlier draft", b.text.strip(), re.I) or b.style.name == tstyle or (b.style.name in ("Title", "Heading 1") and norm(b.text) in LABELS) or b.style.name == "Title"):
+                re.fullmatch(r"(old|previous) version|earlier draft", b.text.strip(), re.I) or b.style.name == tstyle or (b.style.name.startswith(("Title", "Heading")) and norm(b.text) in LABELS) or b.style.name == "Title"):
             end = i; break
     body = allb[start + 1:end]
     hstyles = sorted({b.style.name for b in body if isinstance(b, Paragraph) and b.style.name.startswith("Heading") and b.text.strip()})
