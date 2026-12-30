@@ -35,7 +35,8 @@ COVERS = {"kpi-rollout-plan-business-teams": f"{ARCHIVE}/Blog Images/Blog_021126
           "post-merger-analytics-integration": f"{ARCHIVE}/Blog Images/post-merger-analytics-integration.png",
           "ai-trade-promotion-decisions-cpg": f"{ARCHIVE}/Blog Images/ai-in-trade-promotion-management.png",
           "decision-intelligence-business-case-2027": f"{ARCHIVE}/Blog Images/decision-intelligence-business-case-roi.png",
-          "decision-intelligence-ai-decision-validity-window": f"{ARCHIVE}/Blog Images/decision-validity-window.png"}
+          "decision-intelligence-ai-decision-validity-window": f"{ARCHIVE}/Blog Images/decision-validity-window.png",
+          "decision-intelligence-post-christmas-sales": f"{ARCHIVE}/Blog Images/post-holiday-retail-returns-decision-intelligence.png"}
 # Descriptive cover file name (default "cover" -> cover.webp and cover-800.webp). These covers keep the size of the
 # supplied image (already reduced to 50%) instead of the 1600px cap, and the hero cover gets the alt text below.
 COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sources-ai-agents",
@@ -44,8 +45,10 @@ COVER_NAME = {"analytics-source-approval-ownership": "who-approves-analytics-sou
               "post-merger-analytics-integration": "post-merger-analytics-integration",
               "ai-trade-promotion-decisions-cpg": "ai-in-trade-promotion-management",
               "decision-intelligence-business-case-2027": "decision-intelligence-business-case-roi",
-              "decision-intelligence-ai-decision-validity-window": "decision-validity-window"}
-COVER_ALT = {"decision-intelligence-ai-decision-validity-window": "Decision intelligence: can a business decision expire? Introducing the decision validity window, shown as an operations manager in a distribution warehouse looking up at a wall clock",
+              "decision-intelligence-ai-decision-validity-window": "decision-validity-window",
+              "decision-intelligence-post-christmas-sales": "post-holiday-retail-returns-decision-intelligence"}
+COVER_ALT = {"decision-intelligence-post-christmas-sales": "Decision intelligence after Christmas: a retail associate inspects a returned holiday sweater at the returns counter, the billion-dollar blind spot when holiday sales don't tell the whole story",
+             "decision-intelligence-ai-decision-validity-window": "Decision intelligence: can a business decision expire? Introducing the decision validity window, shown as an operations manager in a distribution warehouse looking up at a wall clock",
              "decision-intelligence-business-case-2027": "Decision intelligence ROI: start with one decision, establish the baseline and measure the impact with ZenOptics Atlas, Nexus and Maestro for reduced decision time, lower cost per decision and improved decision quality and accountability",
              "ai-trade-promotion-decisions-cpg": "AI in trade promotion management: an AI trade promotion recommendation governed in ZenOptics Maestro with trusted business evidence, defined ownership, review and approval, and a decision record",
              "post-merger-analytics-integration": "Two enterprise BI environments connected through a governed post-merger analytics layer.",
@@ -102,9 +105,11 @@ PUBLISH = {"post-acquisition-analytics-integration": "2026-11-24", "analytics-so
            "post-merger-analytics-integration": "2026-12-11",
            "ai-trade-promotion-decisions-cpg": "2026-12-15",
            "decision-intelligence-business-case-2027": "2026-12-21",
-           "decision-intelligence-ai-decision-validity-window": "2026-12-24"}
+           "decision-intelligence-ai-decision-validity-window": "2026-12-24",
+           "decision-intelligence-post-christmas-sales": "2026-12-30"}
 # Meta description supplied with the post when the document has none
-META = {"decision-intelligence-ai-decision-validity-window": "Learn how decision validity windows help enterprises revalidate AI-assisted decisions, connect trusted analytics to action, and prevent outdated approvals.",
+META = {"decision-intelligence-post-christmas-sales": "Discover how Decision Intelligence links holiday sales, returns, inventory and costs to smarter retail and CPG decisions in 2027.",
+        "decision-intelligence-ai-decision-validity-window": "Learn how decision validity windows help enterprises revalidate AI-assisted decisions, connect trusted analytics to action, and prevent outdated approvals.",
         "decision-intelligence-business-case-2027": "Build a decision intelligence business case for 2027 with measurable decision outcomes, realistic ROI calculations and a 90-day pilot.",
         "ai-trade-promotion-decisions-cpg": "Explore how CPG teams connect AI-generated trade promotion recommendations to trusted analytics, financial review and accountable business decisions.",
         "post-merger-analytics-integration": "Learn how to align KPIs, govern reporting and support business decisions after a merger without waiting for BI and ERP consolidation.",
@@ -112,7 +117,8 @@ META = {"decision-intelligence-ai-decision-validity-window": "Learn how decision
         "ai-assistant-source-suitability-review": "Approved reports can drift. Use four checks on sources, definitions, ownership and business purpose to keep your AI assistant's analytics sources fit for use.",
         "analytics-source-approval-ownership": "Define who approves analytics sources for AI agents, owns KPI definitions and resolves conflicting answers. A practical governance guide from ZenOptics."}
 # Meta title supplied with the post (default: "<post title> | ZenOptics")
-TITLE_TAG = {"decision-intelligence-ai-decision-validity-window": "Decision Intelligence: When Should AI Decisions Expire?",
+TITLE_TAG = {"decision-intelligence-post-christmas-sales": "Decision Intelligence: The Post-Christmas Blind Spot",
+             "decision-intelligence-ai-decision-validity-window": "Decision Intelligence: When Should AI Decisions Expire?",
              "decision-intelligence-business-case-2027": "Decision Intelligence Business Case for 2027 | ZenOptics",
              "ai-trade-promotion-decisions-cpg": "AI in Trade Promotion: Who Owns the Decision?",
              "post-merger-analytics-integration": "Post-Merger Analytics Integration Without BI Consolidation",

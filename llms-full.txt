@@ -599,6 +599,12 @@ Blogs, white papers and webinars to guide Analytics leaders and teams who desire
 
 Blog
 
+#### Decision Intelligence: The Billion-Dollar Blind Spot After Christmas
+
+Discover how Decision Intelligence links holiday sales, returns, inventory and costs to smarter retail and CPG decisions in 2027.
+December 30, 2026
+Blog
+
 #### Decision Intelligence: When Should an AI-Assisted Business Decision Expire?
 
 Learn how decision validity windows help enterprises revalidate AI-assisted decisions, connect trusted analytics to action, and prevent outdated approvals.
